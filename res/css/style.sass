@@ -1,0 +1,112 @@
+@import url(http://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic)
+
+.hcid-content-width
+  width: 1043px
+  margin: 0 auto 0 auto
+#hcid-header
+  position: relative
+  background: #2a2a2a
+  height: 138px
+  width: 100%
+#green-bar
+  background: url('../img/sub-head-bg.png') repeat-x
+  height: 44px
+  position: relative
+#search-bar
+  position: absolute
+  right: 17px
+  top: 12px
+  form
+    position: relative
+  .sprite
+    vertical-align: middle
+  img
+    vertical-align: middle
+  input[type="submit"]
+    opacity: 1
+    position: absolute
+    right: 0px
+    top: 0px
+    height: 24px
+    opacity: 0
+    width: 30px
+    cursor: pointer
+    outline: 0
+  input[type="text"]
+    box-sizing: content-box
+    vertical-align: middle
+    font-family: 'Source Sans Pro', sans-serif
+    font-style: italic
+    border: 0
+    margin: 0
+    color: #FFF
+    height: 24px
+    width: 170px
+    background: #6bad29 url("../img/search.png") 195px center no-repeat
+    padding: 0 30px 0 20px
+    border-radius: 25px
+    outline: 0
+  ::-webkit-input-placeholder
+    font-family: 'Source Sans Pro', sans-serif
+    font-style: italic
+    color: #FFFFFF
+  ::-moz-placeholder
+    font-family: 'Source Sans Pro', sans-serif
+    font-style: italic
+    color: #FFFFFF
+.bottom
+  position: absolute
+  bottom: 0
+  width: 100%
+#top-header-infobar
+  position: relative
+#logo-container
+  position: absolute
+  z-index: 1
+  left: 15px
+#top-banner-container
+  margin: 10px auto
+  font-size: 0 //inline-hack
+  height: 89px
+  border-bottom: 5px solid #80bd37
+  .banner
+    margin-left: 9px
+  a:first-child .banner
+    margin-left: 0px
+  .banner.rotating
+    display: none
+  .banner.rotating.active
+    display: inline
+#main-content
+  margin-top: 10px
+
+#left-banner-container
+  width: 185px
+  img
+    display: block
+  .product-types
+    margin-top: 10px
+    width: 183px
+    min-height: 100px
+    border: 1px solid #e3e3e3
+    .product
+      cursor: pointer
+      border-bottom: 1px dotted #e3e3e3
+      font-family: 'Source Sans Pro', sans-serif
+      text-align: center
+      h1
+        font-size: 22px
+        color: #777777
+        font-weight: normal
+        text-transform: uppercase
+        .bold
+          font-weight: bold
+          color: #333
+      p
+        font-size: 13px
+        font-style: italic
+        color: #8d8d8d
+    .product:hover
+      h1
+        .bold
+          color: #518a17
