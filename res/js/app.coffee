@@ -1,6 +1,9 @@
 angular.module("descPage", [])
 .controller "descPageCtrl", ["$scope", ($scope)->
   $scope.test = "Hello World!"
+  $scope.activeDescSubPage = "description"
+  $scope.setActiveDescSubPage = (desc) ->
+    $scope.activeDescSubPage = desc
 ]
 .directive "hoverSrc", ->
   return {
@@ -25,6 +28,9 @@ angular.module("descPage", [])
       )
     }
   ]
+.directive "mainContentTemplate", ->
+  return {templateUrl: "res/partials/main-content.html", replace: true}
+
 .directive "hottestTemplate", ->
   return {templateUrl: "res/partials/hottest.html", replace: true}
 .directive "shopTemplate", ->
@@ -35,5 +41,3 @@ angular.module("descPage", [])
   return {templateUrl: "res/partials/newest.html", replace: true}
 .directive "bottomContentTemplate", ->
   return {templateUrl: "res/partials/bottom-content.html", replace: true}
-.directive "mainContentTemplate", ->
-  return {templateUrl: "res/partials/main-content.html", replace: true}

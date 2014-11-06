@@ -9,6 +9,83 @@
   height: 138px;
   width: 100%; }
 
+#contact-info {
+  height: 35px;
+  width: 572px;
+  position: absolute;
+  right: 0;
+  top: 30px;
+  text-align: right; }
+  #contact-info div {
+    display: inline-block; }
+  #contact-info div:not(:last-child) {
+    margin-right: 6px; }
+  #contact-info #customer-support {
+    color: white;
+    font-family: "Source Sans Pro", sans-serif;
+    margin-right: 15px; }
+    #contact-info #customer-support h3 {
+      text-transform: uppercase;
+      font-size: 20px;
+      line-height: 17px;
+      font-style: italic; }
+    #contact-info #customer-support ul {
+      text-transform: uppercase; }
+      #contact-info #customer-support ul a {
+        text-decoration: underline;
+        color: #80bd37;
+        font-style: italic;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 17px; }
+      #contact-info #customer-support ul .live-chat::before {
+        content: " ";
+        display: inline-block;
+        width: 28px;
+        height: 13px;
+        background: url("../img/live-chat.png");
+        margin-right: 1px;
+        vertical-align: middle; }
+      #contact-info #customer-support ul .email::before {
+        content: " ";
+        display: inline-block;
+        width: 21px;
+        height: 13px;
+        background: url("../img/email.png");
+        margin-right: 5px;
+        vertical-align: middle; }
+    #contact-info #customer-support ul > li {
+      display: inline-block; }
+    #contact-info #customer-support ul > li:not(:first-child) {
+      border-left: 1px solid #80bd37;
+      padding-left: 12px; }
+    #contact-info #customer-support ul > li:not(:last-child) {
+      padding-right: 12px; }
+  #contact-info .phone-number::before {
+    background: url("../img/telephone.png") no-repeat;
+    content: " ";
+    height: 14px;
+    width: 17px;
+    display: inline-block;
+    margin-right: 3px; }
+  #contact-info .phone-number {
+    font-size: 20px;
+    line-height: 14px;
+    font-style: italic;
+    font-weight: bold;
+    font-family: "Source Sans Pro", sans-serif;
+    color: white; }
+    #contact-info .phone-number p {
+      margin: 0; }
+  #contact-info .location {
+    font-style: italic;
+    color: white;
+    font-family: "Source Sans Pro", sans-serif;
+    text-transform: uppercase;
+    font-size: 12px; }
+    #contact-info .location p {
+      margin: 0; }
+
 #green-bar {
   background: url("../img/sub-head-bg.png") repeat-x;
   height: 44px;
@@ -97,6 +174,8 @@
     width: 183px;
     min-height: 100px;
     border: 1px solid #e3e3e3; }
+    #left-banner-container .product-types a {
+      text-decoration: none; }
     #left-banner-container .product-types .product {
       cursor: pointer;
       border-bottom: 1px dotted #e3e3e3;
@@ -104,6 +183,7 @@
       text-align: center; }
       #left-banner-container .product-types .product h1 {
         font-size: 22px;
+        line-height: 18px;
         color: #777777;
         font-weight: normal;
         text-transform: uppercase; }
@@ -114,8 +194,23 @@
         font-size: 13px;
         font-style: italic;
         color: #8d8d8d; }
+    #left-banner-container .product-types .rbc.product h1, #left-banner-container .product-types .hybrid.product h1 {
+      font-size: 18px;
+      color: #777777;
+      font-weight: normal;
+      text-transform: uppercase; }
+      #left-banner-container .product-types .rbc.product h1 .bold, #left-banner-container .product-types .hybrid.product h1 .bold {
+        font-size: 22px;
+        font-weight: bold;
+        color: #333333; }
+    #left-banner-container .product-types .rbc.product p, #left-banner-container .product-types .hybrid.product p {
+      font-size: 13px;
+      font-style: italic;
+      color: #8d8d8d; }
     #left-banner-container .product-types .product:hover h1 .bold {
       color: #518a17; }
+    #left-banner-container .product-types .product:not(:last-child) {
+      margin-bottom: 20px; }
 
 #main-content-container {
   display: inline-block;
@@ -140,18 +235,94 @@
 #detail-text-area {
   min-height: 150px;
   width: 848px;
-  display: table;
-  border-collapse: collapse;
   border-bottom: 1px solid #e3e3e3;
   border-left: 1px solid #e3e3e3;
   border-right: 1px solid #e3e3e3;
   margin-top: 10px; }
-  #detail-text-area .row {
-    display: table-row; }
-  #detail-text-area .cell {
-    display: table-cell; }
-  #detail-text-area .cell.header {
+  #detail-text-area .option {
+    cursor: pointer;
+    float: left;
+    text-align: center;
+    width: 282px;
+    height: 47px;
     border-top: 5px solid #e3e3e3;
-    border-left: 1px solid #e3e3e3;
-    border-right: 1px solid #e3e3e3;
-    text-align: center; }
+    border-bottom: 1px solid #e3e3e3; }
+    #detail-text-area .option p {
+      line-height: 47px;
+      font-size: 16px;
+      font-family: "Source Sans Pro", sans-serif;
+      color: #b3b3b3;
+      text-transform: uppercase;
+      font-weight: bold;
+      font-style: italic; }
+  #detail-text-area .option.active {
+    border-top: 5px solid #80bd37;
+    border-bottom: none; }
+    #detail-text-area .option.active p {
+      color: #80bd37; }
+  #detail-text-area .option:not(:last-child) {
+    border-right: 1px solid #e3e3e3; }
+  #detail-text-area .header::after {
+    display: block;
+    clear: both;
+    content: " "; }
+
+#desc-subpage .left {
+  display: inline-block;
+  width: 551px; }
+  #desc-subpage .left p {
+    font-size: 14px;
+    color: #545454;
+    font-family: "Source Sans Pro", sans-serif;
+    margin: 44px 26px 0px 24px; }
+    #desc-subpage .left p span.emphasize {
+      font-style: italic;
+      font-weight: bold;
+      color: #669917; }
+  #desc-subpage .left p.note {
+    font-style: italic;
+    color: #669917; }
+#desc-subpage .right {
+  vertical-align: top;
+  display: inline-block;
+  margin: 19px auto auto 10px;
+  border-left: 1px solid #e3e3e3;
+  width: 275px; }
+  #desc-subpage .right .desc-detail {
+    margin-left: 38px;
+    font-family: "Source Sans Pro", sans-serif;
+    font-size: 14px;
+    color: #545454;
+    width: 225px;
+    margin-bottom: 20px; }
+    #desc-subpage .right .desc-detail p {
+      margin-top: 4px; }
+    #desc-subpage .right .desc-detail p.note {
+      font-style: italic;
+      color: #669917; }
+    #desc-subpage .right .desc-detail p.italic {
+      font-style: italic; }
+  #desc-subpage .right .desc-detail:not(:first-child) {
+    border-top: 1px solid #e3e3e3; }
+  #desc-subpage .right h3 {
+    font-size: 17px;
+    font-weight: bold;
+    font-style: italic;
+    color: #545454;
+    line-height: 16px;
+    margin-top: 20px;
+    margin-bottom: 9px; }
+  #desc-subpage .right ul {
+    list-style-image: url("../img/check.png");
+    margin-left: 22px;
+    font-style: italic; }
+
+#bottom-banner {
+  margin: 10px auto; }
+
+#video-container {
+  margin: 10px auto;
+  text-align: center;
+  border: 1px solid #e3e3e3; }
+  #video-container img {
+    margin: 10px auto; }
