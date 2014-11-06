@@ -90,6 +90,9 @@
   background: url("../img/sub-head-bg.png") repeat-x;
   height: 44px;
   position: relative; }
+  #green-bar #hc-shop {
+    display: inline-block;
+    margin-left: 196px; }
 
 #search-bar {
   position: absolute;
