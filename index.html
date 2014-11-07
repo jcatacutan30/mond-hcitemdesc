@@ -1,6 +1,12 @@
 <!doctype html>
 <html>
     <head>
+    <script>
+        var imageDir = ' http://elcellonline.com/listingimages2/FCOU2/';
+        var itemName = 'HTPCR-LT26-FCOU2-HON';
+        var thumbnails = 2;
+        var itemFamily = 'HTPCR-LT26-FCOU2-family';
+    </script>
     <script src="res/js/lib/angular.min.js"></script>
     <script src="res/js/app.js"></script>
     <link href="res/css/style.css" rel="stylesheet">
@@ -10,7 +16,22 @@
     <div ng-controller="descPageCtrl">
         <!-- Convert camelCase from directive to dash-case -->
         <div header-template></div>
-        <div main-content-template></div>
+        <div main-content-template>
+            <div id="sidebar"><!--template--></div>
+            <div id="product">
+                <div id="product-gallery">
+                    <script>//images with thumbnails</script>
+                </div>
+                <div id="product-details">
+                    <div id="desc"><p>body</p></div>
+                    <div id="company"><!--template--></div>
+                    <div id="support"><!--template--></div>
+                </div>
+            </div>
+            <div id="family"><script>//family image</script></div>
+        </div>
+
+        <div id="footer"><!--template--></div>
     </div>
     </body>
 </html>
