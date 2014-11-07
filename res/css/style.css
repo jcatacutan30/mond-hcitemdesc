@@ -366,10 +366,17 @@ div.section-label {
   margin-top: 34px; }
   #product-image-area #main-product-image {
     width: 584px;
-    display: inline-block; }
+    display: inline-block;
+    text-align: center; }
     #product-image-area #main-product-image img {
-      width: 200px;
-      height: 200px; }
+      width: 500px;
+      height: 500px; }
+    #product-image-area #main-product-image #main-image {
+      display: inline-block;
+      position: relative;
+      margin-top: 25px; }
+      #product-image-area #main-product-image #main-image .zoomImg {
+        cursor: move; }
   #product-image-area #thumbnails {
     width: 249px;
     display: inline-block;

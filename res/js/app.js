@@ -22,7 +22,28 @@
         });
       }
     };
-  }).directive("headerTemplate", [
+  }).directive("zoomable", [
+    "$timeout", "$interval", function($timeout, $interval) {
+      return {
+        restrict: 'A',
+        link: function(scope, elem, attrs) {
+          console.log(elem);
+          return elem.find("img").on("load", function() {
+            var a;
+            console.log(this.width);
+            a = new Image();
+            a.src = this.src;
+            return a.onload = function() {
+              if (this.width > 500) {
+                elem.find(".zoomImg").remove();
+                return elem.zoom();
+              }
+            };
+          });
+        }
+      };
+    }
+  ]).directive("headerTemplate", [
     "$interval", function($interval) {
       return {
         templateUrl: "res/partials/header.html",
@@ -66,9 +87,9 @@
       templateUrl: "res/partials/main-content.html",
       replace: true
     };
-  }).directive("hottestTemplate", function() {
+  }).directive("footerContainer", function() {
     return {
-      templateUrl: "res/partials/hottest.html",
+      templateUrl: "res/partials/footer-container.html",
       replace: true
     };
   }).directive("shopTemplate", function() {

@@ -2,11 +2,20 @@
 <html>
     <head>
     <script>
+        /**
+         * Small
         var imageDir = ' http://elcellonline.com/listingimages2/FCOU2/';
         var itemName = 'HTPCR-LT26-FCOU2-HON';
         var thumbnails = 2;
         var itemFamily = 'HTPCR-LT26-FCOU2-family';
+        **/
+        var imageDir = ' http://elcellonline.com/listingimages2/ARTMAC/';
+        var itemName = 'HTPCR-IPH6-ARTMAC-BELA';
+        var thumbnails = 2;
+        var itemFamily = 'HTPCR-IPH6-ARTMAC-family';
     </script>
+    <script src="res/js/lib/jquery.min.js"></script>
+    <script src="res/js/lib/jquery.zoom.min.js"></script>
     <script src="res/js/lib/angular.min.js"></script>
     <script src="res/js/app.js"></script>
     <link href="res/css/style.css" rel="stylesheet">
@@ -70,10 +79,9 @@
                                     <p class="italic">Free Worldwide Postage</p>
                                 </div>
                             </div>
-
                         </div>
-                        <div ng-if="activeDescSubPage == 'company'">c</div>
-                        <div ng-if="activeDescSubPage == 'support'">s</div>
+                        <div company-sub-page></div>
+                        <div support-sub-page></div>
                     </div>
                 </div>
             </div>
@@ -83,12 +91,7 @@
             <div id="video-container">
                 <a href="#"><img src="res/img/youtube-img.jpg" alt=""></a>
             </div>
-            <div id="featured-designs">
-                <div class="section-label">
-                    <span>Featured Designs</span>
-                </div>
-            </div>
-            <div id="footer">&copy; Copyright 2014. Head Case Designs. All rights reserved.</div>
+            <div footer-container></div>
         </div>
     </div>
     </body>

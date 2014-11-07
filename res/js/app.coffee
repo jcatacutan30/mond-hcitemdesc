@@ -13,7 +13,22 @@ angular.module("descPage", [])
       elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
       elem.on("mouseleave", -> elem.attr("src", origSrc))
   }
-
+.directive "zoomable", ["$timeout","$interval", ($timeout, $interval)->
+    return {
+    restrict: 'A'
+    link: (scope, elem, attrs) ->
+      console.log(elem)
+      elem.find("img").on("load", ->
+        console.log(this.width)
+        a = new Image()
+        a.src=this.src
+        a.onload = ->
+          if this.width > 500
+            elem.find(".zoomImg").remove()
+            elem.zoom()
+      )
+    }
+  ]
 .directive "headerTemplate", ["$interval",  ($interval)->
     return {
     templateUrl: "res/partials/header.html",
@@ -47,8 +62,8 @@ angular.module("descPage", [])
   return {templateUrl: "res/partials/left-sidebar.html", replace: true}
 .directive "mainContentTemplate", ->
   return {templateUrl: "res/partials/main-content.html", replace: true}
-.directive "hottestTemplate", ->
-  return {templateUrl: "res/partials/hottest.html", replace: true}
+.directive "footerContainer", ->
+  return {templateUrl: "res/partials/footer-container.html", replace: true}
 .directive "shopTemplate", ->
   return {templateUrl: "res/partials/shop.html", replace: true}
 .directive "topsellersTemplate", ->
