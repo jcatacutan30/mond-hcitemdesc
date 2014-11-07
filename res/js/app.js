@@ -36,7 +36,32 @@
         }
       };
     }
-  ]).directive("mainContentTemplate", function() {
+  ]).directive("productImageArea", [
+    "$interval", function($interval) {
+      return {
+        templateUrl: "res/partials/product-image-area.html",
+        replace: true,
+        link: function(scope) {
+          var i, image_count, _i;
+          scope.images = [];
+          image_count = thumbnails;
+          for (i = _i = 1; _i <= image_count; i = _i += 1) {
+            console.log(i);
+            scope.images.push(imageDir + itemName + "-" + i + ".jpg");
+          }
+          scope.activeImage = scope.images[0];
+          return scope.setActiveImage = function(img) {
+            return scope.activeImage = img;
+          };
+        }
+      };
+    }
+  ]).directive("leftSidebar", function() {
+    return {
+      templateUrl: "res/partials/left-sidebar.html",
+      replace: true
+    };
+  }).directive("mainContentTemplate", function() {
     return {
       templateUrl: "res/partials/main-content.html",
       replace: true

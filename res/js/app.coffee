@@ -28,9 +28,25 @@ angular.module("descPage", [])
       )
     }
   ]
+.directive "productImageArea", ["$interval",  ($interval)->
+  return {
+  templateUrl: "res/partials/product-image-area.html",
+  replace: true
+  link: (scope) ->
+    scope.images = []
+    image_count = thumbnails
+    for i in [1..image_count] by 1
+      console.log(i)
+      scope.images.push(imageDir+itemName+"-"+i+".jpg")
+    scope.activeImage=scope.images[0]
+    scope.setActiveImage = (img) ->
+      scope.activeImage = img
+  }
+]
+.directive "leftSidebar", ->
+  return {templateUrl: "res/partials/left-sidebar.html", replace: true}
 .directive "mainContentTemplate", ->
   return {templateUrl: "res/partials/main-content.html", replace: true}
-
 .directive "hottestTemplate", ->
   return {templateUrl: "res/partials/hottest.html", replace: true}
 .directive "shopTemplate", ->
