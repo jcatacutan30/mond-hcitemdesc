@@ -169,7 +169,7 @@
   img
     display: block
   .product-types
-    margin-top: 10px
+    margin-top: 9px
     width: 183px
     min-height: 100px
     border: 1px solid #e3e3e3
@@ -181,7 +181,8 @@
       font-family: 'Source Sans Pro', sans-serif
       text-align: center
       h1
-        margin-top: 10px
+        margin-top: 11px
+        margin-bottom: 10px
         font-size: 22px
         line-height: 18px
         color: #777777
@@ -218,6 +219,11 @@
         color: #518a17
     .product:not(:last-child)
       margin-bottom: 20px
+    .hybrid.product
+      h1:nth-child(1)
+        margin-bottom: 0
+      h1:nth-child(2)
+        margin-top: 2px
 #main-content-container
   display: inline-block
   width: 848px
@@ -276,11 +282,14 @@
   .left
     display: inline-block
     width: 551px
+    p:first-child
+      margin-top: 44px
     p
       font-size: 14px
       color: #545454
       font-family: "Source Sans Pro", sans-serif
-      margin: 44px 26px 0px 24px
+      line-height: 22px
+      margin: 22px 26px 0px 24px
       span.emphasize
         font-style: italic
         font-weight: bold

@@ -173,7 +173,7 @@
   #left-banner-container img {
     display: block; }
   #left-banner-container .product-types {
-    margin-top: 10px;
+    margin-top: 9px;
     width: 183px;
     min-height: 100px;
     border: 1px solid #e3e3e3; }
@@ -185,7 +185,8 @@
       font-family: "Source Sans Pro", sans-serif;
       text-align: center; }
       #left-banner-container .product-types .product h1 {
-        margin-top: 10px;
+        margin-top: 11px;
+        margin-bottom: 10px;
         font-size: 22px;
         line-height: 18px;
         color: #777777;
@@ -220,6 +221,10 @@
       color: #518a17; }
     #left-banner-container .product-types .product:not(:last-child) {
       margin-bottom: 20px; }
+    #left-banner-container .product-types .hybrid.product h1:nth-child(1) {
+      margin-bottom: 0; }
+    #left-banner-container .product-types .hybrid.product h1:nth-child(2) {
+      margin-top: 2px; }
 
 #main-content-container {
   display: inline-block;
@@ -279,11 +284,14 @@
 #desc-subpage .left {
   display: inline-block;
   width: 551px; }
+  #desc-subpage .left p:first-child {
+    margin-top: 44px; }
   #desc-subpage .left p {
     font-size: 14px;
     color: #545454;
     font-family: "Source Sans Pro", sans-serif;
-    margin: 44px 26px 0px 24px; }
+    line-height: 22px;
+    margin: 22px 26px 0px 24px; }
     #desc-subpage .left p span.emphasize {
       font-style: italic;
       font-weight: bold;
