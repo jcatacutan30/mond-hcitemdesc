@@ -6,7 +6,7 @@ remote_root = "//elcellonline.com/item_desc"
 def changesrc(match):
     url=match.group(2)
     if url.startswith(remote_root):
-        new_url = url.replace(remote_root+"/", "")\
+        new_url = url.replace(remote_root+"/", "")
         return match.group(1)+new_url+match.group(3)
     else:
         return match.group()
