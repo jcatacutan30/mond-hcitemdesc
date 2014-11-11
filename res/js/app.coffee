@@ -1,3 +1,9 @@
+REMOTE_ROOT = '//elcellonline.com/item_desc/'
+#Uncomment on dev branch
+# REMOTE_ROOT = ''
+toValidUrl = (sce, url) ->
+  sce.trustAsResourceUrl(REMOTE_ROOT+url)
+
 angular.module("descPage", [])
 .controller "descPageCtrl", ["$scope", ($scope)->
   $scope.test = "Hello World!"
@@ -13,7 +19,7 @@ angular.module("descPage", [])
       elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
       elem.on("mouseleave", -> elem.attr("src", origSrc))
   }
-.directive "zoomable", ["$timeout","$interval", ($timeout, $interval)->
+.directive "zoomable", ["$timeout","$interval", "$sce", ($timeout, $interval, $sce)->
     return {
     restrict: 'A'
     link: (scope, elem, attrs) ->
@@ -29,9 +35,9 @@ angular.module("descPage", [])
       )
     }
   ]
-.directive "headerTemplate", ["$interval",  ($interval)->
+.directive "headerTemplate", ["$interval", "$sce", ($interval, $sce)->
     return {
-    templateUrl: "res/partials/header.html",
+    templateUrl: toValidUrl($sce, "res/partials/header.html"),
     replace: true
     link: (scope) ->
       #rotate banners
@@ -43,9 +49,9 @@ angular.module("descPage", [])
       )
     }
   ]
-.directive "productImageArea", ["$interval",  ($interval)->
+.directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
   return {
-  templateUrl: "res/partials/product-image-area.html",
+  templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
   replace: true
   link: (scope) ->
     scope.images = []
@@ -58,17 +64,24 @@ angular.module("descPage", [])
       scope.activeImage = img
   }
 ]
-.directive "leftSidebar", ->
-  return {templateUrl: "res/partials/left-sidebar.html", replace: true}
-.directive "mainContentTemplate", ->
-  return {templateUrl: "res/partials/main-content.html", replace: true}
-.directive "footerContainer", ->
-  return {templateUrl: "res/partials/footer-container.html", replace: true}
-.directive "shopTemplate", ->
-  return {templateUrl: "res/partials/shop.html", replace: true}
-.directive "topsellersTemplate", ->
-  return {templateUrl: "res/partials/topsellers.html", replace: true}
-.directive "newestTemplate", ->
-  return {templateUrl: "res/partials/newest.html", replace: true}
-.directive "bottomContentTemplate", ->
-  return {templateUrl: "res/partials/bottom-content.html", replace: true}
+.directive "leftSidebar", ["$sce", ($sce) ->
+    return {templateUrl: toValidUrl($sce, "res/partials/left-sidebar.html"), replace: true}
+  ]
+.directive "mainContentTemplate", ["$sce", ($sce) ->
+    return {templateUrl: toValidUrl($sce, "res/partials/main-content.html"), replace: true}
+  ]
+.directive "footerContainer",  ["$sce", ($sce) ->
+    return {templateUrl: toValidUrl($sce, "res/partials/footer-container.html"), replace: true}
+  ]
+.directive "shopTemplate",  ["$sce", ($sce) ->
+    return {templateUrl: toValidUrl($sce, "res/partials/shop.html"), replace: true}
+  ]
+.directive "topsellersTemplate", ["$sce", ($sce) ->
+    return {templateUrl: toValidUrl($sce, "res/partials/topsellers.html"), replace: true}
+  ]
+.directive "newestTemplate", ["$sce", ($sce) ->
+    return {templateUrl: toValidUrl($sce, "res/partials/newest.html"), replace: true}
+  ]
+.directive "bottomContentTemplate", ["$sce", ($sce) ->
+    return {templateUrl: toValidUrl($sce, "res/partials/bottom-content.html"), replace: true}
+  ]
