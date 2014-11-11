@@ -2,11 +2,20 @@
 <html>
     <head>
     <script>
+        /**
+         * Small
         var imageDir = ' http://elcellonline.com/listingimages2/FCOU2/';
         var itemName = 'HTPCR-LT26-FCOU2-HON';
         var thumbnails = 2;
         var itemFamily = 'HTPCR-LT26-FCOU2-family';
+        **/
+        var imageDir = ' http://elcellonline.com/listingimages2/ARTMAC/';
+        var itemName = 'HTPCR-IPH6-ARTMAC-BELA';
+        var thumbnails = 2;
+        var itemFamily = 'HTPCR-IPH6-ARTMAC-family';
     </script>
+    <script src="res/js/lib/jquery.min.js"></script>
+    <script src="res/js/lib/jquery.zoom.min.js"></script>
     <script src="res/js/lib/angular.min.js"></script>
     <script src="res/js/app.js"></script>
     <link href="res/css/style.css" rel="stylesheet">
@@ -32,7 +41,7 @@
                     <div id="desc-subpage">
                         <div ng-if="activeDescSubPage == 'description'">
                             <div class="left">
-                                <p>Unique style meets high quality protection with Head Case Designs' top-selling mobile back cases. We know how much you value your mobile device, so we bring you our countless collection of Head Case Designs back cases which will transform your mobile device into a hip and stylish statement piece. Here’s why:</p>
+                                <p>Unique style meets high quality protection with Head Case Designs' top-selling mobile back cases. We know how much you value your mobile device, so we bring you our countless collection of Head Case Designs back cases which will transform your mobile device into a hip and stylish statement piece. Here's why:</p>
                                 <p><span class="emphasize">You name it, we have it!</span> Pick from a selection of our designs which will not only suit your mobile device but best represent your personality and unique sense of style.</p>
                                 <p><span class="emphasize">Portable and light.</span> Head Case Designs back cases are made of high quality and durable hard plastic. Form-fitting and lightweight, Head Case Designs back cases highlight the contour of your mobile device giving it a sleek and compact look. The cases are also ultra-thin that you can hold your mobile device with so much ease wherever you go.</p>
                                 <p><span class="emphasize">Get stylish in a snap.</span> Easily install and remove your new back case with its easy snap-on feature. That means changing from one Head Case Designs back case to the other will be as easy as it can get.</p>
@@ -70,130 +79,20 @@
                                     <p class="italic">Free Worldwide Postage</p>
                                 </div>
                             </div>
-
                         </div>
-                        <div ng-if="activeDescSubPage == 'company'">c</div>
-                        <div ng-if="activeDescSubPage == 'support'">s</div>
+                        <div company-sub-page></div>
+                        <div support-sub-page></div>
                     </div>
                 </div>
             </div>
             <div id="bottom-banner">
-                <a href="#"><img src="res/img/art-macabre-banner.jpg" alt=""></a>
+                <img src="res/img/art-macabre-banner.jpg" alt="">
             </div>
             <div id="video-container">
                 <a href="#"><img src="res/img/youtube-img.jpg" alt=""></a>
             </div>
-            <div id="featured-designs">
-                <div class="section-label">
-                    <span>Featured Designs</span>
-                </div>
-                <br /><br />
-                <div class="featured-items">
-                    <a href="http://www.ebay.co.uk/itm/HEAD-CASE-DESIGNS-FEARLESS-BEARDED-BRAVADO-CASE-SONY-XPERIA-Z1-COMPACT-D5503-/301209966532?pt=UK_MobilePhones_MobilePhonesCasesPouches&hash=item46218357c4">
-                    <img src="res/img/lineup1.jpg">
-                    <div class="featured-content">
-                        <span>HEAD CASE DESIGNS FEARLESS BEARDED BRAVADO CASE FOR SON...</span><img src="res/img/paypal-icon.jpg" width="12" height="12" class="pp-btn">
-                        <div class="clearer"></div>
-                        <div class="content-left">
-                            <span>RRP</span><br />
-                            <img src="res/img/buyitnow-btn.jpg" /><br />
-                        </div>
-                        <div class="content-right">
-                            <div>&pound;9.90</div>
-                            <span>&pound;4.95</span>
-                        </div>
-                    </div>
-                    </a>
-                </div>
-                <div class="featured-items">
-                    <a href="http://www.ebay.co.uk/itm/HEAD-CASE-BLACK-SQUARE-CUSHIONS-HARD-BACK-CASE-COVER-BLACKBERRY-Z30-/191112911447?pt=UK_MobilePhones_MobilePhonesCasesPouches&hash=item2c7f379a57">
-                    <img src="res/img/lineup2.jpg">
-                    <div class="featured-content">
-                        <span>HEAD CASE BLACK SQUARE CUSHIONS HARD BACK CASE COVER FO...</span><img src="res/img/paypal-icon.jpg" width="12" height="12" class="pp-btn">
-                        <div class="clearer"></div>
-                        <div class="content-left">
-                            <span>RRP</span><br />
-                            <img src="res/img/buyitnow-btn.jpg" /><br />
-                        </div>
-                        <div class="content-right">
-                            <div>&pound;9.90</div>
-                            <span>&pound;4.95</span>
-                        </div>
-                    </div>
-                    </a>
-                </div>
-                <div class="featured-items">
-                    <a href="http://www.ebay.co.uk/itm/HEAD-CASE-DESIGNS-NEPTUNE-SPACE-WONDERS-CASE-COVER-SAMSUNG-GALAXY-S5-/191224957340?pt=UK_MobilePhones_MobilePhonesCasesPouches&hash=item2c85e5499c">
-                    <img src="res/img/lineup3.jpg">
-                    <div class="featured-content">
-                        <span>HEAD CASE DESIGNS NEPTUNE SPACE WONDERS CASE COVER FOR...</span><img src="res/img/paypal-icon.jpg" width="12" height="12" class="pp-btn">
-                        <div class="clearer"></div>
-                        <div class="content-left">
-                            <span>RRP</span><br />
-                            <img src="res/img/buyitnow-btn.jpg" /><br />
-                        </div>
-                        <div class="content-right">
-                            <div>&pound;9.90</div>
-                            <span>&pound;4.95</span>
-                        </div>
-                    </div>
-                    </a>
-                </div>
-                <div class="featured-items">
-                    <a href="http://www.ebay.co.uk/itm/HEAD-CASE-PANDA-PRAYING-ANIMALS-HARD-BACK-CASE-COVER-MOTOROLA-MOTO-G-/301152661515?pt=UK_MobilePhones_MobilePhonesCasesPouches&hash=item461e18f00b">
-                    <img src="res/img/lineup4.jpg">
-                    <div class="featured-content">
-                        <span>HEAD CASE PANDA PRAYING ANIMALS HARD BACK CASE COVER FO...</span><img src="res/img/paypal-icon.jpg" width="12" height="12" class="pp-btn">
-                        <div class="clearer"></div>
-                        <div class="content-left">
-                            <span>RRP</span><br />
-                            <img src="res/img/buyitnow-btn.jpg" /><br />
-                        </div>
-                        <div class="content-right">
-                            <div>&pound;9.90</div>
-                            <span>&pound;4.95</span>
-                        </div>
-                    </div>
-                    </a>
-                </div>
-                <div class="featured-items">
-                    <a href="http://www.ebay.co.uk/itm/HEAD-CASE-DESIGNS-SANTA-CHRISTMAS-JARS-CASE-COVER-APPLE-iPHONE-5S-/301356916044?pt=UK_MobilePhones_MobilePhonesCasesPouches&hash=item462a459d4c">
-                    <img src="res/img/lineup5.jpg">
-                    <div class="featured-content">
-                        <span>HEAD CASE DESIGNS SANTA CHRISTMAS IN JARS CASE COVER FO...</span><img src="res/img/paypal-icon.jpg" width="12" height="12" class="pp-btn">
-                        <div class="clearer"></div>
-                        <div class="content-left">
-                            <span>RRP</span><br />
-                            <img src="res/img/buyitnow-btn.jpg" /><br />
-                        </div>
-                        <div class="content-right">
-                            <div>&pound;9.90</div>
-                            <span>&pound;4.95</span>
-                        </div>
-                    </div>
-                    </a>
-                </div>
-                <div class="featured-items-last">
-                    <a href="http://www.ebay.co.uk/itm/HEAD-CASE-BRUSH-SKULLS-AND-CROSSBONES-BACK-CASE-COVER-SONY-XPERIA-Z-C6603-/191004686458?pt=UK_MobilePhones_MobilePhonesCasesPouches&hash=item2c78c4387a">
-                    <img src="res/img/lineup6.jpg">
-                    <div class="featured-content">
-                        <span>HEAD CASE BRUSH SKULLS AND CROSSBONES BACK CASE COVER F...</span><img src="res/img/paypal-icon.jpg" width="12" height="12" class="pp-btn">
-                        <div class="clearer"></div>
-                        <div class="content-left">
-                            <span>RRP</span><br />
-                            <img src="res/img/buyitnow-btn.jpg" /><br />
-                        </div>
-                        <div class="content-right">
-                            <div>&pound;9.90</div>
-                            <span>&pound;4.95</span>
-                        </div>
-                    </div>
-                    </a>
-                </div>
+            <div footer-container></div>
 
-            <div class="clearer"></div><br /><br />
-            </div>
-            <div id="footer">&copy; Copyright 2014. Head Case Designs. All rights reserved.</div>
         </div>
     </div>
     </body>
