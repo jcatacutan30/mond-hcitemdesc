@@ -349,6 +349,80 @@
   min-height: 200px;
   background: url("../img/top-shadow-bg.png") no-repeat center top; }
 
+.featured-items {
+    float:left;
+    width:174px;
+    background: url("../img/separator.jpg") top right repeat-y;
+}
+
+
+
+.featured-items-last {
+    float:left;
+    width:173px;
+}
+
+.featured-items a, .featured-items-last a {
+    text-decoration: none;
+}
+
+.featured-items a:hover, .featured-items-last a:hover {
+    text-decoration: underline;
+}
+
+.featured-content {
+    width:152px;
+    padding:35px 0 0 10px;
+    margin:0;
+}
+
+.featured-content span {
+    font-size:12px;
+    font-family:Arial, Tahoma;
+    color:#002398;
+}
+
+.pp-btn {
+    padding:0;
+    margin:0 0 0 2px;
+}
+
+.content-left {
+    float:left;
+    width:105px;
+    padding:5px 0 0 0;
+    margin:0;
+}
+
+.content-left span {
+    color:#6f6f6f;
+
+}
+
+.black {
+    color:#161616;
+}
+
+.content-right {
+    float:left;
+    width:45px;
+    padding:9px 0 0 0;
+    margin:0;
+}
+
+.content-right div {
+    font-size:12px;
+    font-family:Arial, Tahoma;
+    color:#6f6f6f;
+    text-decoration:line-through;
+}
+
+.content-right span {
+    font-size:12px;
+    font-family:Arial, Tahoma;
+    color:#6f6f6f;
+}
+
 div.section-label {
   background: #80bd37;
   height: 41px;
@@ -367,6 +441,12 @@ div.section-label {
     vertical-align: middle;
     line-height: 41px;
     font-size: 14px; }
+
+.clearer {
+    clear:both;
+    overflow:hidden;
+    height:0;
+}
 
 #footer {
   text-align: center;
