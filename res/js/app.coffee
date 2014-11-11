@@ -1,6 +1,6 @@
 REMOTE_ROOT = '//elcellonline.com/item_desc/'
 #Uncomment on dev branch
-# REMOTE_ROOT = ''
+#REMOTE_ROOT = ''
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 

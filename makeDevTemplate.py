@@ -1,0 +1,21 @@
+#!/usr/bin/env python
+import os
+import re
+partials_dir = 'res/partials/'
+remote_root = "//elcellonline.com/item_desc"
+def changesrc(match):
+    url=match.group(2)
+    if url.startswith(remote_root):
+        new_url = url.replace(remote_root+"/", "")\
+        return match.group(1)+new_url+match.group(3)
+    else:
+        return match.group()
+
+partial_info = os.walk('res/partials')
+# really ugly but works
+partials = ([[a for a in p] for p in partial_info])[0][2]
+for partial in partials:
+    f = open(partials_dir+partial).read()
+    new = re.sub(r"(\<.+?src=[\"'])(.+?)([\"'].+?>)", changesrc, f)
+    new_file = open(partials_dir+partial, 'w')
+    new_file.write(new)
