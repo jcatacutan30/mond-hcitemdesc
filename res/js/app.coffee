@@ -7,6 +7,7 @@ toValidUrl = (sce, url) ->
 angular.module("descPage", [])
 .controller "descPageCtrl", ["$scope", ($scope)->
   $scope.activeDescSubPage = "description"
+  $scope.familyImage = __listingData.imageDir + __listingData.itemFamily + ".jpg"
   $scope.setActiveDescSubPage = (desc) ->
     $scope.activeDescSubPage = desc
 ]
