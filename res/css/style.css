@@ -21,7 +21,7 @@
   #contact-info div:not(:last-child) {
     margin-right: 6px; }
   #contact-info #customer-support {
-    color: #FFF;
+    color: white;
     font-family: "Source Sans Pro", sans-serif;
     margin-right: 15px; }
     #contact-info #customer-support h3 {
@@ -82,12 +82,12 @@
     font-style: italic;
     font-weight: bold;
     font-family: "Source Sans Pro", sans-serif;
-    color: #FFF; }
+    color: white; }
     #contact-info .phone-number p {
       margin: 0; }
   #contact-info .location {
     font-style: italic;
-    color: #FFF;
+    color: white;
     font-family: "Source Sans Pro", sans-serif;
     text-transform: uppercase;
     font-size: 12px; }
@@ -129,7 +129,7 @@
     font-style: italic;
     border: 0;
     margin: 0;
-    color: #FFF;
+    color: white;
     height: 24px;
     width: 170px;
     background: #6bad29 url("../img/search.png") 195px center no-repeat;
@@ -139,11 +139,11 @@
   #search-bar ::-webkit-input-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #FFFFFF; }
+    color: white; }
   #search-bar ::-moz-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #FFFFFF; }
+    color: white; }
 
 .bottom {
   position: absolute;
@@ -202,7 +202,7 @@
         text-transform: uppercase; }
         #left-banner-container .product-types .product h1 .bold {
           font-weight: bold;
-          color: #333; }
+          color: #333333; }
       #left-banner-container .product-types .product p {
         font-size: 13px;
         font-style: italic;
@@ -216,7 +216,7 @@
       #left-banner-container .product-types .rbc.product h1 .bold, #left-banner-container .product-types .hybrid.product h1 .bold {
         font-size: 22px;
         font-weight: bold;
-        color: #333; }
+        color: #333333; }
     #left-banner-container .product-types .rbc.product p, #left-banner-container .product-types .hybrid.product p {
       font-size: 13px;
       font-style: italic;
@@ -370,7 +370,7 @@ div.section-label {
     font-weight: bold;
     font-style: italic;
     display: block;
-    color: #FFFFFF;
+    color: white;
     text-align: center;
     text-transform: uppercase;
     vertical-align: middle;
@@ -496,7 +496,7 @@ div.section-label {
     height: 0; }
 
 #company-info {
-  color: #555;
+  color: #555555;
   font-family: "Source Sans Pro", sans-serif;
   font-size: 14px;
   min-height: 559px;
@@ -511,7 +511,7 @@ div.section-label {
     font-size: 17px;
     font-style: italic;
     font-weight: bold;
-    color: #555;
+    color: #555555;
     margin-bottom: 20px; }
   #company-info hr {
     margin-top: 45px;
@@ -604,5 +604,3 @@ div.section-label {
       #support-info .right ol li {
         line-height: 19px;
         margin-left: 18px; }
-
-/*# sourceMappingURL=style.css.map */

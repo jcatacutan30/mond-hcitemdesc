@@ -1,15 +1,15 @@
 <!doctype html>
 <html>
-    <head>
+<head>
     <script>
         /**
          * Small
-        var imageDir = ' http://elcellonline.com/listingimages2/FCOU2/';
-        var itemName = 'HTPCR-LT26-FCOU2-HON';
-        var thumbnails = 2;
-        var itemFamily = 'HTPCR-LT26-FCOU2-family';
-        **/
-       //Single type
+         var imageDir = ' http://elcellonline.com/listingimages2/FCOU2/';
+         var itemName = 'HTPCR-LT26-FCOU2-HON';
+         var thumbnails = 2;
+         var itemFamily = 'HTPCR-LT26-FCOU2-family';
+         **/
+            //Single type
         __listingData = {
             "type": "single", //'single', or 'variation'
             "imageDir": "http://elcellonline.com/listingimages2/ARTMAC/",
@@ -49,81 +49,79 @@
     <script src="res/js/lib/angular.min.js"></script>
     <script src="res/js/app.js"></script>
     <link href="res/css/style.css" rel="stylesheet">
-        <link href="res/css/reset.css" rel="stylesheet">
-    </head>
-    <body ng-app="descPage">
-    <div ng-controller="descPageCtrl">
-        <!-- Convert camelCase from directive to dash-case -->
-        <div header-template></div>
-        <div id="body-content" class="hcid-content-width">
-            <div left-sidebar></div>
-            <div id="main-content-container">
-                <div id="product-images-container">
-                    <div id="title-area"><h1>Head Case Designs Hard Back Case Cover For LG G2 D802</h1></div>
-                    <div product-image-area></div>
+    <link href="res/css/reset.css" rel="stylesheet">
+</head>
+<body ng-app="descPage">
+<div ng-controller="descPageCtrl">
+    <!-- Convert camelCase from directive to dash-case -->
+    <div header-template></div>
+    <div id="body-content" class="hcid-content-width">
+        <div left-sidebar></div>
+        <div id="main-content-container">
+            <div id="product-images-container">
+                <div id="title-area"><h1>Head Case Designs Hard Back Case Cover For LG G2 D802</h1></div>
+                <div product-image-area></div>
+            </div>
+            <div id="detail-text-area">
+                <div class="header">
+                    <div ng-click="setActiveDescSubPage('description')" ng-class="{active: activeDescSubPage == 'description'}" class="option"><p>description</p></div>
+                    <div ng-click="setActiveDescSubPage('company')" ng-class="{active: activeDescSubPage == 'company'}" class="option"><p>company</p></div>
+                    <div ng-click="setActiveDescSubPage('support')" ng-class="{active: activeDescSubPage == 'support'}" class="option"><p>support</p></div>
                 </div>
-                <div id="detail-text-area">
-                    <div class="header">
-                        <div ng-click="setActiveDescSubPage('description')" ng-class="{active: activeDescSubPage == 'description'}" class="option"><p>description</p></div>
-                        <div ng-click="setActiveDescSubPage('company')" ng-class="{active: activeDescSubPage == 'company'}" class="option"><p>company</p></div>
-                        <div ng-click="setActiveDescSubPage('support')" ng-class="{active: activeDescSubPage == 'support'}" class="option"><p>support</p></div>
-                    </div>
-                    <div id="desc-subpage">
-                        <div id="description-info" ng-if="activeDescSubPage == 'description'">
-                            <div class="left">
-                                <p>Unique style meets high quality protection with Head Case Designs' top-selling mobile back cases. We know how much you value your mobile device, so we bring you our countless collection of Head Case Designs back cases which will transform your mobile device into a hip and stylish statement piece. Here's why:</p>
-                                <p><span class="emphasize">You name it, we have it!</span> Pick from a selection of our designs which will not only suit your mobile device but best represent your personality and unique sense of style.</p>
-                                <p><span class="emphasize">Portable and light.</span> Head Case Designs back cases are made of high quality and durable hard plastic. Form-fitting and lightweight, Head Case Designs back cases highlight the contour of your mobile device giving it a sleek and compact look. The cases are also ultra-thin that you can hold your mobile device with so much ease wherever you go.</p>
-                                <p><span class="emphasize">Get stylish in a snap.</span> Easily install and remove your new back case with its easy snap-on feature. That means changing from one Head Case Designs back case to the other will be as easy as it can get.</p>
-                                <p><span class="emphasize">No scratch, no bumps.</span> Keep your device away from scratches and sudden bumps with the Head Case Designs back case! Your mobile device will surely thank you for doing it such a huge favour.</p>
-                                <p>Get style, protection and great value for your money with this Head Case Designs back case!</p>
-                                <p class="note">**Please take note that the case covers the micro SIM card slot of your LG G2 D802 and the slot is inaccessible while the phone is in the case.</p>
+                <div id="desc-subpage">
+                    <div id="description-info" ng-if="activeDescSubPage == 'description'">
+                        <div class="left">
+                            <p>Unique style meets high quality protection with Head Case Designs' top-selling mobile back cases. We know how much you value your mobile device, so we bring you our countless collection of Head Case Designs back cases which will transform your mobile device into a hip and stylish statement piece. Here's why:</p>
+                            <p><span class="emphasize">You name it, we have it!</span> Pick from a selection of our designs which will not only suit your mobile device but best represent your personality and unique sense of style.</p>
+                            <p><span class="emphasize">Portable and light.</span> Head Case Designs back cases are made of high quality and durable hard plastic. Form-fitting and lightweight, Head Case Designs back cases highlight the contour of your mobile device giving it a sleek and compact look. The cases are also ultra-thin that you can hold your mobile device with so much ease wherever you go.</p>
+                            <p><span class="emphasize">Get stylish in a snap.</span> Easily install and remove your new back case with its easy snap-on feature. That means changing from one Head Case Designs back case to the other will be as easy as it can get.</p>
+                            <p><span class="emphasize">No scratch, no bumps.</span> Keep your device away from scratches and sudden bumps with the Head Case Designs back case! Your mobile device will surely thank you for doing it such a huge favour.</p>
+                            <p>Get style, protection and great value for your money with this Head Case Designs back case!</p>
+                            <p class="note">**Please take note that the case covers the micro SIM card slot of your LG G2 D802 and the slot is inaccessible while the phone is in the case.</p>
+                        </div>
+                        <div class="right">
+                            <div class="desc-detail">
+                                <h3>Features</h3>
+                                <ul>
+                                    <li>Official Head Case Designs</li>
+                                    <li>Cute Fuzzball design</li>
+                                    <li>Lightweight slim construction</li>
+                                    <li>Glossy with anti-dust coating</li>
+                                    <li>Smooth outer shell finish</li>
+                                    <li>Durable plastic construction</li>
+                                    <li>Access to camera and ports</li>
+                                    <li>Shock & impact protection</li>
+                                    <li>Simple snap-on installation</li>
+                                </ul>
                             </div>
-                            <div class="right">
-                                <div class="desc-detail">
-                                    <h3>Features</h3>
-                                    <ul>
-                                        <li>Official Head Case Designs</li>
-                                        <li>Cute Fuzzball design</li>
-                                        <li>Lightweight slim construction</li>
-                                        <li>Glossy with anti-dust coating</li>
-                                        <li>Smooth outer shell finish</li>
-                                        <li>Durable plastic construction</li>
-                                        <li>Access to camera and ports</li>
-                                        <li>Shock & impact protection</li>
-                                        <li>Simple snap-on installation</li>
-                                    </ul>
-                                </div>
-                                <div class="desc-detail">
-                                    <h3>Supplied</h3>
-                                    <p>1 x Genuine Head Case Back Case</p>
-                                    <p>Phone not supplied</p>
-                                    <p class="note">Check out our Phone Shop on eBay for the largest range of quality mobile phones and accessories to complement the svelte design of your mobile phone.</p>
-                                </div>
-                                <div class="desc-detail">
-                                    <h3>HTC Windows Phone 8S</h3>
-                                    <p class="italic">1 x Genuine Head Case Back Case</p>
-                                </div>
-                                <div class="desc-detail">
-                                    <h3>Save</h3>
-                                    <p class="italic">Free Worldwide Postage</p>
-                                </div>
+                            <div class="desc-detail">
+                                <h3>Supplied</h3>
+                                <p>1 x Genuine Head Case Back Case</p>
+                                <p>Phone not supplied</p>
+                                <p class="note">Check out our Phone Shop on eBay for the largest range of quality mobile phones and accessories to complement the svelte design of your mobile phone.</p>
+                            </div>
+                            <div class="desc-detail">
+                                <h3>HTC Windows Phone 8S</h3>
+                                <p class="italic">1 x Genuine Head Case Back Case</p>
+                            </div>
+                            <div class="desc-detail">
+                                <h3>Save</h3>
+                                <p class="italic">Free Worldwide Postage</p>
                             </div>
                         </div>
-                        <div ng-if="activeDescSubPage == 'company'" company-sub-page></div>
-                        <div ng-if="activeDescSubPage == 'support'" support-sub-page></div>
                     </div>
+                    <div ng-if="activeDescSubPage == 'company'" company-sub-page></div>
+                    <div ng-if="activeDescSubPage == 'support'" support-sub-page></div>
                 </div>
             </div>
-            <div id="bottom-banner">
-                <img ng-src="{{familyImage}}" alt="">
-            </div>
-            <div id="video-container">
-                <a href="#"><img src="res/img/youtube-img.jpg" alt=""></a>
-            </div>
-            <div footer-container></div>
-
         </div>
+        <div id="bottom-banner">
+            <img ng-src="{{familyImage}}" alt="">
+        </div>
+
+        <div footer-container></div>
+
     </div>
-    </body>
+</div>
+</body>
 </html>
