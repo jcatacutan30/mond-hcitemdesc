@@ -410,9 +410,13 @@ div.section-label {
     vertical-align: top;
     border-left: 1px solid #e3e3e3;
     min-height: 400px; }
-    #product-image-area #thumbnails img {
+    #product-image-area #thumbnails img.thumbnail {
       margin: 10px 32px;
-      cursor: pointer; }
+      border: 4px solid white;
+      cursor: pointer;
+      width: 70px; }
+    #product-image-area #thumbnails img.active.thumbnail {
+      border: 4px solid #e3e3e3; }
 
 .featured-items {
   float: left;
