@@ -17,5 +17,7 @@ partials = ([[a for a in p] for p in partial_info])[0][2]
 for partial in partials:
     f = open(partials_dir+partial).read()
     new = re.sub(r"(\<.+?src=[\"'])(.+?)([\"'].*?>)", changesrc, f)
+    new = re.sub(r"(\<.+?hover-src=[\"'])(.+?)([\"'].*?>)", changesrc, f)
+    new = re.sub(r"(\<.+?ng-src=[\"'])(.+?)([\"'].*?>)", changesrc, f)
     new_file = open(partials_dir+partial, 'w')
     new_file.write(new)
