@@ -6,7 +6,6 @@ toValidUrl = (sce, url) ->
 
 angular.module("descPage", [])
 .controller "descPageCtrl", ["$scope", ($scope)->
-  $scope.test = "Hello World!"
   $scope.activeDescSubPage = "description"
   $scope.setActiveDescSubPage = (desc) ->
     $scope.activeDescSubPage = desc
@@ -55,13 +54,27 @@ angular.module("descPage", [])
   replace: true
   link: (scope) ->
     scope.images = []
-    image_count = thumbnails
-    for i in [1..image_count] by 1
-      console.log(i)
-      scope.images.push(imageDir+itemName+"-"+i+".jpg")
-    scope.activeImage=scope.images[0]
-    scope.setActiveImage = (img) ->
-      scope.activeImage = img
+    scope.listingType =__listingData["type"]
+    scope.setActiveImage = (index=0) ->
+      scope.activeIndex = index
+      scope.activeImage = scope.images[index]
+      if  scope.listingType == "variation"
+        scope.activeImageTitle = __listingData.imageNames[index].name
+        console.log(scope.activeImageTitle)
+
+    if scope.listingType == "single"
+      image_count = __listingData.thumbnailsCount
+      for i in [1..image_count] by 1
+        console.log(i)
+        scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
+      scope.activeImage=scope.images[0]
+    else if  scope.listingType == "variation"
+      for image in __listingData.imageNames
+        scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
+      scope.setActiveImage(0)
+
+
+
   }
 ]
 .directive "leftSidebar", ["$sce", ($sce) ->
@@ -73,15 +86,16 @@ angular.module("descPage", [])
 .directive "footerContainer",  ["$sce", ($sce) ->
     return {templateUrl: toValidUrl($sce, "res/partials/footer-container.html"), replace: true}
   ]
-.directive "shopTemplate",  ["$sce", ($sce) ->
-    return {templateUrl: toValidUrl($sce, "res/partials/shop.html"), replace: true}
-  ]
-.directive "topsellersTemplate", ["$sce", ($sce) ->
-    return {templateUrl: toValidUrl($sce, "res/partials/topsellers.html"), replace: true}
-  ]
 .directive "newestTemplate", ["$sce", ($sce) ->
     return {templateUrl: toValidUrl($sce, "res/partials/newest.html"), replace: true}
   ]
 .directive "bottomContentTemplate", ["$sce", ($sce) ->
     return {templateUrl: toValidUrl($sce, "res/partials/bottom-content.html"), replace: true}
   ]
+
+.directive "companySubPage", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/company-sub-page.html"), replace: true}
+]
+.directive "supportSubPage", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/support-sub-page.html"), replace: true}
+]

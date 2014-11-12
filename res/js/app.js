@@ -12,7 +12,6 @@
 
   angular.module("descPage", []).controller("descPageCtrl", [
     "$scope", function($scope) {
-      $scope.test = "Hello World!";
       $scope.activeDescSubPage = "description";
       return $scope.setActiveDescSubPage = function(desc) {
         return $scope.activeDescSubPage = desc;
@@ -73,17 +72,35 @@
         templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
         replace: true,
         link: function(scope) {
-          var i, image_count, _i;
+          var i, image, image_count, _i, _j, _len, _ref;
           scope.images = [];
-          image_count = thumbnails;
-          for (i = _i = 1; _i <= image_count; i = _i += 1) {
-            console.log(i);
-            scope.images.push(imageDir + itemName + "-" + i + ".jpg");
-          }
-          scope.activeImage = scope.images[0];
-          return scope.setActiveImage = function(img) {
-            return scope.activeImage = img;
+          scope.listingType = __listingData["type"];
+          scope.setActiveImage = function(index) {
+            if (index == null) {
+              index = 0;
+            }
+            scope.activeIndex = index;
+            scope.activeImage = scope.images[index];
+            if (scope.listingType === "variation") {
+              scope.activeImageTitle = __listingData.imageNames[index].name;
+              return console.log(scope.activeImageTitle);
+            }
           };
+          if (scope.listingType === "single") {
+            image_count = __listingData.thumbnailsCount;
+            for (i = _i = 1; _i <= image_count; i = _i += 1) {
+              console.log(i);
+              scope.images.push(__listingData.imageDir + __listingData.itemName + "-" + i + ".jpg");
+            }
+            return scope.activeImage = scope.images[0];
+          } else if (scope.listingType === "variation") {
+            _ref = __listingData.imageNames;
+            for (_j = 0, _len = _ref.length; _j < _len; _j++) {
+              image = _ref[_j];
+              scope.images.push(__listingData.imageDir + image.design + "-" + __listingData.imageNameSuffix + ".jpg");
+            }
+            return scope.setActiveImage(0);
+          }
         }
       };
     }
@@ -108,20 +125,6 @@
         replace: true
       };
     }
-  ]).directive("shopTemplate", [
-    "$sce", function($sce) {
-      return {
-        templateUrl: toValidUrl($sce, "res/partials/shop.html"),
-        replace: true
-      };
-    }
-  ]).directive("topsellersTemplate", [
-    "$sce", function($sce) {
-      return {
-        templateUrl: toValidUrl($sce, "res/partials/topsellers.html"),
-        replace: true
-      };
-    }
   ]).directive("newestTemplate", [
     "$sce", function($sce) {
       return {
@@ -133,6 +136,20 @@
     "$sce", function($sce) {
       return {
         templateUrl: toValidUrl($sce, "res/partials/bottom-content.html"),
+        replace: true
+      };
+    }
+  ]).directive("companySubPage", [
+    "$sce", function($sce) {
+      return {
+        templateUrl: toValidUrl($sce, "res/partials/company-sub-page.html"),
+        replace: true
+      };
+    }
+  ]).directive("supportSubPage", [
+    "$sce", function($sce) {
+      return {
+        templateUrl: toValidUrl($sce, "res/partials/support-sub-page.html"),
         replace: true
       };
     }

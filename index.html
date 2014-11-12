@@ -9,7 +9,37 @@
         var thumbnails = 2;
         var itemFamily = 'HTPCR-LT26-FCOU2-family';
         **/
-        var imageDir = ' http://elcellonline.com/listingimages2/ARTMAC/';
+       //Single type
+        __listingData = {
+            "type": "single", //'single', or 'variation'
+            "imageDir": "http://elcellonline.com/listingimages2/ARTMAC/",
+            "itemFamily": "HTPCR-IPH6-ARTMAC-family",
+            "thumbnailsCount": 2,
+            "itemName": "HTPCR-IPH6-ARTMAC-BELA"
+        };
+        //Variation type
+        __listingData = {
+            "type": "variation", //'single', or 'variation'
+            "imageDir": "http://elcellonline.com/listingimages/2014/06/aztec_animal_faces/",
+            "itemFamily": "HTPCR-IPH5-AZAN-family",
+            "imageNameSuffix": 1,
+            "imageNames": [
+                {
+                    "design": "HTPCR-IPH5-AZAN-BEAR",
+                    "name": "Bear"
+                },
+                {
+                    "design": "HTPCR-IPH5-AZAN-LION",
+                    "name": "Lion"
+                },
+                {
+                    "design": "HTPCR-IPH5-AZAN-OWL",
+                    "name": "Owl"
+                }
+            ]
+        };
+
+        var imageDir = 'http://elcellonline.com/listingimages2/ARTMAC/';
         var itemName = 'HTPCR-IPH6-ARTMAC-BELA';
         var thumbnails = 2;
         var itemFamily = 'HTPCR-IPH6-ARTMAC-family';
@@ -39,7 +69,7 @@
                         <div ng-click="setActiveDescSubPage('support')" ng-class="{active: activeDescSubPage == 'support'}" class="option"><p>support</p></div>
                     </div>
                     <div id="desc-subpage">
-                        <div ng-if="activeDescSubPage == 'description'">
+                        <div id="description-info" ng-if="activeDescSubPage == 'description'">
                             <div class="left">
                                 <p>Unique style meets high quality protection with Head Case Designs' top-selling mobile back cases. We know how much you value your mobile device, so we bring you our countless collection of Head Case Designs back cases which will transform your mobile device into a hip and stylish statement piece. Here's why:</p>
                                 <p><span class="emphasize">You name it, we have it!</span> Pick from a selection of our designs which will not only suit your mobile device but best represent your personality and unique sense of style.</p>
@@ -80,8 +110,8 @@
                                 </div>
                             </div>
                         </div>
-                        <div company-sub-page></div>
-                        <div support-sub-page></div>
+                        <div ng-if="activeDescSubPage == 'company'" company-sub-page></div>
+                        <div ng-if="activeDescSubPage == 'support'" support-sub-page></div>
                     </div>
                 </div>
             </div>

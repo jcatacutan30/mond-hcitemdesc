@@ -1,11 +1,11 @@
 <div id="product-image-area">
     <div id="main-product-image">
-        <span id="main-image" zoomable><img ng-src="{{activeImage}}"></span>
+        <h3 ng-if="listingType=='variation'">{{activeImageTitle}}</h3>
+        <span id="main-image" zoomable><img ng-class="listingType" ng-src="{{activeImage}}"></span>
     </div>
     <div id="thumbnails">
         <div ng-repeat="image in images">
-            <img class="thumbnail" ng-src="{{image}}" alt="" ng-click="setActiveImage(image)" width="64">
+            <img class="thumbnail" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)" width="64">
         </div>
-
     </div>
 </div>
