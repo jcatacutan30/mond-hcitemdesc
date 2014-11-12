@@ -12,13 +12,16 @@ angular.module("descPage", [])
     $scope.activeDescSubPage = desc
 ]
 .directive "hoverSrc", ->
-  return {
-    restrict: 'A'
-    link: (scope, elem, attrs) ->
-      origSrc = attrs.src
-      elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
-      elem.on("mouseleave", -> elem.attr("src", origSrc))
-  }
+      return {
+        restrict: 'A'
+        link: (scope, elem, attrs) ->
+          origSrc = attrs.src
+          elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
+          elem.on("mouseleave", -> elem.attr("src", origSrc))
+          #preload hover image in advance
+          a = new Image()
+          a.src=attrs.hoverSrc
+      }
 .directive "zoomable", ["$timeout","$interval", "$sce", ($timeout, $interval, $sce)->
     return {
     restrict: 'A'

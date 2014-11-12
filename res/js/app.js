@@ -20,14 +20,16 @@
     return {
       restrict: 'A',
       link: function(scope, elem, attrs) {
-        var origSrc;
+        var a, origSrc;
         origSrc = attrs.src;
         elem.on("mouseenter", function() {
           return elem.attr("src", attrs.hoverSrc);
         });
-        return elem.on("mouseleave", function() {
+        elem.on("mouseleave", function() {
           return elem.attr("src", origSrc);
         });
+        a = new Image();
+        return a.src = attrs.hoverSrc;
       }
     };
   }).directive("zoomable", [
