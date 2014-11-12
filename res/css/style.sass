@@ -1,5 +1,4 @@
 @import url(http://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic)
-
 .hcid-content-width
   width: 1043px
   margin: 0 auto 0 auto
@@ -39,6 +38,16 @@
         font-weight: 600
         font-size: 14px
         line-height: 17px
+      .live-chat:hover
+        a
+          color: #9ee845
+      .email:hover
+        a
+          color: #9ee845
+      .live-chat:hover::before
+        background: url('../img/live-chat-hover.png')
+      .email:hover::before
+        background: url('../img/email-hover.png')
       .live-chat::before
         content: " "
         display: inline-block
@@ -55,8 +64,6 @@
         background: url('../img/email.png')
         margin-right: 5px
         vertical-align: middle
-
-
     ul>li
       display: inline-block
     ul>li:not(:first-child)
@@ -171,7 +178,7 @@
   img
     display: block
   .product-types
-    margin-top: 10px
+    margin-top: 9px
     width: 183px
     min-height: 100px
     border: 1px solid #e3e3e3
@@ -183,6 +190,8 @@
       font-family: 'Source Sans Pro', sans-serif
       text-align: center
       h1
+        margin-top: 11px
+        margin-bottom: 10px
         font-size: 22px
         line-height: 18px
         color: #777777
@@ -195,6 +204,7 @@
         font-size: 13px
         font-style: italic
         color: #8d8d8d
+        margin-bottom: 15px
     .rbc.product,.hybrid.product
       h1
         font-size: 18px
@@ -211,10 +221,18 @@
         color: #8d8d8d
     .product:hover
       h1
+        color: #518a17
         .bold
           color: #518a17
+      p
+        color: #518a17
     .product:not(:last-child)
       margin-bottom: 20px
+    .hybrid.product
+      h1:nth-child(1)
+        margin-bottom: 0
+      h1:nth-child(2)
+        margin-top: 2px
 #main-content-container
   display: inline-block
   width: 848px
@@ -270,58 +288,64 @@
     clear: both
     content: ' '
 #desc-subpage
-  .left
-    display: inline-block
-    width: 551px
-    p
-      font-size: 14px
-      color: #545454
-      font-family: "Source Sans Pro", sans-serif
-      margin: 44px 26px 0px 24px
-      span.emphasize
-        font-style: italic
-        font-weight: bold
-        color: #669917
-    p.note
-      font-style: italic
-      color: #669917
-  .right
-    vertical-align: top
-    display: inline-block
-    margin: 19px auto auto 10px
-    border-left: 1px solid #e3e3e3
-    width: 275px
-    .desc-detail
-      margin-left: 38px
-      font-family: "Source Sans Pro", sans-serif
-      font-size: 14px
-      color: #545454
-      width: 225px
-      margin-bottom: 20px
+  #description-info
+    .left
+      display: inline-block
+      width: 551px
+      p:first-child
+        margin-top: 44px
       p
-        margin-top: 4px
+        font-size: 14px
+        color: #545454
+        font-family: "Source Sans Pro", sans-serif
+        line-height: 22px
+        margin: 22px 26px 0px 24px
+        span.emphasize
+          font-style: italic
+          font-weight: bold
+          color: #669917
       p.note
         font-style: italic
         color: #669917
-      p.italic
+    .right
+      min-height: 600px
+      vertical-align: top
+      display: inline-block
+      margin: 19px auto auto 10px
+      border-left: 1px solid #e3e3e3
+      width: 275px
+      .desc-detail
+        margin-left: 38px
+        font-family: "Source Sans Pro", sans-serif
+        font-size: 14px
+        color: #545454
+        width: 225px
+        margin-bottom: 20px
+        p
+          margin-top: 4px
+        p.note
+          font-style: italic
+          color: #669917
+        p.italic
+          font-style: italic
+      .desc-detail:not(:first-child)
+        border-top: 1px solid #e3e3e3
+      h3
+        font-size: 17px
+        font-weight: bold
         font-style: italic
-    .desc-detail:not(:first-child)
-      border-top: 1px solid #e3e3e3
-    h3
-      font-size: 17px
-      font-weight: bold
-      font-style: italic
-      color: #545454
-      line-height: 16px
-      margin-top: 20px
-      margin-bottom: 9px
-    ul
-      list-style-image: url("../img/check.png")
-      margin-left: 22px
-      font-style: italic
+        color: #545454
+        line-height: 16px
+        margin-top: 20px
+        margin-bottom: 9px
+      ul
+        list-style-image: url("../img/check.png")
+        margin-left: 22px
+        font-style: italic
 
 #bottom-banner
   margin: 10px auto
+  text-align: center
 #video-container
   margin: 10px auto
   text-align: center
@@ -358,3 +382,219 @@ div.section-label
   font-family: "Source Sans Pro", sans-serif
   line-height: 20px
   margin-bottom: 40px
+  margin-top: 185px
+
+#product-image-area
+  margin-top: 34px
+  #main-product-image
+    width: 584px
+    display: inline-block
+    text-align: center
+    img
+      width: 500px
+      height: 500px
+    #main-image
+      display: inline-block
+      position: relative
+      margin-top: 25px
+      .zoomImg
+        cursor: move
+  #thumbnails
+    width: 249px
+    display: inline-block
+    vertical-align: top
+    border-left: 1px solid #e3e3e3
+    min-height: 400px
+    img
+      margin: 10px 32px
+      cursor: pointer
+
+.featured-items
+  float: left
+  width: 174px
+  background: url("../img/separator.jpg") top right repeat-y
+
+.featured-items-last
+  float: left
+  width: 173px
+
+.featured-items a, .featured-items-last a
+  text-decoration: none
+
+.featured-items a:hover, .featured-items-last a:hover
+  text-decoration: underline
+
+.featured-content
+  width: 152px
+  padding: 35px 0 0 10px
+  margin: 0
+  span
+    font-size: 12px
+    font-family: Arial, Tahoma
+    color: #002398
+
+.pp-btn
+  padding: 0
+  margin: 0 0 0 2px
+
+.content-left
+  float: left
+  width: 105px
+  padding: 5px 0 0 0
+  margin: 0
+  span
+    color: #6f6f6f
+
+.black
+  color: #161616
+
+.content-right
+  float: left
+  width: 45px
+  padding: 9px 0 0 0
+  margin: 0
+  div
+    font-size: 12px
+    font-family: Arial, Tahoma
+    color: #6f6f6f
+    text-decoration: line-through
+  span
+    font-size: 12px
+    font-family: Arial, Tahoma
+    color: #6f6f6f
+
+div.section-label
+  background: #80bd37
+  height: 41px
+  width: 260px
+  left: 0
+  right: 0
+  margin: 0 auto 0 auto
+  span
+    font-family: "Source Sans Pro", sans-serif
+    font-weight: bold
+    font-style: italic
+    display: block
+    color: white
+    text-align: center
+    text-transform: uppercase
+    vertical-align: middle
+    line-height: 41px
+    font-size: 14px
+  .clearer
+    clear: both
+    overflow: hidden
+    height: 0
+
+//company info css
+#company-info
+  color: #555
+  font-family: "Source Sans Pro", sans-serif
+  font-size: 14px
+  p
+    line-height: 22px
+    margin-bottom: 33px
+  p:last-child
+    width: 573px
+  h3
+    font-size: 17px
+    font-style: italic
+    font-weight: bold
+    color: #555
+    margin-bottom: 20px
+  min-height: 559px
+  width: 778px
+  //background: #EEE
+  margin: 47px auto 33px
+  hr
+    margin-top: 45px
+    margin-bottom: 40px
+    color: #e3e3e3
+    border-top: 1px
+  #company-ecell
+    float: left
+    clear: both
+  .clear
+    clear: both
+  #company-headcase
+    float: right
+    clear: both
+//support info css
+#support-info
+  min-height: 638px
+  font-family: "Source Sans Pro", sans-serif
+  .left
+    display: inline-block
+    width: 551px
+    h3:first-child
+      margin-top: 44px
+    h3
+      margin-left: 24px
+      font-size: 17px
+      font-weight: bold
+      font-style: italic
+      color: #545454
+      line-height: 16px
+      margin-top: 20px
+      margin-bottom: 9px
+    p
+      font-size: 14px
+      color: #545454
+      font-family: "Source Sans Pro", sans-serif
+      line-height: 22px
+      margin: 22px 26px 0px 24px
+      span.emphasize
+        font-style: italic
+        font-weight: bold
+        color: #669917
+    p.note
+      font-style: italic
+      color: #669917
+  .right
+    .wrapper
+      width: 235px
+      margin: 0 auto
+    color: #545454
+    font-family: "Source Sans Pro", sans-serif
+    font-size: 14px
+    vertical-align: top
+    display: inline-block
+    margin: 19px auto auto 10px
+    border-left: 1px solid #e3e3e3
+    width: 275px
+    min-height: 600px
+    p
+      line-height: 19px
+      margin: 32px 0
+    .desc-detail
+      margin-left: 38px
+      font-family: "Source Sans Pro", sans-serif
+      font-size: 14px
+      color: #545454
+      width: 225px
+      margin-bottom: 20px
+      p
+        margin-top: 4px
+      p.note
+        font-style: italic
+        color: #669917
+      p.italic
+        font-style: italic
+    .desc-detail:not(:first-child)
+      border-top: 1px solid #e3e3e3
+    h3
+      font-size: 17px
+      font-weight: bold
+      font-style: italic
+      color: #545454
+      line-height: 16px
+      margin-top: 20px
+      margin-bottom: 9px
+    ul>li
+      line-height: 22px
+    ol
+      list-style-type: decimal
+      li
+        line-height: 19px
+        margin-left: 18px
+
