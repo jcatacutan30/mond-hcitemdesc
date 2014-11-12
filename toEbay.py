@@ -21,7 +21,7 @@ prepend = """
 
 def changesrc(match):
     url=match.group(2)
-    if url.startswith("http") or url.startswith("//"): 
+    if url.startswith("http") or url.startswith("//") or url.startswith("{{"):
         return match.group()
     else:
         new_url = remote_root+"/"+url
