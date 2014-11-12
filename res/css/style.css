@@ -393,6 +393,8 @@ div.section-label {
     width: 584px;
     display: inline-block;
     text-align: center; }
+    #product-image-area #main-product-image h3 {
+      margin: 30px; }
     #product-image-area #main-product-image img {
       width: 500px;
       height: 500px; }
