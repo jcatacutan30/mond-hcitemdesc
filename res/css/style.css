@@ -398,7 +398,11 @@ div.section-label {
     display: inline-block;
     text-align: center; }
     #product-image-area #main-product-image h3 {
-      margin: 30px; }
+      margin: 15px 0 45px 0;
+      font-family: "Source Sans Pro", sans-serif;
+      font-style: italic;
+      color: #333333;
+      text-transform: uppercase; }
     #product-image-area #main-product-image img {
       width: 500px;
       height: 500px; }
