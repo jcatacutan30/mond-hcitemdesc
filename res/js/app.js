@@ -4,6 +4,8 @@
 
   REMOTE_ROOT = '//elcellonline.com/item_desc/';
 
+  REMOTE_ROOT = '';
+
   toValidUrl = function(sce, url) {
     return sce.trustAsResourceUrl(REMOTE_ROOT + url);
   };
