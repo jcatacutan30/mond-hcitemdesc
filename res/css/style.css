@@ -426,10 +426,18 @@ div.section-label {
   float: left;
   width: 174px;
   background: url("../img/separator.jpg") top right repeat-y; }
+  .featured-items img:first-child {
+    display: block;
+    margin: 0 auto;
+    width: 140px; }
 
 .featured-items-last {
   float: left;
   width: 173px; }
+  .featured-items-last img:first-child {
+    display: block;
+    margin: 0 auto;
+    width: 140px; }
 
 .featured-items a, .featured-items-last a {
   text-decoration: none; }
