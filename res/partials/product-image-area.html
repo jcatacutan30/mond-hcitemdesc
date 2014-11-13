@@ -1,7 +1,7 @@
 <div id="product-image-area">
     <div id="main-product-image">
         <span id="main-image" zoomable><img ng-class="listingType" ng-src="{{activeImage}}"></span>
-        <h3 ng-if="listingType=='variation'">{{activeImageTitle}}</h3>
+        <h3 id="design-child-name" ng-if="listingType=='variation'">{{activeImageTitle}}</h3>
     </div>
     <div id="thumbnails">
         <div ng-repeat="image in images">
