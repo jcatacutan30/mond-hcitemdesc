@@ -431,18 +431,20 @@ div.section-label {
   float: left;
   width: 174px;
   background: url("../img/separator.jpg") top right repeat-y; }
-  .featured-items img:first-child {
-    display: block;
-    margin: 0 auto;
-    width: 140px; }
+
+.featured-items > a > img:first-child {
+  display: block;
+  margin: 0 auto;
+  width: 140px; }
 
 .featured-items-last {
   float: left;
   width: 173px; }
-  .featured-items-last img:first-child {
-    display: block;
-    margin: 0 auto;
-    width: 140px; }
+
+.featured-items-last > a > img:first-child {
+  display: block;
+  margin: 0 auto;
+  width: 140px; }
 
 .featured-items a, .featured-items-last a {
   text-decoration: none; }
@@ -468,6 +470,8 @@ div.section-label {
   width: 85px;
   padding: 5px 0 0 0;
   margin: 0; }
+  .content-left img {
+    vertical-align: -6px; }
   .content-left span {
     color: #6f6f6f; }
 
@@ -476,7 +480,7 @@ div.section-label {
 
 .content-right {
   float: left;
-  width: 55px;
+  width: 57px;
   padding: 9px 0 0 0;
   margin: 0; }
   .content-right div {
