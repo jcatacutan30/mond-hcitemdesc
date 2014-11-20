@@ -314,7 +314,6 @@
     font-style: italic;
     color: #669917; }
 #desc-subpage #description-info .right {
-  overflow-y: scroll;
   min-height: 600px;
   vertical-align: top;
   display: inline-block;
