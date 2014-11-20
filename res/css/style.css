@@ -296,9 +296,11 @@
   overflow-y: scroll;
   display: inline-block;
   width: 551px;
-  height: 645px; }
+  height: 595px;
+  margin-top: 20px;
+  margin-bottom: 26px; }
   #desc-subpage #description-info .left p:first-child {
-    margin-top: 25px; }
+    margin-top: 0px; }
   #desc-subpage #description-info .left p {
     font-size: 14px;
     color: #545454;
