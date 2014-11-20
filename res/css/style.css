@@ -293,10 +293,9 @@
     content: " "; }
 
 #desc-subpage #description-info .left {
-  overflow-y: scroll;
   display: inline-block;
   width: 551px;
-  height: 595px;
+  height: 600px;
   margin-top: 20px;
   margin-bottom: 26px; }
   #desc-subpage #description-info .left p:first-child {
@@ -315,6 +314,7 @@
     font-style: italic;
     color: #669917; }
 #desc-subpage #description-info .right {
+  overflow-y: scroll;
   min-height: 600px;
   vertical-align: top;
   display: inline-block;
@@ -523,6 +523,7 @@ div.section-label {
   color: #555555;
   font-family: "Source Sans Pro", sans-serif;
   font-size: 14px;
+  height: 565px;
   min-height: 559px;
   width: 778px;
   margin: 47px auto 33px; }
@@ -556,7 +557,10 @@ div.section-label {
   font-family: "Source Sans Pro", sans-serif; }
   #support-info .left {
     display: inline-block;
-    width: 551px; }
+    width: 551px;
+    height: 600px;
+    margin-top: 20px;
+    margin-bottom: 26px; }
     #support-info .left h3:first-child {
       margin-top: 44px; }
     #support-info .left h3 {
