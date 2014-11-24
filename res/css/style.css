@@ -7,13 +7,14 @@
   position: relative;
   background: #2a2a2a;
   height: 138px;
-  width: 100%; }
+  width: 1043px;
+  margin: 0 auto 0 auto; }
 
 #contact-info {
   height: 35px;
   width: 572px;
   position: absolute;
-  right: 0;
+  right: 30px;
   top: 30px;
   text-align: right; }
   #contact-info div {
@@ -113,7 +114,6 @@
   #search-bar img {
     vertical-align: middle; }
   #search-bar input[type="submit"] {
-    opacity: 1;
     position: absolute;
     right: 0px;
     top: 0px;
