@@ -7,14 +7,14 @@
   position: relative;
   background: #2a2a2a;
   height: 138px;
-  width: 1043px;
+  width: 100%;
   margin: 0 auto 0 auto; }
 
 #contact-info {
   height: 35px;
   width: 572px;
   position: absolute;
-  right: 30px;
+  right: 0;
   top: 30px;
   text-align: right; }
   #contact-info div {
