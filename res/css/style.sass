@@ -352,8 +352,19 @@
 #large-lineup-banner
   margin: 10px auto
   text-align: center
+  vertical-align: middle
+  width: 850px
+  height: 300px
+  border: 1px solid #e3e3e3
   img
-    width: 850px
+    display: inline-block
+    max-width: 800px
+    vertical-align: middle
+#large-lineup-banner::before
+  display: inline-block
+  height: 100%
+  content: " "
+  vertical-align: middle
 //bottom-banner legacy DELETE WHEN OVERRIDDEN
 #bottom-banner
   margin: 10px auto
