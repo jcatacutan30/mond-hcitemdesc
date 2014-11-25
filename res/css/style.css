@@ -420,7 +420,7 @@ div.section-label {
       #product-image-area #main-product-image #main-image .zoomImg {
         cursor: move; }
   #product-image-area #thumbnails {
-    width: 100px;
+    width: 140px;
     display: inline-block;
     vertical-align: top;
     border-left: 1px solid #e3e3e3;
@@ -429,7 +429,7 @@ div.section-label {
       margin: 10px 32px;
       border: 5px solid white;
       cursor: pointer;
-      width: 90px; }
+      width: 120px; }
     #product-image-area #thumbnails img.active.thumbnail {
       border: 5px solid #e3e3e3; }
 
