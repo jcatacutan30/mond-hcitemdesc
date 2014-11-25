@@ -73,6 +73,9 @@
                 <div id="title-area"><h1>Head Case Designs Gel Back Case Cover for Apple iPhone 5S</h1></div>
                 <div product-image-area></div>
             </div>
+            <div id="large-lineup-banner">
+                <img ng-src="{{familyImage}}" alt="">
+            </div>
             <div id="detail-text-area">
                 <div class="header">
                     <div ng-click="setActiveDescSubPage('description')" ng-class="{active: activeDescSubPage == 'description'}" class="option"><p>description</p></div>
@@ -123,9 +126,6 @@
                     <div ng-if="activeDescSubPage == 'support'" support-sub-page></div>
                 </div>
             </div>
-        </div>
-        <div id="large-lineup-banner">
-            <img ng-src="{{familyImage}}" alt="">
         </div>
         <div footer-container></div>
     </div>
