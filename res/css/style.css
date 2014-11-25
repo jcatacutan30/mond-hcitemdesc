@@ -357,16 +357,17 @@
   height: 286px;
   border: 1px solid #e3e3e3; }
   #large-lineup-banner img {
-    display: inline-block;
-    max-width: 844px;
+    display: inline;
+    max-width: 840px;
     vertical-align: middle;
-    text-align: center; }
+    text-align: center;
+    margin-left: 3px; }
 
-#large-lineup-banner::before {
+#large-lineup-banner::after {
   display: inline-block;
   height: 100%;
   content: " ";
-  text-indent: 9999px;
+  text-indent: -9999px;
   vertical-align: middle; }
 
 #bottom-banner {
