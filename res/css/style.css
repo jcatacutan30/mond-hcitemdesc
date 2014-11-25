@@ -349,6 +349,12 @@
     margin-left: 22px;
     font-style: italic; }
 
+#large-lineup-banner {
+  margin: 10px auto;
+  text-align: center; }
+  #large-lineup-banner img {
+    width: 848px; }
+
 #bottom-banner {
   margin: 10px auto;
   text-align: center; }
