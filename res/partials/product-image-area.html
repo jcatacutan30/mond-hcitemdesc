@@ -3,7 +3,12 @@
         <div id="main-product-image">
             <span id="main-image" zoomable><img ng-class="listingType" ng-src="{{activeImage}}"></span>
         </div>
-        <div id="thumbnails">
+        <div ng-if="images.length < 4" id="thumbnails">
+            <div ng-repeat="image in images">
+                <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">
+            </div>
+        </div>
+        <div ng-if="images.length > 4" id="thumbnails" class="long-tn-container">
             <div ng-repeat="image in images">
                 <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">
             </div>

@@ -447,12 +447,19 @@ div.section-label {
     border-left: 1px solid #e3e3e3;
     min-height: 400px; }
     #product-image-area #thumbnails img.thumbnail {
-      margin: 10px 32px;
+      margin: 10px 26px;
       border: 5px solid white;
       cursor: pointer;
       width: 120px; }
     #product-image-area #thumbnails img.active.thumbnail {
       border: 5px solid #e3e3e3; }
+  #product-image-area #thumbnails.long-tn-container {
+    height: 400px;
+    width: 160px;
+    overflow-y: hidden;
+    overflow-x: hidden; }
+    #product-image-area #thumbnails.long-tn-container img.thumbnail {
+      margin: 10px 0px 10px 26px; }
 
 .featured-items {
   float: left;
