@@ -244,18 +244,22 @@
 
 #product-images-container {
   vertical-align: top;
-  border: 1px solid #e3e3e3;
   min-height: 150px;
   width: 848px;
   display: inline-block; }
+  #product-images-container #title-area {
+    background: #80bd37;
+    height: 43px; }
   #product-images-container h1 {
     text-align: center;
     font-size: 20px;
     font-weight: bold;
     font-style: italic;
     font-family: "Source Sans Pro", sans-serif;
-    margin-top: 20px;
-    text-transform: uppercase; }
+    margin-top: 0px;
+    padding: 11px 0px;
+    text-transform: uppercase;
+    color: white; }
 
 #detail-text-area {
   min-height: 150px;
@@ -415,7 +419,10 @@ div.section-label {
   margin-top: 185px; }
 
 #product-image-area {
-  margin-top: 34px; }
+  padding-top: 34px;
+  border-left: 1px solid #e3e3e3;
+  border-right: 1px solid #e3e3e3;
+  border-bottom: 1px solid #e3e3e3; }
   #product-image-area #tn-image-container {
     width: 750px;
     margin: 0 auto; }
