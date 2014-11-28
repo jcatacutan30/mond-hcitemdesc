@@ -17,7 +17,7 @@
       };
       return $interval(function() {
         return ds.resizeIt();
-      }, 5000);
+      }, 2000);
     }
   ]).directive("hoverSrc", function() {
     return {
