@@ -9,15 +9,12 @@
   };
 
   angular.module("descPage", []).controller("descPageCtrl", [
-    "$scope", "$timeout", "$interval", "$sce", function($scope, $timeout, $interval, $sce) {
+    "$scope", "$timeout", "$interval", "$sce", function($scope) {
       $scope.activeDescSubPage = "description";
       $scope.familyImage = __listingData.imageDir + __listingData.itemFamily + ".jpg";
-      $scope.setActiveDescSubPage = function(desc) {
+      return $scope.setActiveDescSubPage = function(desc) {
         return $scope.activeDescSubPage = desc;
       };
-      return $interval(function() {
-        return ds.resizeIt();
-      }, 2000);
     }
   ]).directive("hoverSrc", function() {
     return {
