@@ -5,11 +5,16 @@ toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 
 angular.module("descPage", [])
-.controller "descPageCtrl", ["$scope", ($scope)->
+.controller "descPageCtrl", ["$scope","$timeout","$interval", "$sce", ($scope, $timeout, $interval, $sce) ->
   $scope.activeDescSubPage = "description"
   $scope.familyImage = __listingData.imageDir + __listingData.itemFamily + ".jpg"
   $scope.setActiveDescSubPage = (desc) ->
     $scope.activeDescSubPage = desc
+  $interval(
+    ->
+      ds.resizeIt()
+    ,5000
+  )
 ]
 .directive "hoverSrc", ->
       return {
