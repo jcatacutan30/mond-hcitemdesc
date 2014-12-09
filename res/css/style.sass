@@ -1,4 +1,6 @@
-@import url(http://fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic)
+@import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic)
+$main-color: #80bd37
+$border-color: #e3e3e3
 .hcid-content-width
   width: 1043px
   margin: 0 auto 0 auto
@@ -28,13 +30,11 @@
       font-size: 20px
       line-height: 17px
       font-style: italic
-
     ul
       text-transform: uppercase
-
       a
         text-decoration: underline
-        color: #80bd37
+        color: $main-color
         font-style: italic
         font-weight: 600
         font-size: 14px
@@ -68,7 +68,7 @@
     ul>li
       display: inline-block
     ul>li:not(:first-child)
-      border-left: 1px solid #80bd37
+      border-left: 1px solid $main-color
       padding-left: 12px
     ul>li:not(:last-child)
       padding-right: 12px
@@ -160,7 +160,7 @@
   margin: 10px auto
   font-size: 0 //inline-hack
   height: 79px
-  border-bottom: 5px solid #80bd37
+  border-bottom: 5px solid $main-color
   .banner
     margin-left: 9px
   a:first-child .banner
@@ -182,12 +182,12 @@
     margin-top: 9px
     width: 183px
     min-height: 100px
-    border: 1px solid #e3e3e3
+    border: 1px solid $border-color
     a
       text-decoration: none
     .product
       cursor: pointer
-      border-bottom: 1px dotted #e3e3e3
+      border-bottom: 1px dotted $border-color
       font-family: 'Source Sans Pro', sans-serif
       text-align: center
       h1
@@ -246,7 +246,7 @@
   width: 848px
   display: inline-block
   #title-area
-    background: #80bd37
+    background: $main-color
     height: 43px
   h1
     text-align: center
@@ -260,9 +260,9 @@
 #detail-text-area
   min-height: 150px
   width: 848px
-  border-bottom: 1px solid #e3e3e3
-  border-left: 1px solid #e3e3e3
-  border-right: 1px solid #e3e3e3
+  border-bottom: 1px solid $border-color
+  border-left: 1px solid $border-color
+  border-right: 1px solid $border-color
   margin-top: 10px
   .option
     cursor: pointer
@@ -270,8 +270,8 @@
     text-align: center
     width: 282px
     height: 47px
-    border-top: 5px solid #e3e3e3
-    border-bottom: 1px solid #e3e3e3
+    border-top: 5px solid $border-color
+    border-bottom: 1px solid $border-color
     p
       line-height: 47px
       font-size: 16px
@@ -281,13 +281,13 @@
       font-weight: bold
       font-style: italic
   .option.active
-    border-top: 5px solid #80bd37
+    border-top: 5px solid $main-color
     border-bottom: none
     p
-      color: #80bd37
+      color: $main-color
 
   .option:not(:last-child)
-    border-right: 1px solid #e3e3e3
+    border-right: 1px solid $border-color
 
   .header::after
     display: block
@@ -321,7 +321,7 @@
       vertical-align: top
       display: inline-block
       margin: 18px auto auto 10px
-      border-left: 1px solid #e3e3e3
+      border-left: 1px solid $border-color
       width: 275px
       .desc-detail
         margin-left: 28px
@@ -338,7 +338,7 @@
         p.italic
           font-style: italic
       .desc-detail:not(:first-child)
-        border-top: 1px solid #e3e3e3
+        border-top: 1px solid $border-color
       h3
         font-size: 17px
         font-weight: bold
@@ -358,7 +358,7 @@
   vertical-align: middle
   width: 850px
   height: 286px
-  border: 1px solid #e3e3e3
+  border: 1px solid $border-color
   img
     display: inline
     max-width: 840px
@@ -381,13 +381,13 @@
   text-align: center
   img
     margin: 10px auto
-  border: 1px solid #e3e3e3
+  border: 1px solid $border-color
 #featured-designs
   min-height: 200px
   background: url('../img/top-shadow-bg.png') no-repeat center top
 
 div.section-label
-  background: #80bd37
+  background: $main-color
   height: 41px
   width: 260px
   left: 0
@@ -416,9 +416,9 @@ div.section-label
 
 #product-image-area
   padding-top: 34px
-  border-left: 1px solid #e3e3e3
-  border-right: 1px solid #e3e3e3
-  border-bottom: 1px solid #e3e3e3
+  border-left: 1px solid $border-color
+  border-right: 1px solid $border-color
+  border-bottom: 1px solid $border-color
   #tn-image-container
     width: 750px
     margin: 0 auto
@@ -447,7 +447,7 @@ div.section-label
     width: 140px
     display: inline-block
     vertical-align: top
-    border-left: 1px solid #e3e3e3
+    border-left: 1px solid $border-color
     min-height: 400px
     img.thumbnail
       margin: 10px 26px
@@ -455,7 +455,7 @@ div.section-label
       cursor: pointer
       width: 120px
     img.active.thumbnail
-      border: 5px solid #e3e3e3
+      border: 5px solid $border-color
   #thumbnails.long-tn-container
     height: 400px
     width: 160px
@@ -528,7 +528,7 @@ div.section-label
     color: #6f6f6f
 
 div.section-label
-  background: #80bd37
+  background: $main-color
   height: 41px
   width: 260px
   left: 0
@@ -574,7 +574,7 @@ div.section-label
   hr
     margin-top: 45px
     margin-bottom: 40px
-    color: #e3e3e3
+    color: $border-color
     border-top: 1px
   #company-ecell
     float: left
@@ -628,7 +628,7 @@ div.section-label
     vertical-align: top
     display: inline-block
     margin: 19px auto auto 10px
-    border-left: 1px solid #e3e3e3
+    border-left: 1px solid $border-color
     width: 275px
     min-height: 600px
     p
@@ -649,7 +649,7 @@ div.section-label
       p.italic
         font-style: italic
     .desc-detail:not(:first-child)
-      border-top: 1px solid #e3e3e3
+      border-top: 1px solid $border-color
     h3
       font-size: 17px
       font-weight: bold
