@@ -5,44 +5,49 @@
 
 #hcid-header {
   position: relative;
-  background: #2a2a2a;
+  background: white;
   height: 138px;
   width: 100%;
   margin: 0 auto 0 auto; }
 
 #contact-info {
   height: 35px;
-  width: 572px;
+  width: 800px;
   position: absolute;
-  right: 0;
-  top: 30px;
+  right: 15px;
+  top: 40px;
   text-align: right; }
   #contact-info div {
     display: inline-block; }
   #contact-info div:not(:last-child) {
-    margin-right: 6px; }
+    margin-right: 3px; }
+  #contact-info .flag-container, #contact-info .contact-number {
+    vertical-align: middle; }
   #contact-info #customer-support {
-    color: white;
+    color: #656565;
     font-family: "Source Sans Pro", sans-serif;
     margin-right: 15px; }
     #contact-info #customer-support h3 {
       text-transform: uppercase;
-      font-size: 20px;
+      font-size: 18px;
       line-height: 17px;
-      font-style: italic; }
+      font-style: italic;
+      font-weight: bold;
+      display: inline-block; }
     #contact-info #customer-support ul {
-      text-transform: uppercase; }
+      text-transform: uppercase;
+      display: inline-block; }
       #contact-info #customer-support ul a {
         text-decoration: underline;
-        color: #80bd37;
+        color: #656565;
         font-style: italic;
         font-weight: 600;
         font-size: 14px;
         line-height: 17px; }
       #contact-info #customer-support ul .live-chat:hover a {
-        color: #9ee845; }
+        color: #3367bf; }
       #contact-info #customer-support ul .email:hover a {
-        color: #9ee845; }
+        color: #3367bf; }
       #contact-info #customer-support ul .live-chat:hover::before {
         background: url("../img/live-chat-hover.png"); }
       #contact-info #customer-support ul .email:hover::before {
@@ -66,7 +71,7 @@
     #contact-info #customer-support ul > li {
       display: inline-block; }
     #contact-info #customer-support ul > li:not(:first-child) {
-      border-left: 1px solid #80bd37;
+      border-left: 1px solid #284a9e;
       padding-left: 12px; }
     #contact-info #customer-support ul > li:not(:last-child) {
       padding-right: 12px; }
@@ -78,12 +83,12 @@
     display: inline-block;
     margin-right: 3px; }
   #contact-info .phone-number {
-    font-size: 20px;
+    font-size: 18px;
     line-height: 14px;
     font-style: italic;
     font-weight: bold;
     font-family: "Source Sans Pro", sans-serif;
-    color: white; }
+    color: #656565; }
     #contact-info .phone-number p {
       margin: 0; }
   #contact-info .location {
@@ -95,18 +100,30 @@
     #contact-info .location p {
       margin: 0; }
 
-#green-bar {
-  background: url("../img/sub-head-bg.png") repeat-x;
-  height: 44px;
+#header-bar {
+  background: url("../img/bar.jpg") right no-repeat;
+  height: 54px;
   position: relative; }
-  #green-bar #hc-shop {
+  #header-bar #hc-shop {
     display: inline-block;
-    margin-left: 196px; }
+    margin-left: 263px; }
 
 #search-bar {
   position: absolute;
   right: 17px;
-  top: 12px; }
+  top: 12px;
+  -ms-input-placeholder-font-family: "Source Sans Pro", sans-serif;
+  -ms-input-placeholder-font-style: italic;
+  -ms-input-placeholder-color: #525252; }
+  #search-bar::before {
+    display: inline-block;
+    content: "Search our shop";
+    text-transform: uppercase;
+    font-size: 12px;
+    color: #656565;
+    margin-right: 11px; }
+  #search-bar form {
+    display: inline-block; }
   #search-bar form {
     position: relative; }
   #search-bar .sprite {
@@ -129,21 +146,21 @@
     font-style: italic;
     border: 0;
     margin: 0;
-    color: white;
-    height: 24px;
+    color: #525252;
+    height: 26px;
     width: 170px;
-    background: #6bad29 url("../img/search.png") 195px center no-repeat;
+    background: #fafafa url("../img/search.png") 195px center no-repeat;
     padding: 0 30px 0 20px;
     border-radius: 25px;
     outline: 0; }
   #search-bar ::-webkit-input-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: white; }
+    color: #525252; }
   #search-bar ::-moz-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: white; }
+    color: #525252; }
 
 .bottom {
   position: absolute;
@@ -156,15 +173,21 @@
 #logo-container {
   position: absolute;
   z-index: 1;
-  left: 15px; }
+  left: 35px;
+  top: 44px; }
 
 #top-banner-container {
   margin: 10px auto;
   font-size: 0;
   height: 79px;
-  border-bottom: 5px solid #80bd37; }
+  border-bottom: 5px solid #656565; }
   #top-banner-container .banner {
-    margin-left: 9px; }
+    margin-left: 9px;
+    border: 1px solid #e3e3e3; }
+  #top-banner-container .banner:hover {
+    border: 1px solid #284a9e; }
+  #top-banner-container .banner.rotating:hover {
+    border: 1px solid #e3e3e3; }
   #top-banner-container a:first-child .banner {
     margin-left: 0px; }
   #top-banner-container .banner.rotating {
@@ -223,11 +246,11 @@
       font-style: italic;
       color: #8d8d8d; }
     #left-banner-container .product-types .product:hover h1 {
-      color: #518a17; }
+      color: #284a9e; }
       #left-banner-container .product-types .product:hover h1 .bold {
-        color: #518a17; }
+        color: #284a9e; }
     #left-banner-container .product-types .product:hover p {
-      color: #518a17; }
+      color: #284a9e; }
     #left-banner-container .product-types .product:not(:last-child) {
       margin-bottom: 20px; }
     #left-banner-container .product-types a:last-child > .product img {
@@ -248,7 +271,7 @@
   width: 848px;
   display: inline-block; }
   #product-images-container #title-area {
-    background: #80bd37;
+    background: #284a9e;
     height: 43px; }
   #product-images-container h1 {
     text-align: center;
@@ -284,10 +307,10 @@
       font-weight: bold;
       font-style: italic; }
   #detail-text-area .option.active {
-    border-top: 5px solid #80bd37;
+    border-top: 5px solid #284a9e;
     border-bottom: none; }
     #detail-text-area .option.active p {
-      color: #80bd37; }
+      color: #284a9e; }
   #detail-text-area .option:not(:last-child) {
     border-right: 1px solid #e3e3e3; }
   #detail-text-area .header::after {
@@ -312,10 +335,10 @@
     #desc-subpage #description-info .left p span.emphasize {
       font-style: italic;
       font-weight: bold;
-      color: #669917; }
+      color: #284a9e; }
   #desc-subpage #description-info .left p.note {
     font-style: italic;
-    color: #669917; }
+    color: #284a9e; }
 #desc-subpage #description-info .right {
   min-height: 600px;
   vertical-align: top;
@@ -334,7 +357,7 @@
       margin-top: 4px; }
     #desc-subpage #description-info .right .desc-detail p.note {
       font-style: italic;
-      color: #669917; }
+      color: #284a9e; }
     #desc-subpage #description-info .right .desc-detail p.italic {
       font-style: italic; }
   #desc-subpage #description-info .right .desc-detail:not(:first-child) {
@@ -389,7 +412,7 @@
   background: url("../img/top-shadow-bg.png") no-repeat center top; }
 
 div.section-label {
-  background: #80bd37;
+  background: #284a9e;
   height: 41px;
   width: 260px;
   left: 0;
@@ -447,7 +470,7 @@ div.section-label {
       #product-image-area #main-product-image #main-image .zoomImg {
         cursor: move; }
   #product-image-area #thumbnails {
-    width: 140px;
+    width: 120px;
     display: inline-block;
     vertical-align: top;
     border-left: 1px solid #e3e3e3;
@@ -534,7 +557,7 @@ div.section-label {
     color: #6f6f6f; }
 
 div.section-label {
-  background: #80bd37;
+  background: #284a9e;
   height: 41px;
   width: 260px;
   left: 0;
@@ -618,10 +641,10 @@ div.section-label {
       #support-info .left p span.emphasize {
         font-style: italic;
         font-weight: bold;
-        color: #669917; }
+        color: #284a9e; }
     #support-info .left p.note {
       font-style: italic;
-      color: #669917; }
+      color: #284a9e; }
   #support-info .right {
     color: #545454;
     font-family: "Source Sans Pro", sans-serif;
@@ -649,7 +672,7 @@ div.section-label {
         margin-top: 4px; }
       #support-info .right .desc-detail p.note {
         font-style: italic;
-        color: #669917; }
+        color: #284a9e; }
       #support-info .right .desc-detail p.italic {
         font-style: italic; }
     #support-info .right .desc-detail:not(:first-child) {
