@@ -1,5 +1,5 @@
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic)
-$main-color: #284a9e
+$main-color: #31568B
 $border-color: #e3e3e3
 .hcid-content-width
   width: 1043px
@@ -7,7 +7,7 @@ $border-color: #e3e3e3
 #hcid-header
   position: relative
   background: #fff
-  height: 138px
+  height: 201px
   width: 100%
   margin: 0 auto 0 auto
 #contact-info
@@ -104,20 +104,21 @@ $border-color: #e3e3e3
 
 
 #header-bar
-  background: url('../img/bar.jpg') right no-repeat
-  height: 54px
+  background: url('../img/bar-bg.jpg') repeat-x
+  height: 44px
   position: relative
   #hc-shop
     display: inline-block
-    margin-left: 263px
+
 #search-bar
-  &::before
+  /**&::before
     display: inline-block
-    content: "Search our shop"
-    text-transform: uppercase
-    font-size: 12px
-    color: #656565
-    margin-right: 11px
+    content: " "
+    width: 361px
+    height: 34px
+    background: url('../img/feedbacks.jpg') no-repeat
+    vertical-align: top
+    margin-top: -6px**/
   form
     display: inline-block
   position: absolute
@@ -148,18 +149,18 @@ $border-color: #e3e3e3
     color: #525252
     height: 26px
     width: 170px
-    background: #fafafa url("../img/search.png") 195px center no-repeat
+    background: #1f3d69 url("../img/search.png") 195px center no-repeat
     padding: 0 30px 0 20px
     border-radius: 25px
     outline: 0
   ::-webkit-input-placeholder
     font-family: 'Source Sans Pro', sans-serif
     font-style: italic
-    color: #525252
+    color: #FFF
   ::-moz-placeholder
     font-family: 'Source Sans Pro', sans-serif
     font-style: italic
-    color: #525252
+    color: #FFF
   :-ms-input-placeholder
     font-family: 'Source Sans Pro', sans-serif
     font-style: italic
@@ -174,7 +175,7 @@ $border-color: #e3e3e3
   position: absolute
   z-index: 1
   left: 35px
-  top: 44px
+  top: 0px
 #top-banner-container
   margin: 10px auto
   font-size: 0 //inline-hack
@@ -219,12 +220,12 @@ $border-color: #e3e3e3
         margin-bottom: 12px
         font-size: 22px
         line-height: 18px
-        color: #777777
+        color: #ff9303
         font-weight: normal
         text-transform: uppercase
         .bold
           font-weight: bold
-          color: #333
+          color: #31558b
       p
         font-size: 13px
         font-style: italic
@@ -233,24 +234,21 @@ $border-color: #e3e3e3
     .rbc.product,.hybrid.product
       h1
         font-size: 18px
-        color: #777777
         font-weight: normal
         text-transform: uppercase
         .bold
           font-size: 22px
           font-weight: bold
-          color: #333
       p
         font-size: 13px
         font-style: italic
-        color: #8d8d8d
-    .product:hover
+    /**.product:hover
       h1
         color: $main-color
         .bold
           color: $main-color
       p
-        color: $main-color
+        color: $main-color **/
     .product:not(:last-child)
       margin-bottom: 20px
     a:last-child>.product img
