@@ -5,7 +5,7 @@
 
 #hcid-header {
   position: relative;
-  background: white;
+  background: #e5e5e5;
   height: 138px;
   width: 100%;
   margin: 0 auto 0 auto; }
@@ -16,16 +16,22 @@
   position: absolute;
   right: 15px;
   top: 40px;
-  text-align: right; }
+  text-align: right;
+  vertical-align: middle; }
   #contact-info div {
     display: inline-block; }
   #contact-info div:not(:last-child) {
     margin-right: 3px; }
-  #contact-info .flag-container, #contact-info .contact-number {
-    vertical-align: middle; }
+  #contact-info .flag-container {
+    vertical-align: 1px; }
+  #contact-info .contact-number {
+    vertical-align: middle;
+    height: 28px; }
+    #contact-info .contact-number .phone-number {
+      vertical-align: top; }
   #contact-info #customer-support {
     color: #656565;
-    font-family: "Source Sans Pro", sans-serif;
+    font-family: "Source Sans Pro", sansf-serif;
     margin-right: 15px; }
     #contact-info #customer-support h3 {
       text-transform: uppercase;
@@ -36,7 +42,7 @@
       display: inline-block; }
     #contact-info #customer-support ul {
       text-transform: uppercase;
-      display: inline-block; }
+      display: block; }
       #contact-info #customer-support ul a {
         text-decoration: underline;
         color: #656565;
@@ -101,7 +107,7 @@
       margin: 0; }
 
 #header-bar {
-  background: url("../img/bar.jpg") right no-repeat;
+  background: url("../img/bar-bg.jpg") right no-repeat;
   height: 54px;
   position: relative; }
   #header-bar #hc-shop {
@@ -226,7 +232,7 @@
         text-transform: uppercase; }
         #left-banner-container .product-types .product h1 .bold {
           font-weight: bold;
-          color: #333333; }
+          color: #284a9e; }
       #left-banner-container .product-types .product p {
         font-size: 13px;
         font-style: italic;
@@ -240,7 +246,7 @@
       #left-banner-container .product-types .rbc.product h1 .bold, #left-banner-container .product-types .hybrid.product h1 .bold {
         font-size: 22px;
         font-weight: bold;
-        color: #333333; }
+        color: #284a9e; }
     #left-banner-container .product-types .rbc.product p, #left-banner-container .product-types .hybrid.product p {
       font-size: 13px;
       font-style: italic;
@@ -271,7 +277,7 @@
   width: 848px;
   display: inline-block; }
   #product-images-container #title-area {
-    background: #284a9e;
+    background: #e5e5e5;
     height: 43px; }
   #product-images-container h1 {
     text-align: center;
@@ -281,7 +287,7 @@
     font-family: "Source Sans Pro", sans-serif;
     line-height: 43px;
     text-transform: uppercase;
-    color: white; }
+    color: #656565; }
 
 #detail-text-area {
   min-height: 150px;
