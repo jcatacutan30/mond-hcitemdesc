@@ -14,8 +14,8 @@
   height: 35px;
   width: 800px;
   position: absolute;
-  right: 15px;
-  top: 40px;
+  right: 20px;
+  top: 84px;
   text-align: right; }
   #contact-info div {
     display: inline-block; }
@@ -36,7 +36,7 @@
       display: inline-block; }
     #contact-info #customer-support ul {
       text-transform: uppercase;
-      display: inline-block; }
+      display: block; }
       #contact-info #customer-support ul a {
         text-decoration: underline;
         color: #656565;
@@ -269,7 +269,7 @@
   width: 848px;
   display: inline-block; }
   #product-images-container #title-area {
-    background: #31568b;
+    background: #265090;
     height: 43px; }
   #product-images-container h1 {
     text-align: center;
