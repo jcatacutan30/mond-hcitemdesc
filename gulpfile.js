@@ -73,7 +73,7 @@ gulp.task('absolute-partials', function() {
     return gulp.src(paths.partials)
         .pipe(makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"]))
         .on('error', handleError)
-        .pipe(gulp.dest('res/partials2'));
+        .pipe(gulp.dest('res/partials'));
 
 });
 gulp.task('index', function() {
@@ -97,4 +97,4 @@ gulp.task('watch', function() {
     gulp.watch(paths.sass, ["sass"]);
     gulp.watch(paths.images, ["images"]);
 })
-gulp.task('default', ['coffee','jslib', 'sass','images', 'partials']);
+gulp.task('default', ['coffee','jslib', 'sass','images', 'partials', 'index']);
