@@ -1,0 +1,24 @@
+{
+  "name": "hcitemdesc",
+  "version": "1.0.0",
+  "description": "Ecell item Description templates for eBay",
+  "main": "gulpfile.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@192.168.20.190:mond/hcitemdesc.git"
+  },
+  "author": "Richmond Macaspac",
+  "license": "Ecell Global ltd.All rights reserved. Ecell Global Ltd.",
+  "devDependencies": {
+    "gulp": "^3.8.10",
+    "gulp-coffee": "^2.2.0",
+    "gulp-sass": "^1.2.4",
+    "gulp-sourcemaps": "^1.2.8",
+    "gulp-uglify": "^1.0.2",
+    "gulp-util": "^3.0.1",
+    "through2": "^0.6.3"
+  }
+}
