@@ -1,0 +1,100 @@
+var gulp = require('gulp');
+var coffee = require('gulp-coffee');
+var uglify = require('gulp-uglify');
+var sourcemaps = require('gulp-sourcemaps');
+var sass = require('gulp-sass');
+var makeAbsolute = require('./gulp-plugins/make-absolute');
+var toEbay = require('./gulp-plugins/to-ebay');
+var removeLeadSpace = require('./gulp-plugins/remove-leadspace');
+var enclose = require('./gulp-plugins/enclose');
+var config = require('./template_config.json');
+var paths = {
+    coffee: ['src/js/*.coffee', 'src/js/**/*.coffee'],
+    jslib: ['src/js/lib/*.js'],
+    js: ['src/js/*.js', 'src/js/**/*.js','!src/js/lib/*.js'],
+    sass: ['src/css/*.scss', 'src/css/**/*.scss', '!src/css/includes/*.scss'],
+    images: ['src/img/**/*'],
+    partials: ['src/partials/**/*']
+};
+
+function handleError(err) {
+    console.log(err.toString());
+    this.emit('end');
+}
+
+gulp.task('coffee', function() {
+    return gulp.src(paths.coffee)
+        .pipe(sourcemaps.init())
+        .on('error', handleError)
+        .pipe(coffee())
+        .on('error', handleError)
+        .pipe(uglify())
+        .on('error', handleError)
+        .pipe(sourcemaps.write())
+        .on('error', handleError)
+        .pipe(gulp.dest('res/js'));
+});
+
+gulp.task('jslib', function() {
+    //copy js libs as is.
+    return gulp.src(paths.jslib)
+        .pipe(gulp.dest('res/js/lib'));
+});
+
+gulp.task('js', function() {
+    return gulp.src(paths.js)
+        .pipe(sourcemaps.init())
+        .on('error', handleError)
+        .pipe(uglify())
+        .on('error', handleError)
+        .pipe(sourcemaps.write())
+        .on('error', handleError)
+        .pipe(gulp.dest('res/js'));
+});
+
+gulp.task('sass', function () {
+    return gulp.src(paths.sass)
+        .pipe(sass())
+        .on('error', handleError)
+        .pipe(gulp.dest('res/css'));
+});
+
+gulp.task('images', function() {
+    return gulp.src(paths.images)
+        .pipe(gulp.dest('res/img'));
+});
+
+gulp.task('partials', function() {
+    return gulp.src(paths.partials)
+        .pipe(gulp.dest('res/partials'));
+});
+
+gulp.task('absolute-partials', function() {
+    return gulp.src(paths.partials)
+        .pipe(makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"]))
+        .on('error', handleError)
+        .pipe(gulp.dest('res/partials2'));
+
+});
+gulp.task('index', function() {
+    return gulp.src("./index.html")
+        .pipe(makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"]))
+        .on('error', handleError)
+        .pipe(toEbay(config.root_url))
+        .on('error', handleError)
+        .pipe(enclose("main-parent"))
+        .on('error', handleError)
+        .pipe(removeLeadSpace())
+        .on('error', handleError)
+        .pipe(gulp.dest('./foreBayUpload'))
+
+});
+
+gulp.task('watch', function() {
+    gulp.watch(["./index.html"], ["index"]);
+    gulp.watch(paths.partials, ["js"]);
+    gulp.watch(paths.jslib, ["jslib"]);
+    gulp.watch(paths.sass, ["sass"]);
+    gulp.watch(paths.images, ["images"]);
+})
+gulp.task('default', ['coffee','jslib', 'sass','images', 'partials']);
