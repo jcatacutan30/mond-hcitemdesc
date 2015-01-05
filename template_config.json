@@ -1,3 +1,4 @@
 {
-    "root_url": "//elcellonline.com/item_desc"
+    "_comment": "Note: Do not forget the trailing slash for the root_url.",
+    "root_url": "//elcellonline.com/listingimages2/ebay_templates/ecell-uk/"
 }

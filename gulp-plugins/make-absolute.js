@@ -16,7 +16,7 @@ var makeAbsolute = function (remote_root, tags) {
             return m1 + m2 + m3;
         }
         else{
-            var new_url = remote_root+"/"+url;
+            var new_url = remote_root + url;
             return m1 + new_url + m3
         }
     };
