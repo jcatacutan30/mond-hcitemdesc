@@ -1,6 +1,12 @@
-REMOTE_ROOT = '//elcellonline.com/item_desc/'
-#Uncomment on dev branch
 REMOTE_ROOT = ''
+#load from config if on production build
+try
+  config = require('../../template_config.json')
+  console.log(config)
+  REMOTE_ROOT = config.root_url
+catch error
+  console.log error
+
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 
@@ -12,46 +18,46 @@ angular.module("descPage", [])
     $scope.activeDescSubPage = desc
 ]
 .directive "hoverSrc", ->
-      return {
-        restrict: 'A'
-        link: (scope, elem, attrs) ->
-          origSrc = attrs.src
-          elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
-          elem.on("mouseleave", -> elem.attr("src", origSrc))
-          #preload hover image in advance
-          a = new Image()
-          a.src=attrs.hoverSrc
-      }
+  return {
+  restrict: 'A'
+  link: (scope, elem, attrs) ->
+    origSrc = attrs.src
+    elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
+    elem.on("mouseleave", -> elem.attr("src", origSrc))
+    #preload hover image in advance
+    a = new Image()
+    a.src=attrs.hoverSrc
+  }
 .directive "zoomable", ["$timeout","$interval", "$sce", ($timeout, $interval, $sce)->
-    return {
-    restrict: 'A'
-    link: (scope, elem, attrs) ->
-      console.log(elem)
-      elem.find("img").on("load", ->
-        console.log(this.width)
-        a = new Image()
-        a.src=this.src
-        a.onload = ->
-          if this.width > 500
-            elem.find(".zoomImg").remove()
-            elem.zoom()
-      )
-    }
-  ]
+  return {
+  restrict: 'A'
+  link: (scope, elem, attrs) ->
+    console.log(elem)
+    elem.find("img").on("load", ->
+      console.log(this.width)
+      a = new Image()
+      a.src=this.src
+      a.onload = ->
+        if this.width > 500
+          elem.find(".zoomImg").remove()
+          elem.zoom()
+    )
+  }
+]
 .directive "headerTemplate", ["$interval", "$sce", ($interval, $sce)->
-    return {
-    templateUrl: toValidUrl($sce, "res/partials/header.html"),
-    replace: true
-    link: (scope) ->
-      #rotate banners
-      scope.bannerIndex = 0
-      $interval(->
-        scope.bannerIndex +=1
-        scope.bannerIndex = scope.bannerIndex % 4
-      ,5000
-      )
-    }
-  ]
+  return {
+  templateUrl: toValidUrl($sce, "res/partials/header.html"),
+  replace: true
+  link: (scope) ->
+    #rotate banners
+    scope.bannerIndex = 0
+    $interval(->
+      scope.bannerIndex +=1
+      scope.bannerIndex = scope.bannerIndex % 4
+    ,5000
+    )
+  }
+]
 .directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
   return {
   templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
@@ -82,20 +88,20 @@ angular.module("descPage", [])
   }
 ]
 .directive "leftSidebar", ["$sce", ($sce) ->
-    return {templateUrl: toValidUrl($sce, "res/partials/left-sidebar.html"), replace: true}
-  ]
+  return {templateUrl: toValidUrl($sce, "res/partials/left-sidebar.html"), replace: true}
+]
 .directive "mainContentTemplate", ["$sce", ($sce) ->
-    return {templateUrl: toValidUrl($sce, "res/partials/main-content.html"), replace: true}
-  ]
+  return {templateUrl: toValidUrl($sce, "res/partials/main-content.html"), replace: true}
+]
 .directive "footerContainer",  ["$sce", ($sce) ->
-    return {templateUrl: toValidUrl($sce, "res/partials/footer-container.html"), replace: true}
-  ]
+  return {templateUrl: toValidUrl($sce, "res/partials/footer-container.html"), replace: true}
+]
 .directive "newestTemplate", ["$sce", ($sce) ->
-    return {templateUrl: toValidUrl($sce, "res/partials/newest.html"), replace: true}
-  ]
+  return {templateUrl: toValidUrl($sce, "res/partials/newest.html"), replace: true}
+]
 .directive "bottomContentTemplate", ["$sce", ($sce) ->
-    return {templateUrl: toValidUrl($sce, "res/partials/bottom-content.html"), replace: true}
-  ]
+  return {templateUrl: toValidUrl($sce, "res/partials/bottom-content.html"), replace: true}
+]
 
 .directive "companySubPage", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/company-sub-page.html"), replace: true}
