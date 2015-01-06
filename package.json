@@ -14,6 +14,7 @@
   "license": "Ecell Global ltd.All rights reserved. Ecell Global Ltd.",
   "devDependencies": {
     "gulp": "^3.8.10",
+    "gulp-browserify": "^0.5.0",
     "gulp-coffee": "^2.2.0",
     "gulp-sass": "^1.2.4",
     "gulp-sourcemaps": "^1.2.8",

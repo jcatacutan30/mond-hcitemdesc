@@ -1,0 +1,111 @@
+REMOTE_ROOT = ''
+#load from config if on production build
+try
+  config = require('../../template_config.json')
+  console.log(config)
+  REMOTE_ROOT = config.root_url
+catch error
+  console.log error
+
+toValidUrl = (sce, url) ->
+  sce.trustAsResourceUrl(REMOTE_ROOT+url)
+
+angular.module("descPage", [])
+.controller "descPageCtrl", ["$scope", ($scope)->
+  $scope.activeDescSubPage = "description"
+  $scope.familyImage = __listingData.imageDir + __listingData.itemFamily + ".jpg"
+  $scope.setActiveDescSubPage = (desc) ->
+    $scope.activeDescSubPage = desc
+]
+.directive "hoverSrc", ->
+  return {
+  restrict: 'A'
+  link: (scope, elem, attrs) ->
+    origSrc = attrs.src
+    elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
+    elem.on("mouseleave", -> elem.attr("src", origSrc))
+    #preload hover image in advance
+    a = new Image()
+    a.src=attrs.hoverSrc
+  }
+.directive "zoomable", ["$timeout","$interval", "$sce", ($timeout, $interval, $sce)->
+  return {
+  restrict: 'A'
+  link: (scope, elem, attrs) ->
+    console.log(elem)
+    elem.find("img").on("load", ->
+      console.log(this.width)
+      a = new Image()
+      a.src=this.src
+      a.onload = ->
+        if this.width > 500
+          elem.find(".zoomImg").remove()
+          elem.zoom()
+    )
+  }
+]
+.directive "headerTemplate", ["$interval", "$sce", ($interval, $sce)->
+  return {
+  templateUrl: toValidUrl($sce, "res/partials/header.html"),
+  replace: true
+  link: (scope) ->
+    #rotate banners
+    scope.bannerIndex = 0
+    $interval(->
+      scope.bannerIndex +=1
+      scope.bannerIndex = scope.bannerIndex % 4
+    ,5000
+    )
+  }
+]
+.directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
+  return {
+  templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
+  replace: true
+  link: (scope) ->
+    scope.images = []
+    scope.listingType =__listingData["type"]
+    scope.setActiveImage = (index=0) ->
+      scope.activeIndex = index
+      scope.activeImage = scope.images[index]
+      if  scope.listingType == "variation"
+        scope.activeImageTitle = __listingData.imageNames[index].name
+        console.log(scope.activeImageTitle)
+
+    if scope.listingType == "single"
+      image_count = __listingData.thumbnailsCount
+      for i in [1..image_count] by 1
+        console.log(i)
+        scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
+      scope.activeImage=scope.images[0]
+    else if  scope.listingType == "variation"
+      for image in __listingData.imageNames
+        scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
+      scope.setActiveImage(0)
+
+
+
+  }
+]
+.directive "leftSidebar", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/left-sidebar.html"), replace: true}
+]
+.directive "mainContentTemplate", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/main-content.html"), replace: true}
+]
+.directive "footerContainer",  ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/footer-container.html"), replace: true}
+]
+.directive "newestTemplate", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/newest.html"), replace: true}
+]
+.directive "bottomContentTemplate", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/bottom-content.html"), replace: true}
+]
+
+.directive "companySubPage", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/company-sub-page.html"), replace: true}
+]
+.directive "supportSubPage", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/support-sub-page.html"), replace: true}
+]
