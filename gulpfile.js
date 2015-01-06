@@ -111,8 +111,9 @@ gulp.task('index', function() {
 
 gulp.task('watch', function() {
     gulp.watch(["./index.html"], ["index"]);
-    gulp.watch(paths.partials, ["js"]);
+    gulp.watch(paths.partials, ["partials"]);
     gulp.watch(paths.jslib, ["jslib"]);
+    gulp.watch(paths.coffee, ["index"]);
     gulp.watch(paths.sass, ["sass"]);
     gulp.watch(paths.images, ["images"]);
 })
