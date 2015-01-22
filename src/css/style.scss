@@ -233,14 +233,14 @@ $border-color: #e3e3e3;
   height: 79px;
   border-bottom: 5px solid #656565;
   .banner {
-    margin-left: 9px;
-    border: 1px solid $border-color;
+    margin-left: 11px;
+    outline: 1px solid $border-color;
   }
   .banner:hover {
-    border: 1px solid $main-color;
+    outline: 1px solid $main-color;
   }
   .banner.rotating:hover {
-    border: 1px solid $border-color;
+    outline: 1px solid $border-color;
   }
   a:first-child .banner {
     margin-left: 0px;
