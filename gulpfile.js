@@ -116,6 +116,6 @@ gulp.task('watch', function() {
     gulp.watch(paths.coffee, ["index"]);
     gulp.watch(paths.sass, ["sass"]);
     gulp.watch(paths.images, ["images"]);
-})
+});
 gulp.task('default', ['coffee','jslib', 'sass','images', 'partials']);
 gulp.task('production', ['coffee-production','jslib', 'sass','images', 'partials-production', 'index']);
