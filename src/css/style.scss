@@ -358,7 +358,7 @@ $border-color: #e3e3e3;
     cursor: pointer;
     float: left;
     text-align: center;
-    width: 282px;
+    width: 211px;
     height: 47px;
     border-top: 5px solid $border-color;
     border-bottom: 1px solid $border-color;
@@ -382,6 +382,9 @@ $border-color: #e3e3e3;
   .option:not(:last-child) {
     border-right: 1px solid $border-color;
 }
+  .option:last-child {
+    width: 212px;
+  }
   .header::after {
     display: block;
     clear: both;

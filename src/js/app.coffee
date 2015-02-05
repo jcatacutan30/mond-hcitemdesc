@@ -102,10 +102,12 @@ angular.module("descPage", [])
 .directive "bottomContentTemplate", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/bottom-content.html"), replace: true}
 ]
-
+.directive "supportSubPage", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/support-sub-page.html"), replace: true}
+]
 .directive "companySubPage", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/company-sub-page.html"), replace: true}
 ]
-.directive "supportSubPage", ["$sce", ($sce) ->
-  return {templateUrl: toValidUrl($sce, "res/partials/support-sub-page.html"), replace: true}
+.directive "copyrightSubPage", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/copyright-sub-page.html"), replace: true}
 ]
