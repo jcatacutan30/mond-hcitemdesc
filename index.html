@@ -64,6 +64,7 @@
                     <div ng-click="setActiveDescSubPage('description')" ng-class="{active: activeDescSubPage == 'description'}" class="option"><p>description</p></div>
                     <div ng-click="setActiveDescSubPage('company')" ng-class="{active: activeDescSubPage == 'company'}" class="option"><p>company</p></div>
                     <div ng-click="setActiveDescSubPage('support')" ng-class="{active: activeDescSubPage == 'support'}" class="option"><p>support</p></div>
+                    <div ng-click="setActiveDescSubPage('copyright')" ng-class="{active: activeDescSubPage == 'copyright'}" class="option"><p>Copyrights and Disclaimer</p></div>
                 </div>
                 <div id="desc-subpage">
                     <div id="description-info" ng-if="activeDescSubPage == 'description'">
@@ -107,6 +108,7 @@
                     </div>
                     <div ng-if="activeDescSubPage == 'company'" company-sub-page></div>
                     <div ng-if="activeDescSubPage == 'support'" support-sub-page></div>
+                    <div ng-if="activeDescSubPage == 'copyright'" copyright-sub-page></div>
                 </div>
             </div>
         </div>
