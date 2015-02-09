@@ -7,8 +7,6 @@ const PLUGIN_NAME = 'gulp-to-ebay';
 
 var toEbay = function (remote_root) {
     var prepend = '<script>' +
-        'var remote_root="'+remote_root+'";'+
-        'var ebayPage = true;' +
         'var loadScript = function(url){' +
         'var _a = "<sc";' +
         'var _b = "ript";' +
