@@ -360,6 +360,7 @@ $border-color: #e3e3e3;
     text-align: center;
     width: 211px;
     height: 47px;
+    box-sizing: border-box;
     border-top: 5px solid $border-color;
     border-bottom: 1px solid $border-color;
     p {
@@ -381,9 +382,10 @@ $border-color: #e3e3e3;
 }
   .option:not(:last-child) {
     border-right: 1px solid $border-color;
+    width: 192px;
 }
   .option:last-child {
-    width: 212px;
+    width: 272px;
   }
   .header::after {
     display: block;
