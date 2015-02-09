@@ -759,7 +759,7 @@ div.section-label {
 
 //support info css
 #support-info {
-  min-height: 638px;
+  min-height: 600px;
   font-family: "Source Sans Pro", sans-serif;
   .left {
     display: inline-block;
@@ -767,9 +767,7 @@ div.section-label {
     height: 600px;
     margin-top: 20px;
     margin-bottom: 26px;
-    h3:first-child {
-      margin-top: 44px;
-  }
+
     h3 {
       margin-left: 24px;
       font-size: 17px;
