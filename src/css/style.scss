@@ -372,8 +372,9 @@ $border-color: #e3e3e3;
     cursor: pointer;
     float: left;
     text-align: center;
-    width: 282px;
+    width: 211px;
     height: 47px;
+    box-sizing: border-box;
     border-top: 5px solid $border-color;
     border-bottom: 1px solid $border-color;
     p {
@@ -384,23 +385,27 @@ $border-color: #e3e3e3;
       text-transform: uppercase;
       font-weight: bold;
       font-style: italic;
-    }
   }
+}
   .option.active {
     border-top: 5px solid $main-color;
     border-bottom: none;
     p {
       color: $main-color;
-    }
   }
+}
   .option:not(:last-child) {
     border-right: 1px solid $border-color;
+    width: 192px;
+}
+  .option:last-child {
+    width: 272px;
   }
   .header::after {
     display: block;
     clear: both;
     content: " ";
-  }
+}
 }
 
 #desc-subpage {
@@ -413,7 +418,7 @@ $border-color: #e3e3e3;
       margin-bottom: 26px;
       p:first-child {
         margin-top: 0px;
-      }
+    }
       p {
         font-size: 14px;
         color: #545454;
