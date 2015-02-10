@@ -96,7 +96,7 @@ gulp.task('absolute-partials', function() {
 
 });
 gulp.task('index', function() {
-    return gulp.src("./index.html")
+    return gulp.src(["./index.html","./gel.html"])
         .pipe(makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"]))
         .on('error', handleError)
         .pipe(toEbay(config.root_url))
@@ -116,6 +116,6 @@ gulp.task('watch', function() {
     gulp.watch(paths.coffee, ["index"]);
     gulp.watch(paths.sass, ["sass"]);
     gulp.watch(paths.images, ["images"]);
-})
+});
 gulp.task('default', ['coffee','jslib', 'sass','images', 'partials']);
 gulp.task('production', ['coffee-production','jslib', 'sass','images', 'partials-production', 'index']);
