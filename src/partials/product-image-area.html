@@ -1,7 +1,7 @@
 <div id="product-image-area">
     <div id="tn-image-container">
         <div id="main-product-image">
-            <span id="main-image" zoomable><img ng-class="listingType" ng-src="{{activeImage}}"></span>
+            <span id="main-image" zoomable ><img ng-class="listingType" ng-src="{{activeImage}}"></span>
         </div>
         <div ng-if="images.length < 4" id="thumbnails">
             <div ng-repeat="image in images">
@@ -14,5 +14,5 @@
             </div>
         </div>
     </div>
-    <h3 id="design-child-name" ng-if="listingType=='variation'">{{activeImageTitle}}</h3>
+    <h3 id="design-child-name" ng-if="listingType=='variation'||listingType=='multiple'">{{activeImageTitle}}</h3>
 </div>
