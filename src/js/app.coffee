@@ -19,14 +19,14 @@ angular.module("descPage", [])
 ]
 .directive "hoverSrc", ->
   return {
-  restrict: 'A'
-  link: (scope, elem, attrs) ->
-    origSrc = attrs.src
-    elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
-    elem.on("mouseleave", -> elem.attr("src", origSrc))
-    #preload hover image in advance
-    a = new Image()
-    a.src=attrs.hoverSrc
+    restrict: 'A'
+    link: (scope, elem, attrs) ->
+      origSrc = attrs.src
+      elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
+      elem.on("mouseleave", -> elem.attr("src", origSrc))
+      #preload hover image in advance
+      a = new Image()
+      a.src=attrs.hoverSrc
   }
 .directive "zoomable", ["$timeout","$interval", "$sce", ($timeout, $interval, $sce)->
   return {
@@ -68,7 +68,7 @@ angular.module("descPage", [])
     scope.setActiveImage = (index=0) ->
       scope.activeIndex = index
       scope.activeImage = scope.images[index]
-      if  scope.listingType == "variation"
+      if  (scope.listingType == "variation" or scope.listingType == "multiple")
         scope.activeImageTitle = __listingData.imageNames[index].name
         console.log(scope.activeImageTitle)
 
@@ -78,7 +78,7 @@ angular.module("descPage", [])
         console.log(i)
         scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
       scope.activeImage=scope.images[0]
-    else if  scope.listingType == "variation"
+    else if  (scope.listingType == "variation" or scope.listingType == "multiple")
       for image in __listingData.imageNames
         scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
       scope.setActiveImage(0)

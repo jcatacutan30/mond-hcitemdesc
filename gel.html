@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+<head>
+    <script>
+        //Gel Multiple variation
+        __listingData = {
+            "type": "multiple", //'single', or 'variation'
+            "imageDir": "http://elcellonline.com/listingimages/2014/06/aztec_animal_faces/",
+            "itemFamily": "HTPCR-ST26i-AZAN-family",
+            "imageNameSuffix": 1,
+            "imageNames": [
+                {
+                    "design": "HTPCR-ST26i-AZAN-BEAR",
+                    "name": "Bear"
+                },
+                {
+                    "design": "HTPCR-ST26i-AZAN-LION",
+                    "name": "Lion"
+                },
+                {
+                    "design": "HTPCR-ST26i-AZAN-OWL",
+                    "name": "Owl"
+                }
+            ]
+        };
+    </script>
+    <script src="res/js/lib/jquery.min.js"></script>
+    <script src="res/js/lib/jquery.zoom.min.js"></script>
+    <script src="res/js/lib/angular.min.js"></script>
+    <script src="res/js/app.js"></script>
+    <link href="res/css/style.css" rel="stylesheet">
+</head>
+<body ng-app="descPage">
+<div ng-controller="descPageCtrl">
+    <!-- Convert camelCase from directive to dash-case -->
+    <div header-template></div>
+    <div id="body-content" class="hcid-content-width">
+        <div left-sidebar></div>
+        <div id="main-content-container">
+            <div id="product-images-container">
+                <div id="title-area"><h1>Head Case Designs Gel Back Case Cover for Sony Xperia J ST26i</h1></div>
+                <div product-image-area></div>
+            </div>
+            <div id="large-lineup-banner">
+                <img ng-src="{{familyImage}}" alt="">
+            </div>
+            <div id="detail-text-area">
+                <div class="header">
+                    <div ng-click="setActiveDescSubPage('description')" ng-class="{active: activeDescSubPage == 'description'}" class="option"><p>description</p></div>
+                    <div ng-click="setActiveDescSubPage('company')" ng-class="{active: activeDescSubPage == 'company'}" class="option"><p>company</p></div>
+                    <div ng-click="setActiveDescSubPage('support')" ng-class="{active: activeDescSubPage == 'support'}" class="option"><p>support</p></div>
+                    <div ng-click="setActiveDescSubPage('copyright')" ng-class="{active: activeDescSubPage == 'copyright'}" class="option"><p>Copyrights and Disclaimer</p></div>
+                </div>
+                <div id="desc-subpage">
+                    <div id="description-info" ng-if="activeDescSubPage == 'description'">
+                        <div class="left">
+                            <p>We know that you love everything about your mobile device, but hey! You should also love everything about what protects them. You spend a lot for these devices, better make sure to protect them, pal!</p>
+                            <p><span class="emphasize">Style and Shield.</span> Give justice to your trusty mobile device by encasing it in our gel case. The Head Case Designs Gel Case doesn't only look great but also offers serious protection.</p>
+                            <p><span class="emphasize">You name it, we have it!</span> Choose from our countless designs and show off your unique sense of style and personality.</p>
+                            <p><span class="emphasize">Flexibly Fit.</span> If you're looking for a case that will protect and make your mobile device stand out without adding bulk, look no further because our gel cases got you covered.</p>
+                            <p>Style definitely meets durability with the Head Case Designs Gel Case!</p>
+                            <p class="note">**Please take note that the case covers the micro SIM card slot of your LG G2 D802 and the slot is inaccessible while the phone is in the case.</p>
+                        </div>
+                        <div class="right">
+                            <div class="desc-detail">
+                                <h3>Features</h3>
+                                <ul>
+                                    <li>Official Head Case Designs case</li>
+                                    <li>Stylish and attractive print</li>
+                                    <li>Durable gel material</li>
+                                    <li>High-quality and lightweight</li>
+                                    <li>Protection against back scratches</li>
+                                    <li>Provides comfortable grip</li>
+                                    <li>Simple and easy installation</li>
+                                </ul>
+                            </div>
+                            <div class="desc-detail">
+                                <h3>Supplied</h3>
+                                <p>1 x Head Case Designs Gel Case</p>
+                                <p>Mobile device not supplied</p>
+                                <p class="note">Check out our eBay Shop for the biggest range of Head Case Designs back cases for your mobile device.</p>
+                            </div>
+                            <div class="desc-detail">
+                                <h3>Compatibility</h3>
+                                <p class="italic">Sony Xperia J ST26i</p>
+                            </div>
+                            <div class="desc-detail">
+                                <h3>Save</h3>
+                                <p class="italic">Free Worldwide Postage</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div ng-if="activeDescSubPage == 'company'" company-sub-page></div>
+                    <div ng-if="activeDescSubPage == 'support'" support-sub-page></div>
+                    <div ng-if="activeDescSubPage == 'copyright'" copyright-sub-page></div>
+                </div>
+            </div>
+        </div>
+        <div footer-container></div>
+    </div>
+</div>
+</body>
+</html>
