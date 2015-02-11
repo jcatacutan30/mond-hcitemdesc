@@ -76,8 +76,7 @@ gulp.task('sass', function () {
 
 gulp.task('images', function() {
     return gulp.src(paths.images)
-        .pipe(sort(function(a,b){}))
-        .pipe(print())
+        .pipe(sort(function(a,b){return a.path.length - b.path.length}))
         .pipe(gulp.dest('res/img'));
 });
 
