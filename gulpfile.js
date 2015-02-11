@@ -9,8 +9,6 @@ var removeLeadSpace = require('./gulp-plugins/remove-leadspace');
 var enclose = require('./gulp-plugins/enclose');
 var config = require('./template_config.json');
 var browserify = require('gulp-browserify');
-var print = require('gulp-print');
-var sort = require("sort-stream2")
 var paths = {
     coffee: ['src/js/*.coffee', 'src/js/**/*.coffee'],
     jslib: ['src/js/lib/*.js'],
@@ -76,8 +74,6 @@ gulp.task('sass', function () {
 
 gulp.task('images', function() {
     return gulp.src(paths.images)
-        .pipe(sort(function(a,b){}))
-        .pipe(print())
         .pipe(gulp.dest('res/img'));
 });
 
