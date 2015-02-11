@@ -314,8 +314,8 @@ $border-color: #e3e3e3;
   }
     .hybrid.product {
       h1:nth-child(1) {
-        margin-bottom: 0;
-    }
+       margin-bottom: 0;
+     }
       h1:nth-child(2) {
         margin-top: 2px;
     }
@@ -718,7 +718,7 @@ div.section-label {
 }
 
 //company info css
-#company-info {
+#company-info, #copyright-info {
   color: #555555;
   font-family: "Source Sans Pro", sans-serif;
   font-size: 14px;
