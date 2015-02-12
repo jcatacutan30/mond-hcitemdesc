@@ -9,11 +9,13 @@ var removeLeadSpace = require('./gulp-plugins/remove-leadspace');
 var enclose = require('./gulp-plugins/enclose');
 var config = require('./template_config.json');
 var browserify = require('gulp-browserify');
+var rename = require("gulp-rename");
 var print = require('gulp-print');
 var sort = require("sort-stream2");
 var gulpif = require('gulp-if');
 var argv = require('yargs').argv;
-console.log(argv);
+var production = argv.production;
+console.log(argv.ccode);
 var paths = {
     coffee: ['src/js/*.coffee', 'src/js/**/*.coffee'],
     jslib: ['src/js/lib/*.js'],
@@ -86,17 +88,28 @@ gulp.task('images', function() {
 
 var partials = function(name, src, dependencies){
     dependencies = typeof dependencies !== 'undefined' ? dependencies : [];
+    var ccode = argv.ccode;
+    console.log(ccode);
     gulp.task(name, dependencies, function() {
         console.log(dependencies);
         return gulp.src(src)
             .pipe(sort(function(a,b){return a.path.length - b.path.length}))
-            .pipe(print())
+            .pipe(gulpif(production, makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"])))
+            .on('error', handleError)
+            .pipe(gulpif(production, makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"])))
+            .pipe(gulpif(!!ccode, rename(function(path){
+                path.basename = path.basename.replace(new RegExp('-L10n-'+ccode), '');
+                console.log(argv.ccode)
+            })))
+
             .pipe(gulp.dest('res/partials'));
     });
 };
 
-partials("partials", paths.partials.concat(['!**/*L10n*']));
+partials("partials", paths.partials);//'!**/*L10n*'
 partials("partials-uk", paths.partials.concat(['!**/!(*L10n*)'], ["partials"]));
+
+
 gulp.task('partials-production', function() {
     return gulp.src(paths.partials)
         .pipe(makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"]))
@@ -136,4 +149,4 @@ gulp.task('watch', function() {
     gulp.watch(paths.images, ["images"]);
 });
 gulp.task('default', ['coffee','jslib', 'sass','images', 'partials']);
-gulp.task('production', ['coffee-production','jslib', 'sass','images', 'partials-production', 'index']);
+gulp.task('production', ['coffee-production','jslib', 'sass','images', 'production', 'index']);
