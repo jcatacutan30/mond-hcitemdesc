@@ -26,9 +26,10 @@ $border-color: #e3e3e3;
   div {
     display: inline-block;
 }
-  div:not(:last-child) {
+  div:not(:last-child),#west-contact {
     margin-right: 6px;
 }
+
   #customer-support {
     color: white;
     font-family: "Source Sans Pro", sans-serif;
