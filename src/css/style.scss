@@ -262,6 +262,9 @@ $border-color: #e3e3e3;
   img {
     display: block;
   }
+  .marbot9px {
+    margin:0 0 9px 0;
+  }
   .product-types {
     margin-top: 9px;
     width: 183px;
@@ -367,6 +370,7 @@ $border-color: #e3e3e3;
   border-left: 1px solid $border-color;
   border-right: 1px solid $border-color;
   margin-top: 10px;
+  min-height:823px;
   .option {
     cursor: pointer;
     float: left;
@@ -409,6 +413,7 @@ $border-color: #e3e3e3;
 
 #desc-subpage {
   #description-info {
+    min-height:776px;
     .left {
       display: inline-block;
       width: 551px;
