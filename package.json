@@ -24,6 +24,7 @@
     "gulp-uglify": "^1.0.2",
     "gulp-util": "^3.0.1",
     "sort-stream2": "^1.0.0",
-    "through2": "^0.6.3"
+    "through2": "^0.6.3",
+    "yargs": "^2.3.0"
   }
 }
