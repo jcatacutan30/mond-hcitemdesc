@@ -149,4 +149,4 @@ gulp.task('watch', function() {
     gulp.watch(paths.images, ["images"]);
 });
 gulp.task('default', ['coffee','jslib', 'sass','images', 'partials']);
-gulp.task('production', ['coffee-production','jslib', 'sass','images', 'production', 'index', 'partials']);
+gulp.task('production', ['coffee-production','jslib', 'sass','images', 'partials', 'index']);
