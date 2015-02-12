@@ -10,15 +10,19 @@ var enclose = require('./gulp-plugins/enclose');
 var config = require('./template_config.json');
 var browserify = require('gulp-browserify');
 var print = require('gulp-print');
-var sort = require("sort-stream2")
+var sort = require("sort-stream2");
+var gulpif = require('gulp-if');
+var argv = require('yargs').argv;
+console.log(argv);
 var paths = {
     coffee: ['src/js/*.coffee', 'src/js/**/*.coffee'],
     jslib: ['src/js/lib/*.js'],
     js: ['src/js/*.js', 'src/js/**/*.js','!src/js/lib/*.js'],
     sass: ['src/css/*.scss', 'src/css/**/*.scss', '!src/css/includes/*.scss'],
     images: ['src/img/**/*'],
-    partials: ['src/partials/**/*']
+    partials: ['src/partials/**/*.html']
 };
+var countries = ["uk", "de"];
 
 function handleError(err) {
     console.log(err.toString());
@@ -80,10 +84,19 @@ gulp.task('images', function() {
         .pipe(gulp.dest('res/img'));
 });
 
-gulp.task('partials', function() {
-    return gulp.src(paths.partials)
-        .pipe(gulp.dest('res/partials'));
-});
+var partials = function(name, src, dependencies){
+    dependencies = typeof dependencies !== 'undefined' ? dependencies : [];
+    gulp.task(name, dependencies, function() {
+        console.log(dependencies);
+        return gulp.src(src)
+            .pipe(sort(function(a,b){return a.path.length - b.path.length}))
+            .pipe(print())
+            .pipe(gulp.dest('res/partials'));
+    });
+};
+
+partials("partials", paths.partials.concat(['!**/*L10n*']));
+partials("partials-uk", paths.partials.concat(['!**/!(*L10n*)'], ["partials"]));
 gulp.task('partials-production', function() {
     return gulp.src(paths.partials)
         .pipe(makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"]))
@@ -91,6 +104,8 @@ gulp.task('partials-production', function() {
         .pipe(gulp.dest('res/partials'));
 
 });
+
+
 gulp.task('absolute-partials', function() {
     return gulp.src(paths.partials)
         .pipe(makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"]))
