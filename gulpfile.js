@@ -51,8 +51,7 @@ gulp.task('coffee-production', function() {
         .on('error', handleError)
         .pipe(browserify())
         .on('error', handleError)
-        .pipe(uglify())
-        .on('error', handleError)
+
         .pipe(gulp.dest('res/js'));
 });
 
@@ -149,4 +148,4 @@ gulp.task('watch', function() {
     gulp.watch(paths.images, ["images"]);
 });
 gulp.task('default', ['coffee','jslib', 'sass','images', 'partials']);
-gulp.task('production', ['coffee-production','jslib', 'sass','images', 'production', 'index']);
+gulp.task('production', ['coffee-production','jslib', 'sass','images', 'partials', 'index']);
