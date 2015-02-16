@@ -129,7 +129,7 @@ gulp.task('absolute-partials', function() {
 
 });
 gulp.task('index', function() {
-    return gulp.src(["./index.html","./gel.html"])
+    return gulp.src(["./index.html","./gel.html", "./single.html"])
         .pipe(makeAbsolute(config.root_url, ["href", "src", "ng-src", "hover-src"]))
         .on('error', handleError)
         .pipe(toEbay(config.root_url))
