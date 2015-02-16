@@ -1,0 +1,5 @@
+{
+  "base_path": "//elcellonline.com/listingimages2/ebay_templates/",
+  "store_code": "ecell",
+  "supported_countries": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"]
+}
