@@ -1,11 +1,6 @@
-REMOTE_ROOT = ''
+REMOTE_ROOT = '/* @echo DOC_ROOT */'
 #load from config if on production build
-try
-  config = require('../../template_config.json')
-  console.log(config)
-  REMOTE_ROOT = config.root_url
-catch error
-  console.log error
+
 
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
