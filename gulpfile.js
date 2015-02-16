@@ -11,6 +11,8 @@ var config = require('./template_config.json');
 var browserify = require('gulp-browserify');
 var rename = require("gulp-rename");
 var print = require('gulp-print');
+var fileinclude = require('gulp-file-include');
+var preprocess = require('gulp-preprocess');
 var sort = require("sort-stream2");
 var gulpif = require('gulp-if');
 var argv = require('yargs').argv;
@@ -101,7 +103,7 @@ var partials = function(name, src, dependencies){
                 path.basename = path.basename.replace(new RegExp('-L10n-'+ccode), '');
                 console.log(argv.ccode)
             })))
-
+            .pipe(preprocess())
             .pipe(gulp.dest('res/partials'));
     });
 };
