@@ -572,16 +572,19 @@ div.section-label {
     img {
       width: 500px;
       height: 500px;
-  }
+    }
     #main-image {
       display: inline-block;
       position: relative;
       margin-top: 25px;
       .zoomImg {
         cursor: move;
+      }
     }
   }
-}
+  #main-product-image.single{
+    width: 100%;
+  }
   #thumbnails {
     width: 140px;
     display: inline-block;
