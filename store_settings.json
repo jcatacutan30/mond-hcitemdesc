@@ -2,6 +2,26 @@
   "base_path": "//elcellonline.com/listingimages2/ebay_templates/",
   "store_code": "hcd",
   "supported_countries": ["uk", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
-  "storefront": "",
-  "account_name": ""
+  "country_domains": {
+    "uk": "ebay.co.uk",
+    "at": "ebay.at",
+    "befr": "befr.ebay.be",
+    "benl": "benl.ebay.be",
+    "nl": "ebay.nl",
+    "pl": "ebay.pl",
+    "ch": "ebay.ch",
+    "ph": "ebay.ph",
+    "sg": "ebay.sg",
+    "hk": "ebay.hk",
+    "de": "ebay.de",
+    "it": "ebay.it",
+    "fr": "ebay.fr",
+    "us": "ebay.com",
+    "au": "ebay.com.au",
+    "ca": "ebay.ca",
+    "es": "ebay.es",
+    "my": "ebay.my"
+  },
+  "storefront": "Head-Case-Designs-UK",
+  "account_name": "head_case_designs"
 }
