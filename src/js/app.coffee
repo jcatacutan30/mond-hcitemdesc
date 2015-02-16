@@ -1,7 +1,10 @@
 REMOTE_ROOT = '/* @echo DOC_ROOT */'
 #load from config if on production build
-
-
+parentURL ='';
+if(parent != window)
+  parentURL = document.referrer
+currentDomain = parentURL.replace('http:', '').replace('https:', '').replace(/\/itm\/\d+/, '')
+console.log(currentDomain)
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 
