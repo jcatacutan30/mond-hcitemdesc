@@ -820,6 +820,11 @@ div.section-label {
       color: $main-color;
     }
   }
+  .single{
+    @extend .left;
+    border-right: none;
+    width: 100%;
+  }
   .right {
     .wrapper {
       width: 235px;
