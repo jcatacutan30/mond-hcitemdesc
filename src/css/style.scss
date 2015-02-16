@@ -3,7 +3,9 @@
 
 $main-color: #284a9e;
 $border-color: #e3e3e3;
-
+#main-parent{
+  background: #FFF;
+}
 .hcid-content-width {
   width: 1043px;
   margin: 0 auto 0 auto;
@@ -603,6 +605,9 @@ div.section-label {
         cursor: move;
       }
     }
+  }
+  #main-product-image.single{
+    width: 100%;
   }
   #thumbnails {
     width: 140px;
