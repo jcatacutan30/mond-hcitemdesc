@@ -107,6 +107,7 @@ var partials = function(name, src, dependencies){
         console.log(dependencies);
         return gulp.src(src)
             .pipe(sort(function(a,b){return a.path.length - b.path.length}))
+            .pipe(preprocess())
             .pipe(gulpif(production, makeAbsolute(process.env.DOC_ROOT, ["href", "src", "ng-src", "hover-src"])))
             .on('error', handleError)
             .pipe(gulpif(production, makeAbsolute(process.env.DOC_ROOT, ["href", "src", "ng-src", "hover-src"])))
@@ -114,7 +115,6 @@ var partials = function(name, src, dependencies){
                 path.basename = path.basename.replace(new RegExp('-L10n-'+ccode), '');
                 console.log(argv.ccode)
             })))
-            .pipe(preprocess())
             .pipe(gulp.dest('res/partials'));
     });
 };
