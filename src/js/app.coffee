@@ -1,7 +1,5 @@
 REMOTE_ROOT = '/* @echo DOC_ROOT */'
 #load from config if on production build
-
-
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 
