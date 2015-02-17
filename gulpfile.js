@@ -15,9 +15,9 @@ var preprocess = require('gulp-preprocess');
 var sort = require("sort-stream2");
 var gulpif = require('gulp-if');
 var argv = require('yargs').argv;
-
 var setoreSettings = require('./store_settings.json');
-
+process.env.STOREFRONT = setoreSettings.storefront;
+process.env.ACCOUNT_NAME = setoreSettings.account_name;
 if (argv.production){
     process.env.DOC_ROOT = setoreSettings.base_path + setoreSettings.store_code +"-"+argv.ccode+"/";
 }else{
@@ -141,7 +141,7 @@ gulp.task('watch', ['default'], function() {
     gulp.watch(["./index.html"], ["index"]);
     gulp.watch(paths.partials, ["partials"]);
     gulp.watch(paths.jslib, ["jslib"]);
-    gulp.watch(paths.coffee, ["index"]);
+    gulp.watch(paths.coffee, ["coffee"]);
     gulp.watch(paths.sass, ["sass"]);
     gulp.watch(paths.images, ["images"]);
 });
