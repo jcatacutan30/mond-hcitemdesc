@@ -37,7 +37,8 @@ var paths = {
     sass: ['src/css/*.scss', 'src/css/**/*.scss', '!src/css/includes/*.scss'],
     images: ['src/img/**/*'],
     partials: ['src/partials/**/*.html'],
-    html: ['./*.html']
+    html: ['./*.html'],
+    build_dir: 'res'
 };
 var countries = ["uk", "de"];
 
@@ -57,24 +58,13 @@ gulp.task('coffee', function() {
         .on('error', handleError)
         .pipe(gulpif((!argv.production), sourcemaps.write()))
         .on('error', handleError)
-        .pipe(gulp.dest('res/js'));
-});
-gulp.task('coffee-production', function() {
-    return gulp.src(paths.coffee)
-        .pipe(preprocess())
-        .pipe(sourcemaps.init())
-        .on('error', handleError)
-        .pipe(coffee())
-        .on('error', handleError)
-        .pipe(browserify())
-        .on('error', handleError)
-        .pipe(gulp.dest('res/js'));
+        .pipe(gulp.dest(paths.build_dir + "/" + 'js'));
 });
 
 gulp.task('jslib', function() {
     //copy js libs as is.
     return gulp.src(paths.jslib)
-        .pipe(gulp.dest('res/js/lib'));
+        .pipe(gulp.dest(paths.build_dir + "/" + 'js/lib'));
 });
 
 gulp.task('js', function() {
@@ -86,14 +76,14 @@ gulp.task('js', function() {
         .on('error', handleError)
         .pipe(sourcemaps.write())
         .on('error', handleError)
-        .pipe(gulp.dest('res/js'));
+        .pipe(gulp.dest(paths.build_dir + "/" + 'js'));
 });
 
 gulp.task('sass', function () {
     return gulp.src(paths.sass)
         .pipe(sass())
         .on('error', handleError)
-        .pipe(gulp.dest('res/css'));
+        .pipe(gulp.dest(paths.build_dir + "/" + 'css'));
 });
 
 gulp.task('images', function() {
@@ -102,8 +92,7 @@ gulp.task('images', function() {
         .pipe(gulpif(!!ccode, rename(function(path){
             path.basename = path.basename.replace(new RegExp('-L10n-'+ccode), '');
         })))
-        .pipe(gulp.dest('res/img'));
-
+        .pipe(gulp.dest(paths.build_dir + "/" + 'img'));
 });
 
 var partials = function(name, src, dependencies){
@@ -120,7 +109,7 @@ var partials = function(name, src, dependencies){
                 path.basename = path.basename.replace(new RegExp('-L10n-'+ccode), '');
                 console.log(argv.ccode)
             })))
-            .pipe(gulp.dest('res/partials'));
+            .pipe(gulp.dest(paths.build_dir + "/" + 'partials'));
     });
 };
 
