@@ -7,16 +7,15 @@ var makeAbsolute = require('./gulp-plugins/make-absolute');
 var toEbay = require('./gulp-plugins/to-ebay');
 var removeLeadSpace = require('./gulp-plugins/remove-leadspace');
 var enclose = require('./gulp-plugins/enclose');
-var browserify = require('gulp-browserify');
 var rename = require("gulp-rename");
-var print = require('gulp-print');
-var fileInclude = require('gulp-file-include');
 var preprocess = require('gulp-preprocess');
 var sort = require("sort-stream2");
 var gulpif = require('gulp-if');
 var argv = require('yargs').argv;
 var setoreSettings = require('./store_settings.json');
-
+var path = require('path');
+var spawnSync = require('child_process').spawnSync;
+var child_process = require('child_process');
 var ccode = argv.ccode;
 process.env.STOREFRONT = setoreSettings.storefront;
 process.env.ACCOUNT_NAME = setoreSettings.account_name;
@@ -40,6 +39,11 @@ var paths = {
     html: ['./*.html'],
     build_dir: 'res'
 };
+
+if(typeof argv.dest!='undefined'){
+    console.log(argv.dest);
+    paths.build_dir = path.join(argv.dest, paths.build_dir);
+}
 var countries = ["uk", "de"];
 
 function handleError(err) {
@@ -141,3 +145,11 @@ gulp.task('watch', ['default'], function() {
 });
 gulp.task('default', ['coffee','jslib', 'sass','images', 'partials', 'index']);
 gulp.task('production', ['coffee','jslib', 'sass','images', 'partials', 'index']);
+
+
+gulp.task('compile-all', function() {
+    var proc;
+    proc = child_process.spawn('gulp',['images', '--dest', 'all'], {stdio: 'inherit'});
+    conole.log("zzxxzzxxzz");
+
+});
