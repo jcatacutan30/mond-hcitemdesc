@@ -16,6 +16,8 @@ var sort = require("sort-stream2");
 var gulpif = require('gulp-if');
 var argv = require('yargs').argv;
 var setoreSettings = require('./store_settings.json');
+
+var ccode = argv.ccode;
 process.env.STOREFRONT = setoreSettings.storefront;
 process.env.ACCOUNT_NAME = setoreSettings.account_name;
 if (argv.production){
@@ -97,13 +99,15 @@ gulp.task('sass', function () {
 gulp.task('images', function() {
     return gulp.src(paths.images)
         .pipe(sort(function(a,b){return a.path.length - b.path.length}))
+        .pipe(gulpif(!!ccode, rename(function(path){
+            path.basename = path.basename.replace(new RegExp('-L10n-'+ccode), '');
+        })))
         .pipe(gulp.dest('res/img'));
+
 });
 
 var partials = function(name, src, dependencies){
     dependencies = typeof dependencies !== 'undefined' ? dependencies : [];
-    var ccode = argv.ccode;
-    console.log(ccode);
     gulp.task(name, dependencies, function() {
         console.log(dependencies);
         return gulp.src(src)
