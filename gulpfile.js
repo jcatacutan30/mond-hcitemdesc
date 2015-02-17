@@ -34,7 +34,8 @@ var paths = {
     js: ['src/js/*.js', 'src/js/**/*.js','!src/js/lib/*.js'],
     sass: ['src/css/*.scss', 'src/css/**/*.scss', '!src/css/includes/*.scss'],
     images: ['src/img/**/*'],
-    partials: ['src/partials/**/*.html']
+    partials: ['src/partials/**/*.html'],
+    html: ['./*.html']
 };
 var countries = ["uk", "de"];
 
@@ -124,7 +125,7 @@ partials("partials-uk", paths.partials.concat(['!**/!(*L10n*)'], ["partials"]));
 
 
 gulp.task('index', function() {
-    return gulp.src(["./index.html","./gel.html", "./single.html"])
+    return gulp.src(paths.html)
         .pipe(makeAbsolute(process.env.DOC_ROOT, ["href", "src", "ng-src", "hover-src"]))
         .on('error', handleError)
         .pipe(toEbay(process.env.DOC_ROOT))
@@ -138,7 +139,7 @@ gulp.task('index', function() {
 });
 
 gulp.task('watch', ['default'], function() {
-    gulp.watch(["./index.html"], ["index"]);
+    gulp.watch(paths.html, ["index"]);
     gulp.watch(paths.partials, ["partials"]);
     gulp.watch(paths.jslib, ["jslib"]);
     gulp.watch(paths.coffee, ["coffee"]);
