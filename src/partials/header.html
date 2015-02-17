@@ -2,21 +2,25 @@
 <div id="hcid-header">
     <div id="top-header-infobar" class="hcid-content-width">
         <div id="logo-container">
-            <a href="http://stores.ebay.com.au/headcasedesignsaustralia/"><img src="res/img/hc-logo.png"></a>
+            <a ng-href="{{storeURL}}"><img src="res/img/hc-logo.png"></a>
         </div>
         <div id="contact-info">
             <div id="customer-support">
                 <h3>24/7 Customer Support</h3>
                 <ul>
-                    <li class="live-chat"><a href="http://stores.ebay.com.au/headcasedesignsaustralia/aboutus">Live Chat</a></li>
-                    <li class="email"><a href="http://stores.ebay.com.au/headcasedesignsaustralia/aboutus">Email</a></li>
+                    <li class="live-chat"><a ng-href="{{storeURL+'/aboutus'}}">Live Chat</a></li>
+                    <li class="email"><a ng-href="{{storeURL+'/aboutus'}}">Email</a></li>
                 </ul>
             </div>
             <div id="flag-container">
-                <img src="res/img/au-flag.jpg" alt="">
+                <img src="res/img/uk-flag.png" alt="">
             </div>
             <div id="east-contact">
-                <p class="phone-number">+61384004105</p>
+                <p class="phone-number">01253 807899</p>
+                <p class="location">&nbsp;</p>
+            </div>
+            <div id="west-contact">
+                <p class="phone-number">076 6060816</p>
                 <p class="location">&nbsp;</p>
             </div>
         </div>
@@ -24,7 +28,7 @@
     <div class="bottom">
         <div id="green-bar" class="hcid-content-width">
             <div id="hc-shop">
-                <a href="http://stores.ebay.com.au/headcasedesignsaustralia/?_fsub=13401069018"><img src="res/img/visit-hc-shop.jpg" alt=""></a>
+                <a ng-href="{{storeURL}}"><img src="res/img/visit-hc-shop.jpg" alt=""></a>
             </div>
             <div id="search-bar">
                 <form method="get">
@@ -36,9 +40,9 @@
     </div>
 </div>
 <div id="top-banner-container" class="hcid-content-width">
-    <a href="http://my.ebay.com.au/ws/eBayISAPI.dll?AcceptSavedSeller&sellerid=head_case_designs-au"><img class="banner" src="res/img/dealsbtn.jpg"></a>
-    <a href="http://www.ebay.com.au/usr/head_case_designs-au"><img class="banner" src="res/img/followbtn.jpg"></a>
-    <a href="http://stores.ebay.com.au/headcasedesignsaustralia/?_fsub=13401069018&_nkw=custom"><img class="banner" src="res/img/customizebtn.jpg"></a>
+    <a ng-href="{{subscribeURL}}"><img class="banner" src="res/img/dealsbtn.jpg"></a>
+    <a ng-href="{{followURL}}"><img class="banner" src="res/img/followbtn.jpg"></a>
+    <a href="{{storeURL + '/?_nkw=custom'}}"><img class="banner" src="res/img/customizebtn.jpg"></a>
     <img class="banner rotating" ng-class="{active: bannerIndex==0}" src="res/img/sellpoint-1.jpg">
     <img class="banner rotating" ng-class="{active: bannerIndex==1}" src="res/img/sellpoint-2.jpg">
     <img class="banner rotating" ng-class="{active: bannerIndex==2}" src="res/img/sellpoint-3.jpg">
