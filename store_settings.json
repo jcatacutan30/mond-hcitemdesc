@@ -23,5 +23,12 @@
     "my": "ebay.my"
   },
   "storefront": "Head-Case-Designs-UK",
-  "account_name": "head_case_designs"
+  "account_name": "head_case_designs",
+  "sub_cat_keywords": {
+    "Hybrid Gel Case": "HYBRID",
+    "Gel Case": "GEL BACK -HYBRID",
+    "Battery Cover": "BATTERY",
+    "Flip Case": "FLIP CASE",
+    "Hard Case": "-HYBRID -GEL -BATTERY"
+  }
 }
