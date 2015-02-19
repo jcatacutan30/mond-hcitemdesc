@@ -169,15 +169,20 @@ gulp.task('compile-all', function () {
     var promises = [];
     storeSettings.SUPPORTED_COUNTRIES.forEach(function (ccode) {
         var deferred = Q.defer(),
-            proc = child_process.spawn(
-                'gulp',
-                [
-                    '--dest', path.join(paths.uploadsDir, 'resources', storeSettings.STORE_CODE + '-' + ccode),
-                    '--ccode', ccode,
-                    '--production'
-                ],
-                {stdio: 'inherit'}
-            );
+            args = [
+                '--dest', path.join(paths.uploadsDir, 'resources', storeSettings.STORE_CODE + '-' + ccode),
+                '--ccode', ccode,
+                '--production'
+            ],
+            cmd = "gulp",
+            opts = {stdio: 'inherit'},
+            proc;
+        if (process.platform === 'win32') {
+            args = ['/c', '"' + cmd + '"'].concat(args);
+            cmd = 'cmd';
+            opts.windowsVerbatimArguments = true;
+        }
+        proc = child_process.spawn(cmd, args, opts);
         proc.on('close', function (code) {
             if (code === 0) {
                 deferred.resolve();
