@@ -6,7 +6,6 @@ parentURL ='';
 if(parent != window)
   parentURL = document.referrer
 currentDomain = parentURL.replace('http:', '').replace('https:', '').replace(/\/itm\/\d+/, '')
-console.log(currentDomain)
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 
@@ -114,4 +113,7 @@ angular.module("descPage", [])
 ]
 .directive "copyrightSubPage", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/copyright-sub-page.html"), replace: true}
+]
+.directive "descHeaderTabs", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/desc-header-tabs.html"), replace: true}
 ]
