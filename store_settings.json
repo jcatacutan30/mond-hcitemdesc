@@ -1,7 +1,7 @@
 {
   "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates/",
-  "STORE_CODE": "hcd",
-  "SUPPORTED_COUNTRIES": ["uk", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
+  "STORE_CODE": "hcdusa",
+  "SUPPORTED_COUNTRIES": ["us-e","use-w"],
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
     "at": "ebay.at",
