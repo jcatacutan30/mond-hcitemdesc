@@ -1,0 +1,37 @@
+{
+  "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates/",
+  "STORE_CODE": "acc",
+  "SUPPORTED_COUNTRIES": ["uk","au","ca","de","it","fr","es","at","befr","benl","nl","pl","ch"],
+  "COUNTRY_DOMAINS": {
+    "uk": "ebay.co.uk",
+    "at": "ebay.at",
+    "befr": "befr.ebay.be",
+    "benl": "benl.ebay.be",
+    "nl": "ebay.nl",
+    "pl": "ebay.pl",
+    "ch": "ebay.ch",
+    "ph": "ebay.ph",
+    "sg": "ebay.sg",
+    "hk": "ebay.hk",
+    "de": "ebay.de",
+    "it": "ebay.it",
+    "fr": "ebay.fr",
+    "us": "ebay.com",
+    "au": "ebay.com.au",
+    "ca": "ebay.ca",
+    "es": "ebay.es",
+    "my": "ebay.my"
+  },
+  "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates/",
+  "SERVER": {
+    "HOSTNAME": "elcellonline.com",
+    "USERNAME": "creatives"
+  },
+  "SUB_CAT_KEYWORDS": {
+    "Hybrid Gel Case": "HYBRID",
+    "Gel Case": "GEL BACK -HYBRID",
+    "Battery Cover": "BATTERY",
+    "Flip Case": "FLIP CASE",
+    "Hard Case": "-HYBRID -GEL -BATTERY"
+  }
+}

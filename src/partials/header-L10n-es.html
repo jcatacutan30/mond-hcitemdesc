@@ -2,21 +2,28 @@
     <div id="hcid-header">
         <div id="top-header-infobar" class="hcid-content-width">
             <div id="logo-container">
-                <a href="http://stores.ebay.com.au/headcasedesignsaustralia/"><img src="res/img/ecell-logo.png"></a>
+                <a ng-href="{{storeURL}}"><img src="res/img/ecell-logo.png"></a>
             </div>
             <div id="contact-info">
                 <div id="customer-support">
                     <h3>24/7 Customer Support</h3>
                     <ul>
-                        <li class="email"><a href="http://stores.ebay.com.au/headcasedesignsaustralia/aboutus">Email</a></li>
+                        <li class="email"><a ng-href="{{storeURL+'/aboutus'}}">Email</a></li>
                     </ul>
+                </div>
+                <div id="flag-container">
+                    <img src="res/img/os-flag.jpg" alt="">
+                </div>
+                <div id="east-contact">
+                    <p class="phone-number">+44 1253 807899</p>
+                    <p class="location">&nbsp;</p>
                 </div>
             </div>
         </div>
         <div class="bottom">
             <div id="header-bar" class="hcid-content-width">
                 <div id="hc-shop">
-                    <a href="http://stores.ebay.com.au/headcasedesignsaustralia/?_fsub=13401069018"><img src="res/img/visit-shop.jpg" hover-src="res/img/visit-shop-hover.jpg" alt=""></a>
+                    <a ng-href="{{storeURL}}"><img src="res/img/visit-shop.jpg" hover-src="res/img/visit-shop-hover.jpg" alt=""></a>
                 </div>
                 <div id="search-bar">
                     <form method="get">
@@ -28,9 +35,9 @@
         </div>
     </div>
     <div id="top-banner-container" class="hcid-content-width">
-        <a href="http://my.ebay.co.uk/ws/eBayISAPI.dll?AcceptSavedSeller&sellerid=ecell_accessorize"><img class="banner" src="res/img/dealsbtn.jpg"></a>
-        <a href="http://www.ebay.co.uk/usr/ecell_accessorize"><img class="banner" src="res/img/followbtn.jpg"></a>
-        <a href="http://stores.ebay.co.uk/ecell_accessorize/?_nkw=custom"><img class="banner" src="res/img/customizebtn.jpg"></a>
+        <a ng-href="{{storeURL}}"><img class="banner" src="res/img/dealsbtn.jpg"></a>
+        <a ng-href="{{followURL}}"><img class="banner" src="res/img/followbtn.jpg"></a>
+        <a ng-href="{{storeURL + '/?_nkw=custom'}}"><img class="banner" src="res/img/customizebtn.jpg"></a>
         <img class="banner rotating" ng-class="{active: bannerIndex==0}" src="res/img/sellpoint-1.jpg">
         <img class="banner rotating" ng-class="{active: bannerIndex==1}" src="res/img/sellpoint-1.jpg">
         <img class="banner rotating" ng-class="{active: bannerIndex==2}" src="res/img/sellpoint-1.jpg">

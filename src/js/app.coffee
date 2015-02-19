@@ -1,12 +1,12 @@
-REMOTE_ROOT = ''
+REMOTE_ROOT = '/* @echo DOC_ROOT */'
+STOREFRONT = '/* @echo STOREFRONT */'
+ACCOUNT_NAME = '/* @echo ACCOUNT_NAME */'
 #load from config if on production build
-try
-  config = require('../../template_config.json')
-  console.log(config)
-  REMOTE_ROOT = config.root_url
-catch error
-  console.log error
-
+parentURL ='';
+if(parent != window)
+  parentURL = document.referrer
+currentDomain = parentURL.replace('http:', '').replace('https:', '').replace(/\/itm\/\d+/, '')
+console.log(currentDomain)
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 
@@ -16,6 +16,10 @@ angular.module("descPage", [])
   $scope.familyImage = __listingData.imageDir + __listingData.itemFamily + ".jpg"
   $scope.setActiveDescSubPage = (desc) ->
     $scope.activeDescSubPage = desc
+  $scope.storeURL = currentDomain.replace('www', 'stores') + "/"+ STOREFRONT
+  console.log($scope.storeURL)
+  $scope.subscribeURL = currentDomain.replace('www', 'my') + '/ws/eBayISAPI.dll?AcceptSavedSeller&sellerid=' + ACCOUNT_NAME
+  $scope.followURL = currentDomain + '/usr/' + ACCOUNT_NAME
 ]
 .directive "hoverSrc", ->
   return {
