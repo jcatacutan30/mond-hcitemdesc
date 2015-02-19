@@ -26,7 +26,6 @@ $border-color: #e3e3e3;
   right: 15px;
   top: 40px;
   text-align: right;
-  vertical-align: middle;
   div {
     display: inline-block;
   }
@@ -34,7 +33,7 @@ $border-color: #e3e3e3;
     margin-right: 3px;
   }
   .flag-container {
-    vertical-align: 1px;
+    vertical-align: -1px;
   }
   .contact-number {
     vertical-align: middle;
@@ -136,7 +135,7 @@ $border-color: #e3e3e3;
     color: white;
     font-family: "Source Sans Pro", sans-serif;
     text-transform: uppercase;
-    font-size: 12px;
+    font-size: 7px;
     p {
       margin: 0;
     }
@@ -160,7 +159,7 @@ $border-color: #e3e3e3;
   }
   position: absolute;
   right: 17px;
-  top: 12px;
+  top: 14px;
   form {
     position: relative;
   }
