@@ -16,7 +16,8 @@ $border-color: #e3e3e3;
   height: 138px;
   width: 100%;
   margin: 0 auto 0 auto;
-}
+
+  }
 
 #contact-info {
   height: 35px;
@@ -24,6 +25,7 @@ $border-color: #e3e3e3;
   right: 0;
   top: 30px;
   text-align: right;
+  vertical-align: middle;
   div {
     display: inline-block;
   }
@@ -121,7 +123,7 @@ $border-color: #e3e3e3;
     color: white;
     font-family: "Source Sans Pro", sans-serif;
     text-transform: uppercase;
-    font-size: 12px;
+    font-size: 7px;
     p {
       margin: 0;
     }
