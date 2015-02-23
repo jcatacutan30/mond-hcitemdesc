@@ -1,6 +1,8 @@
 {
   "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates/",
   "STORE_CODE": "hcd",
+  "STOREFRONT": "Head-Case-Designs-UK",
+  "ACCOUNT_NAME": "head_case_designs",
   "SUPPORTED_COUNTRIES": ["uk", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
