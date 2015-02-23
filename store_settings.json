@@ -1,9 +1,9 @@
 {
   "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates/",
-  "STORE_CODE": "hcdusa",
+  "STORE_CODE": "hcdau",
   "STOREFRONT": "headcasedesignsaustralia",
   "ACCOUNT_NAME": "head_case_designs-au",
-  "SUPPORTED_COUNTRIES": ["us-e","us-w"],
+  "SUPPORTED_COUNTRIES": ["au"],
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
     "at": "ebay.at",
