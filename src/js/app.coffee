@@ -114,3 +114,6 @@ angular.module("descPage", [])
 .directive "copyrightSubPage", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/copyright-sub-page.html"), replace: true}
 ]
+.directive "descHeaderTabs", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/desc-header-tabs.html"), replace: true}
+]

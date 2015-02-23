@@ -1,7 +1,7 @@
 {
   "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates/",
   "STORE_CODE": "ecellusa",
-  "SUPPORTED_COUNTRIES": ["us"],
+  "SUPPORTED_COUNTRIES": ["us", "ca"],
   "STOREFRONT": "ecellcalifornia",
   "ACCOUNT_NAME": "e_cell-usa",
   "COUNTRY_DOMAINS": {
