@@ -3,7 +3,7 @@
   "STORE_CODE": "hcdusa",
   "STOREFRONT": "headcasedesignsusa",
   "ACCOUNT_NAME": "head_case_designs-us",
-  "SUPPORTED_COUNTRIES": ["us-e","us-w"],
+  "SUPPORTED_COUNTRIES": ["us","ca"],
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
     "at": "ebay.at",
