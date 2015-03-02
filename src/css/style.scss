@@ -261,7 +261,7 @@ $border-color: #e3e3e3;
       h1 {
         margin-top: 17px;
         margin-bottom: 12px;
-        font-size: 22px;
+        font-size: 20px;
         line-height: 18px;
         color: #777777;
         font-weight: normal;
@@ -556,7 +556,7 @@ div.section-label {
   border-right: 1px solid $border-color;
   border-bottom: 1px solid $border-color;
   #tn-image-container {
-    width: 750px;
+    width: 800px;
     margin: 0 auto;
   }
   h3 {
@@ -588,8 +588,7 @@ div.section-label {
   #main-product-image.single{
     width: 100%;
   }
-  #thumbnails{
-    position: relative;
+  #thumbnails {
     width: 140px;
     display: inline-block;
     vertical-align: top;
@@ -604,27 +603,14 @@ div.section-label {
     img.active.thumbnail {
       border: 5px solid $border-color;
     }
-    .down-arrow {
-      width: 130px;
-      height: 41px;
-      background: url(../img/down.png);
-      display: inline-block;
-      margin: 0 0 0 26px;
-      text-align: center;
-      cursor: pointer;
-    }
-    .up-arrow {
-      @extend .down-arrow;
-      background: url(../img/up.png);
-    }
   }
-  #thumbnails.long-tn-container .scrollable {
+  #thumbnails.long-tn-container {
     height: 450px;
-    width: 160px;
-    overflow-y: hidden;
+    width: 210px;
+    overflow-y: scroll;
     overflow-x: hidden;
     img.thumbnail {
-      margin: 10px 0px 10px 26px;
+      margin: 10px 0px 10px 36px;
     }
   }
 }
