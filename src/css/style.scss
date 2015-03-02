@@ -263,7 +263,7 @@ $border-color: #e3e3e3;
     display: block;
   }
   .marbot9px {
-    margin:0 0 27px 0;
+    margin:0 0 9px 0;
   }
   .product-types {
     width: 183px;
@@ -278,8 +278,8 @@ $border-color: #e3e3e3;
       font-family: "Source Sans Pro", sans-serif;
       text-align: center;
       h1 {
-        margin: 20px 0 0 16px;
-        font-size: 22px;
+        margin: 20px 0 5px 0;
+        font-size: 20px;
         line-height: 18px;
         color: #ff9303;
         font-weight: normal;
@@ -555,7 +555,7 @@ div.section-label {
   border-right: 1px solid $border-color;
   border-bottom: 1px solid $border-color;
   #tn-image-container {
-    width: 750px;
+    width: 800px;
     margin: 0 auto;
   }
   h3 {
@@ -588,7 +588,7 @@ div.section-label {
     width: 100%;
   }
   #thumbnails {
-    width: 120px;
+    width: 140px;
     display: inline-block;
     vertical-align: top;
     border-left: 1px solid $border-color;
@@ -604,12 +604,12 @@ div.section-label {
     }
   }
   #thumbnails.long-tn-container {
-    height: 400px;
-    width: 160px;
-    overflow-y: hidden;
+    height: 450px;
+    width: 210px;
+    overflow-y: scroll;
     overflow-x: hidden;
     img.thumbnail {
-      margin: 10px 0px 10px 26px;
+      margin: 10px 0px 10px 36px;
     }
   }
 }
