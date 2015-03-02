@@ -85,8 +85,18 @@ angular.module("descPage", [])
       for image in __listingData.imageNames
         scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
       scope.setActiveImage(0)
-
-
+    scope.thumbnailDown = (e, units)->
+      e.preventDefault()
+      scrollable = $('#thumbnails .scrollable')
+      initScroll = scrollable.scrollTop()
+      scrollable.scrollTop(initScroll + units)
+      return true
+    scope.thumbnailsUp = (e, units)->
+      e.preventDefault()
+      scrollable = $('#thumbnails .scrollable')
+      initScroll = scrollable.scrollTop()
+      scrollable.scrollTop(initScroll - units)
+      return true
 
   }
 ]

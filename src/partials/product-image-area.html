@@ -8,10 +8,15 @@
                 <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">
             </div>
         </div>
+
         <div ng-if="images.length > 4" id="thumbnails" class="long-tn-container">
-            <div ng-repeat="image in images">
-                <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">
+            <div class="up-arrow"  ng-click="thumbnailsUp($event, 150)"></div>
+            <div class="scrollable">
+                <div ng-repeat="image in images">
+                    <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">
+                </div>
             </div>
+            <div class="down-arrow" ng-click="thumbnailDown($event, 150)"></div>
         </div>
 
     </div>

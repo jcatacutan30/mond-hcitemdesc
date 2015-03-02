@@ -588,7 +588,8 @@ div.section-label {
   #main-product-image.single{
     width: 100%;
   }
-  #thumbnails {
+  #thumbnails{
+    position: relative;
     width: 140px;
     display: inline-block;
     vertical-align: top;
@@ -603,9 +604,22 @@ div.section-label {
     img.active.thumbnail {
       border: 5px solid $border-color;
     }
+    .down-arrow {
+      width: 130px;
+      height: 41px;
+      background: url(../img/down.png);
+      display: inline-block;
+      margin: 0 0 0 26px;
+      text-align: center;
+      cursor: pointer;
+    }
+    .up-arrow {
+      @extend .down-arrow;
+      background: url(../img/up.png);
+    }
   }
-  #thumbnails.long-tn-container {
-    height: 400px;
+  #thumbnails.long-tn-container .scrollable {
+    height: 450px;
     width: 160px;
     overflow-y: hidden;
     overflow-x: hidden;
