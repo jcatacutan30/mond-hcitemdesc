@@ -556,7 +556,7 @@ div.section-label {
   border-right: 1px solid $border-color;
   border-bottom: 1px solid $border-color;
   #tn-image-container {
-    width: 750px;
+    width: 800px;
     margin: 0 auto;
   }
   h3 {
@@ -605,12 +605,12 @@ div.section-label {
     }
   }
   #thumbnails.long-tn-container {
-    height: 400px;
-    width: 160px;
-    overflow-y: hidden;
+    height: 450px;
+    width: 210px;
+    overflow-y: scroll;
     overflow-x: hidden;
     img.thumbnail {
-      margin: 10px 0px 10px 26px;
+      margin: 10px 0px 10px 36px;
     }
   }
 }
