@@ -13,7 +13,17 @@
                 <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">
             </div>
         </div>
-
+        <div class="button-container">
+            <div class="button-label buynow">
+                <span>Buy Now</span>
+            </div>
+            <div class="button-label">
+                <span>Add to basket</span>
+            </div>
+            <div class="button-label">
+                <span>Watch this item</span>
+            </div>
+        </div>
     </div>
     <h3 id="design-child-name" ng-if="listingType=='variation'||listingType=='multiple'">{{activeImageTitle}}</h3>
     <h3 id="design-child-name" ng-if="listingType=='single'">&nbsp;</h3>
