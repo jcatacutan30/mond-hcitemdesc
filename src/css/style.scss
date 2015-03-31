@@ -540,13 +540,17 @@ div.section-label {
 }
 
 div.button-label {
-  background: $main-color;
+  background:darken($main-color,5%);
+  &.buynow {
+      background:#d30300;
+  }
   height: 41px;
   width: 160px;
   left: 0;
   right: 0;
   margin: 0 auto 0 auto;
   display:inline-block;
+  cursor:pointer;
   span {
     font-family: "Source Sans Pro", sans-serif;
     font-weight: bold;
@@ -560,6 +564,11 @@ div.button-label {
     font-size: 14px;
   }
 }
+
+.button-container {
+  text-align:center;
+}
+
 
 #footer {
   text-align: center;
