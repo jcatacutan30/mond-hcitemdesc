@@ -539,6 +539,28 @@ div.section-label {
   }
 }
 
+div.button-label {
+  background: $main-color;
+  height: 41px;
+  width: 160px;
+  left: 0;
+  right: 0;
+  margin: 0 auto 0 auto;
+  display:inline-block;
+  span {
+    font-family: "Source Sans Pro", sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    display: block;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    vertical-align: middle;
+    line-height: 41px;
+    font-size: 14px;
+  }
+}
+
 #footer {
   text-align: center;
   font-style: italic;
