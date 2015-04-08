@@ -19,13 +19,13 @@
             <div class="down-arrow" ng-click="thumbnailDown($event, 150)"></div>
         </div>
         <div class="button-container" ng-if="listingType=='single'">
-            <a href="#"><div class="button-label buynow">
+            <a href="{{buyNowURL}}"><div class="button-label buynow">
                 <span>Buy Now</span>
             </div></a>
-            <a href="#"><div class="button-label">
+            <a href={{addToCartURL}}"><div class="button-label">
                 <span>Add to basket</span>
             </div></a>
-            <a href="#"><div class="button-label">
+            <a href="{{watchURL}}"><div class="button-label">
                 <span>Watch this item</span>
             </div></a>
         </div>
