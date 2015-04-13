@@ -15,6 +15,16 @@
         </div>
 
     </div>
+    <div class="button-container" ng-if="listingType=='single'">
+        <a href="{{buyNowURL}}"><div class="button-label buynow">
+            <span>Buy Now</span>
+        </div></a>
+        <a href={{addToCartURL}}"><div class="button-label">
+            <span>Add to basket</span>
+        </div></a>
+        <a href="{{watchURL}}"><div class="button-label">
+            <span>Watch this item</span>
+        </div></a>
+    </div>
     <h3 id="design-child-name" ng-if="listingType=='variation'||listingType=='multiple'">{{activeImageTitle}}</h3>
-    <h3 id="design-child-name" ng-if="listingType=='single'">&nbsp;</h3>
 </div>
