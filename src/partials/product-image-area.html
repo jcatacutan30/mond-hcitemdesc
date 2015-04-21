@@ -3,7 +3,7 @@
         <div id="main-product-image" ng-class="{single: images.length==1}">
             <span id="main-image" zoomable ><img ng-class="listingType" ng-src="{{activeImage}}"></span>
         </div>
-        <div ng-if="images.length < 4 &&images.length!=1" id="thumbnails">
+        <div ng-if="images.length <= 4 &&images.length!=1" id="thumbnails">
             <div ng-repeat="image in images">
                 <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">
             </div>
