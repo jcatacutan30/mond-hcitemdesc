@@ -19,6 +19,12 @@ angular.module("descPage", [])
   console.log($scope.storeURL)
   $scope.subscribeURL = currentDomain.replace('www', 'my') + '/ws/eBayISAPI.dll?AcceptSavedSeller&sellerid=' + ACCOUNT_NAME
   $scope.followURL = currentDomain + '/usr/' + ACCOUNT_NAME
+  if ebayItemID?
+    $scope.watchURL = currentDomain + '/myb/WatchListAdd?SubmitAction.AddToListVI=x&item=' + ebayItemID
+    $scope.addToCartURL = currentDomain.replace('www', 'cart.payments') + '/sc/add?item=iid:'+ebayItemID+',qty:1&ssPageName=CART:ATC'
+    $scope.buyNowURL = currentDomain.replace('www', 'checkout.payments') + '/ws/eBayISAPI.dll?XOProcessor&TransactionId=-1&xoversion=ds3&pum=pudo&item='+ebayItemID+'&pt=LH_DefaultDomain_3'
+
+
 ]
 .directive "hoverSrc", ->
   return {
@@ -85,8 +91,18 @@ angular.module("descPage", [])
       for image in __listingData.imageNames
         scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
       scope.setActiveImage(0)
-
-
+    scope.thumbnailDown = (e, units)->
+      e.preventDefault()
+      scrollable = $('#thumbnails .scrollable')
+      initScroll = scrollable.scrollTop()
+      scrollable.scrollTop(initScroll + units)
+      return true
+    scope.thumbnailsUp = (e, units)->
+      e.preventDefault()
+      scrollable = $('#thumbnails .scrollable')
+      initScroll = scrollable.scrollTop()
+      scrollable.scrollTop(initScroll - units)
+      return true
 
   }
 ]
