@@ -26,7 +26,7 @@
                     <a href="{{storeURL}}"><img src="res/img/visit-hc-shop.jpg" alt=""></a>
                 </div>
                 <div id="search-bar">
-                    <form method="get">
+                    <form method="get" action="{{storeURL}}">
                         <input type="text" name="_nkw" placeholder="search head case shop...">
                         <input type="submit">
                     </form>
@@ -42,5 +42,8 @@
         <img class="banner rotating" ng-class="{active: bannerIndex==1}" src="res/img/sellpoint-2.jpg">
         <img class="banner rotating" ng-class="{active: bannerIndex==2}" src="res/img/sellpoint-3.jpg">
         <img class="banner rotating" ng-class="{active: bannerIndex==3}" src="res/img/sellpoint-4.jpg">
+    </div>
+    <div class="hcid-content-width">
+        <a href="{{storeURL + '/?_nkw=Spring+has+sprung'}}"><img src="res/img/top-banner.jpg" class="" alt="top banner"></a>
     </div>
 </div>

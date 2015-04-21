@@ -338,6 +338,7 @@ $border-color: #e3e3e3;
   min-height: 150px;
   width: 848px;
   display: inline-block;
+  margin: 0 0 0 4px;
   #title-area {
     background: $main-color;
     height: 43px;
@@ -537,6 +538,37 @@ div.section-label {
     line-height: 41px;
     font-size: 14px;
   }
+}
+
+div.button-label {
+  background:darken($main-color,5%);
+  &.buynow {
+      background:#d30300;
+  }
+  height: 41px;
+  width: 160px;
+  left: 0;
+  right: 0;
+  margin: 0 auto 0 auto;
+  display:inline-block;
+  cursor:pointer;
+  span {
+    font-family: "Source Sans Pro", sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    display: block;
+    color: white;
+    text-align: center;
+    text-transform: uppercase;
+    vertical-align: middle;
+    line-height: 41px;
+    font-size: 14px;
+  }
+}
+
+.button-container {
+  text-align:center;
+  margin-bottom: 11px;
 }
 
 #footer {
