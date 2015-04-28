@@ -28,6 +28,9 @@
     "q": "^1.1.2",
     "sort-stream2": "^1.0.0",
     "through2": "^0.6.3",
-    "yargs": "^2.3.0"
+    "yargs": "^2.3.0",
+    "fd-gulp-convert-encoding": "^0.0.1",
+    "gulp-print": "^1.1.0",
+    "gulp-rsync": "^0.0.5"
   }
 }
