@@ -21,7 +21,8 @@ var gulp = require('gulp'),
     child_process = require('child_process'),
     Q = require('q'),
     connect = require('gulp-connect'),
-    ccode = argv.ccode;
+    ccode = argv.ccode,
+    convertEncoding = require('fd-gulp-convert-encoding');
 
 process.env.STOREFRONT = storeSettings.STOREFRONT;
 process.env.ACCOUNT_NAME = storeSettings.ACCOUNT_NAME;
@@ -124,6 +125,7 @@ gulp.task('images', function () {
 
 gulp.task('partials', function () {
     return gulp.src(paths.partials)
+        .pipe(convertEncoding('utf8'))
         .pipe(sort(function (a, b) {return a.path.length - b.path.length; }))
         .pipe(ignore(new RegExp('-L10n-(?!' + ccode + ')')))
         .pipe(preprocess())
@@ -139,6 +141,7 @@ gulp.task('partials', function () {
 
 gulp.task('listing', function () {
     return gulp.src(paths.html)
+        .pipe(convertEncoding('utf8'))
         .pipe(makeAbsolute(productionDocRoot, ['href', 'src', 'ng-src', 'hover-src']))
         .on('error', handleError)
         .pipe(toEbay(productionDocRoot))
