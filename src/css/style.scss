@@ -375,15 +375,22 @@ $border-color: #e3e3e3;
       text-transform: uppercase;
       font-weight: bold;
       font-style: italic;
+    }
   }
-}
+  .option.lines2{
+    p{
+      line-height: 16px;
+      font-size: 14px;
+      padding-top: 3px;
+    }
+  }
   .option.active {
     border-top: 5px solid $main-color;
     border-bottom: none;
     p {
       color: $main-color;
+    }
   }
-}
   .option:not(:last-child) {
     border-right: 1px solid $border-color;
     width: 192px;
