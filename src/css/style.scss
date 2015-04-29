@@ -379,6 +379,13 @@ $border-color: #e3e3e3;
       font-style: italic;
     }
   }
+  .option.lines2 {
+    p {
+      line-height: 16px;
+      font-size: 14px;
+      padding-top:3px;
+    }
+  }
   .option.active {
     border-top: 5px solid $main-color;
     border-bottom: none;
