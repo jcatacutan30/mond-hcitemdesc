@@ -27,7 +27,7 @@
   "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates/",
   "SERVER": {
     "HOSTNAME": "elcellonline.com",
-    "USERNAME": "creatives"
+    "USERNAME": "root"
   },
   "SUB_CAT_KEYWORDS": {
     "Hybrid Gel Case": "HYBRID",
