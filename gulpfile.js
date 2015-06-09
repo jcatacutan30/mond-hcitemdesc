@@ -35,7 +35,6 @@ if (argv.production) {
 }
 
 var production = argv.production;
-console.log(argv.ccode);
 var paths = {
     coffee: ['src/js/*.coffee', 'src/js/**/*.coffee'],
     jslib: ['src/js/lib/*.js'],
