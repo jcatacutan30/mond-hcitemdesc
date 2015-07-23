@@ -409,22 +409,6 @@ $border-color: #e3e3e3;
   }
 }
 
-.main-nav-cont {
-  list-style:none;
-  padding:0;
-  margin:0;
-}
-
-.main-nav-cont {
-  #main-nav-1 {
-    width:347px;
-    height:189px;
-    background:url("")
-  }
-}
-
-
-
 #desc-subpage {
   #description-info {
     .left {
@@ -535,7 +519,7 @@ $border-color: #e3e3e3;
 }
 
 #featured-designs {
-  min-height: 200px;
+  text-align: center;
   background: url("../img/top-shadow-bg.png") no-repeat center top;
 }
 
@@ -669,33 +653,25 @@ div.button-label {
 
 .featured-items {
   float: left;
-  width: 174px;
+  width: 326px;
+  margin: 0 10px 0 0;
   background: url("../img/separator.jpg") top right repeat-y;
 }
 
 .featured-items>a>img:first-child {
   display: block;
-  margin: 0 auto;
-  width: 140px;
+  /*width: 140px;*/
 }
 
 .featured-items-last {
   float: left;
-  width: 173px;
+  /*width: 173px;*/
 }
 
 .featured-items-last>a>img:first-child {
   display: block;
   margin: 0 auto;
-  width: 140px;
-}
-
-.featured-items a, .featured-items-last a {
-  text-decoration: none;
-}
-
-.featured-items a:hover, .featured-items-last a:hover {
-  text-decoration: underline;
+  /*width: 140px;*/
 }
 
 .featured-content {
@@ -919,4 +895,52 @@ div.section-label {
       }
     }
   }
+}
+
+
+.main-nav-cont {
+
+  list-style-type:none;
+  padding:0;
+  margin:0;
+
+  #main-nav-1, #main-nav-2, #main-nav-3, #main-nav-4, #main-nav-5, #main-nav-6 {
+    float:left;
+  }
+  #main-nav-1  {
+    width:347px;
+    height:189px;
+    background:url("../img/main-nav-1-bg.jpg")
+  }
+  #main-nav-2 {
+    width:349px;
+    height:189px;
+    background:url("../img/main-nav-2-bg.jpg")
+  }
+  #main-nav-3 {
+    width:347px;
+    height:189px;
+    background:url("../img/main-nav-3-bg.jpg")
+  }
+  #main-nav-4 {
+    width:347px;
+    height:188px;
+    background:url("../img/main-nav-4-bg.jpg")
+  }
+  #main-nav-5 {
+    width:349px;
+    height:188px;
+    background:url("../img/main-nav-5-bg.jpg")
+  }
+  #main-nav-6 {
+    width:347px;
+    height:188px;
+    background:url("../img/main-nav-6-bg.jpg")
+  }
+}
+
+#positive-feedback {
+  position:absolute;
+  top:32px;
+  left:214px;
 }

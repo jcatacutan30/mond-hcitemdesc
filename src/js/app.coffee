@@ -109,6 +109,9 @@ angular.module("descPage", [])
 .directive "leftSidebar", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/left-sidebar.html"), replace: true}
 ]
+.directive "mainNavigation", ["$sce", ($sce) ->
+  return {templateUrl: toValidUrl($sce, "res/partials/main-nav.html"), replace: true}
+]
 .directive "mainContentTemplate", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/main-content.html"), replace: true}
 ]
