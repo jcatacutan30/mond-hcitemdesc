@@ -624,13 +624,19 @@ div.button-label {
   #main-product-image.single{
     width: 100%;
   }
-  #thumbnails {
+  #thumbnails, #featurethumbnails {
     width: 140px;
     display: inline-block;
     vertical-align: top;
     border-left: 1px solid $border-color;
     min-height: 400px;
     img.thumbnail {
+      margin: 10px 26px;
+      border: 5px solid white;
+      cursor: pointer;
+      width: 120px;
+    }
+    img.featurethumbnail {
       margin: 10px 26px;
       border: 5px solid white;
       cursor: pointer;

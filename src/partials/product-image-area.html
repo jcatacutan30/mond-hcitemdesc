@@ -1,8 +1,21 @@
 <div id="product-image-area">
     <div id="tn-image-container">
+        
+        <div ng-if="featureimages.length <= 4 && featureimages.length>1" id="featurethumbnails">
+            <div ng-repeat="featureimage in featureimages">
+                <img class="featurethumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{featureimage}}" alt="" ng-click="setActiveImage($index)">
+            </div>
+        </div>
+        <div ng-if="featureimages.length > 4" id="featurethumbnails" class="long-tn-container">
+            <div ng-repeat="featureimage in featureimages">
+                <img class="featurethumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{ifeaturemage}}" alt="" ng-click="setActiveImage($index)">
+            </div>
+        </div>
+    
         <div id="main-product-image" ng-class="{single: images.length==1}">
             <span id="main-image" zoomable ><img ng-class="listingType" ng-src="{{activeImage}}"></span>
         </div>
+        
         <div ng-if="images.length <= 4 &&images.length!=1" id="thumbnails">
             <div ng-repeat="image in images">
                 <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">

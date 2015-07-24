@@ -1,7 +1,11 @@
 REMOTE_ROOT = '/* @echo DOC_ROOT */'
 STOREFRONT = '/* @echo STOREFRONT */'
 ACCOUNT_NAME = '/* @echo ACCOUNT_NAME */'
+FEATURE_IMAGE_PATH = '/* @echo FEATURE_IMAGE_PATH */'
+FEATURE_IMAGE_COUNT = '/* @echo FEATURE_IMAGE_COUNT */'
+
 #load from config if on production build
+
 parentURL ='';
 if(parent != window)
   parentURL = document.referrer
@@ -73,6 +77,15 @@ angular.module("descPage", [])
   replace: true
   link: (scope) ->
     scope.images = []
+    scope.featureimages = []
+    scope.featureimages.push(FEATURE_IMAGE_PATH + __listingData.featureProductUnit + '-1.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + __listingData.featureProductUnit + '-2.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + __listingData.featureProductUnit + '-3.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + __listingData.featureProductUnit + '-4.jpg')
+        
+    console.log("Feature Images:")
+    console.log(scope.featureimages)
+    
     scope.listingType =__listingData["type"]
     scope.setActiveImage = (index=0) ->
       scope.activeIndex = index
