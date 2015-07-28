@@ -93,7 +93,7 @@ angular.module("descPage", [])
           }
         )
   
-        if (scope.listingType == "multiple" || scope.listingType == "variation")
+        if scope.listingType == "multiple" || scope.listingType == "variation"
             $("#scroller-thumbnails-2").mThumbnailScroller(
               {
                     axis:"y",
