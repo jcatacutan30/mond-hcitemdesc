@@ -326,14 +326,14 @@ $border-color: #e3e3e3;
 
 #main-content-container {
   display: inline-block;
-  width: 848px;
+  width: 1043px;
   vertical-align: top;
 }
 
 #product-images-container {
   vertical-align: top;
   min-height: 150px;
-  width: 848px;
+  width: 1043px;
   display: inline-block;
   #title-area {
     background: #265090;
@@ -352,7 +352,7 @@ $border-color: #e3e3e3;
 }
 
 #detail-text-area {
-  width: 848px;
+  width: 1041px;
   border-bottom: 1px solid $border-color;
   border-left: 1px solid $border-color;
   border-right: 1px solid $border-color;
@@ -362,11 +362,12 @@ $border-color: #e3e3e3;
     cursor: pointer;
     float: left;
     text-align: center;
-    width: 211px;
+    width: 261px;
     height: 47px;
     box-sizing: border-box;
     border-top: 5px solid $border-color;
     border-bottom: 1px solid $border-color;
+    border-right: 1px solid $border-color;
     p {
       line-height: 47px;
       font-size: 16px;
@@ -392,11 +393,10 @@ $border-color: #e3e3e3;
     }
   }
   .option:not(:last-child) {
-    border-right: 1px solid $border-color;
-    width: 192px;
-}
+    width: 260px;
+  }
   .option:last-child {
-    width: 272px;
+    border-right:0;
   }
   .header::after {
     display: block;
@@ -410,7 +410,7 @@ $border-color: #e3e3e3;
     //min-height:776px;
     .left {
       display: inline-block;
-      width: 551px;
+      width: 740px;
       min-height:482px;
       margin-top: 20px;
       margin-bottom: 26px;
@@ -483,26 +483,23 @@ $border-color: #e3e3e3;
   margin: 10px auto;
   text-align: center;
   vertical-align: middle;
-  width: 850px;
-  height: 286px;
-  border: 1px solid $border-color;
   img {
     display: inline;
-    max-width: 840px;
-    width: 999px;
+    width: 1043px;
+    height:346px;
     vertical-align: middle;
     text-align: center;
-    margin-left: 3px;
   }
 }
 
+/*
 #large-lineup-banner::after {
   display: inline-block;
   height: 100%;
   content: " ";
   text-indent: -9999px;
   vertical-align: middle;
-}
+}*/
 
 //bottom-banner legacy DELETE WHEN OVERRIDDEN
 #bottom-banner {
@@ -511,7 +508,7 @@ $border-color: #e3e3e3;
 }
 
 #video-container {
-  margin: 10px auto;
+  margin: 0 auto;
   text-align: center;
   img {
     margin: 10px auto;
