@@ -1,7 +1,11 @@
 REMOTE_ROOT = '/* @echo DOC_ROOT */'
 STOREFRONT = '/* @echo STOREFRONT */'
 ACCOUNT_NAME = '/* @echo ACCOUNT_NAME */'
+FEATURE_IMAGE_PATH = '/* @echo FEATURE_IMAGE_PATH */'
+FEATURE_IMAGE_COUNT = '/* @echo FEATURE_IMAGE_COUNT */'
+
 #load from config if on production build
+
 parentURL ='';
 if(parent != window)
   parentURL = document.referrer
