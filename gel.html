@@ -5,6 +5,7 @@
         //Gel Multiple variation
         __listingData = {
             "type": "multiple", //'single', or 'multiple'
+            "featureProductColorUnit": "HC-CR-IPH6",
             "imageDir": "http://elcellonline.com/listingimages/2014/06/aztec_animal_faces/",
             "itemFamily": "HTPCR-ST26i-AZAN-family",
             "imageNameSuffix": 1,
@@ -20,11 +21,16 @@
                 {
                     "design": "HTPCR-ST26i-AZAN-OWL",
                     "name": "Owl"
+                },
+                {
+                    "design": "HTPCR-ST26i-AZAN-BEAR2",
+                    "name": "Bear 2"
                 }
             ]
         };
     </script>
     <script src="res/js/lib/jquery.min.js"></script>
+    <script src="res/js/lib/jquery.mThumbnailScroller.min.js"></script>
     <script src="res/js/lib/jquery.zoom.min.js"></script>
     <script src="res/js/lib/angular.min.js"></script>
     <script src="res/js/app.js"></script>
@@ -41,6 +47,7 @@
                 <div id="title-area"><h1>Head Case Designs Gel Back Case Cover for Sony Xperia J ST26i</h1></div>
                 <div product-image-area></div>
             </div>
+            <div other-products-area></div>
             <div id="large-lineup-banner">
                 <img ng-src="{{familyImage}}" alt="">
             </div>
