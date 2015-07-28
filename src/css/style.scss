@@ -222,14 +222,21 @@ $border-color: #e3e3e3;
 #logo-container {
   position: absolute;
   z-index: 1;
-  top: 0px;
+  top: 23px;
+}
+
+#b2b-container {
+  background: #f7f7f7 url("../img/b2b-bg.jpg") top left no-repeat;
+  width:1043px;
+  height:60px;
+  margin:0 auto 10px auto;
+  text-align: center;
 }
 
 #top-banner-container {
-  margin: 10px auto;
+  margin: 10px auto 0 auto;
   font-size: 0;
   height: 79px;
-  border-bottom: 5px solid #656565;
   .banner {
     margin-left: 11px;
     outline: 1px solid $border-color;
