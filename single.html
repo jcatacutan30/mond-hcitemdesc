@@ -5,14 +5,16 @@
         //Hard case Single Variation type
         __listingData = {
             "type": "single", //'single', or 'variation'
+            "featureProductColorUnit": "TP-CR-IPH6",
             "imageDir": "http://elcellonline.com/listingimages/2014/06/aztec_animal_faces/",
-            "itemFamily": "IPH6-HC-AZAN-family",
+            "itemFamily": "HTPCR-I9500-AZAN-family",
             "thumbnailsCount": 1,
             "itemName": "IPH6-HC-AZAN-BEAR"
         };
 
     </script>
     <script src="res/js/lib/jquery.min.js"></script>
+    <script src="res/js/lib/jquery.mThumbnailScroller.min.js"></script>
     <script src="res/js/lib/jquery.zoom.min.js"></script>
     <script src="res/js/lib/angular.min.js"></script>
     <script src="res/js/app.js"></script>
@@ -23,12 +25,15 @@
     <!-- Convert camelCase from directive to dash-case -->
     <div header-template></div>
     <div id="body-content" class="hcid-content-width">
-        <div left-sidebar></div>
+        <!-- <div left-sidebar></div> -->
         <div id="main-content-container">
             <div id="product-images-container">
                 <div id="title-area"><h1>Head Case Designs Hard Back Case Cover for Apple iPhone 6</h1></div>
                 <div product-image-area></div>
             </div>
+            
+            <div other-products-area></div>
+            
             <div id="large-lineup-banner">
                 <img ng-src="{{familyImage}}" alt="">
             </div>

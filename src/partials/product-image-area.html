@@ -1,30 +1,38 @@
 <div id="product-image-area">
     <div id="tn-image-container">
+    
+        <div id="features-area" ng-if="featureimages.length > 1">
         
-        <div ng-if="featureimages.length <= 4 && featureimages.length>1" id="featurethumbnails">
-            <div ng-repeat="featureimage in featureimages">
-                <img class="featurethumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{featureimage}}" alt="" ng-click="setActiveImage($index)">
+            <div class="sprite1 sprite1-features-text"></div>
+            
+            <div id="feature-scroller-arrows"></div>
+            <div id="scroller-thumbnails-1" class="thumbnails-container">
+                <ul class="thumbnails">
+                    <li ng-repeat="featureimage in featureimages" class="thumbnail-container" ng-class="{active: activeFeatureIndex==$index}" ng-click="setActiveFeatureImage($index)">
+                        <img class="feature-thumbnail" ng-src="{{featureimage}}" alt="">
+                    </li>
+                </ul>
             </div>
-        </div>
-        <div ng-if="featureimages.length > 4" id="featurethumbnails" class="long-tn-container">
-            <div ng-repeat="featureimage in featureimages">
-                <img class="featurethumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{ifeaturemage}}" alt="" ng-click="setActiveImage($index)">
-            </div>
+            
         </div>
     
-        <div id="main-product-image" ng-class="{single: images.length==1}">
-            <span id="main-image" zoomable ><img ng-class="listingType" ng-src="{{activeImage}}"></span>
+        <div id="main-product-image">
+            <span id="main-image"> <!-- zoomable --><img ng-class="listingType" ng-src="{{activeImage}}"></span>
         </div>
         
-        <div ng-if="images.length <= 4 &&images.length!=1" id="thumbnails">
-            <div ng-repeat="image in images">
-                <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">
+        <div id="designs-area">
+        
+            <div class="sprite1 sprite1-designs-text"></div>
+            
+            <div id="design-scroller-arrows"></div>
+            <div id="scroller-thumbnails-2" class="thumbnails-container">
+                <ul class="thumbnails">
+                    <li ng-repeat="image in images" class="thumbnail-container" ng-class="{active: activeIndex==$index}" ng-click="setActiveImage($index)">
+                        <img class="design-thumbnail" ng-src="{{image}}" alt="">
+                    </li>
+                </ul>
             </div>
-        </div>
-        <div ng-if="images.length > 4" id="thumbnails" class="long-tn-container">
-            <div ng-repeat="image in images">
-                <img class="thumbnail" ng-class="{active: activeIndex==$index}" ng-src="{{image}}" alt="" ng-click="setActiveImage($index)">
-            </div>
+            
         </div>
 
     </div>
