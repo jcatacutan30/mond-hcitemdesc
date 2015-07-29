@@ -35,5 +35,9 @@
     "Battery Cover": "BATTERY",
     "Flip Case": "FLIP CASE",
     "Hard Case": "-HYBRID -GEL -BATTERY"
-  }
+    },
+  "FEATURE_IMAGE_PATH": "http://elcellonline.com/atg/staticimages/features/",
+  "FEATURE_IMAGE_COUNT": 4
+
+
 }

@@ -1,7 +1,11 @@
 REMOTE_ROOT = '/* @echo DOC_ROOT */'
 STOREFRONT = '/* @echo STOREFRONT */'
 ACCOUNT_NAME = '/* @echo ACCOUNT_NAME */'
+FEATURE_IMAGE_PATH = '/* @echo FEATURE_IMAGE_PATH */'
+FEATURE_IMAGE_COUNT = '/* @echo FEATURE_IMAGE_COUNT */'
+
 #load from config if on production build
+
 parentURL ='';
 if(parent != window)
   parentURL = document.referrer
@@ -67,36 +71,111 @@ angular.module("descPage", [])
     )
   }
 ]
+.directive "otherProductsArea", ["$interval", "$sce", ($interval, $sce)->
+    return {
+      templateUrl: toValidUrl($sce, "res/partials/other-products-area.html"),
+      replace: true
+      link: (scope) ->
+  
+        scope.listingType =__listingData["type"]
+    
+        $("#scroller-thumbnails-1").mThumbnailScroller(
+          {
+                axis:"y",
+                type:"click-thumb",
+                markup:{
+                    buttonsPlaceholder: "#feature-scroller-arrows",
+                    buttonsHTML: {
+                        up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
+                        down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
+                  }
+              }
+          }
+        )
+  
+        if scope.listingType == "multiple" || scope.listingType == "variation"
+            $("#scroller-thumbnails-2").mThumbnailScroller(
+              {
+                    axis:"y",
+                    type:"click-thumb",
+                    markup:{
+                        buttonsPlaceholder: "#design-scroller-arrows",
+                        buttonsHTML: {
+                            up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
+                            down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
+                      }
+                  }
+              }
+            )
+        
+        $("#scrollable-products-container").mThumbnailScroller(
+          {
+                axis:"x",
+                type:"click-thumb",
+                markup:{
+                    buttonsPlaceholder: "#products-scroller-buttons",
+                    buttonsHTML: {
+                        up:"&uarr;",
+                        down:"<img src='...' />",
+                        left:"<div class=\"sprite1 sprite1-arrow-left\"></div>",
+                        right:"<div class=\"sprite1 sprite1-arrow-right\"></div>"
+                  }
+              }
+          }
+        )
+    }
+]
 .directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
   return {
   templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
   replace: true
   link: (scope) ->
+  
     scope.images = []
+    scope.featureimages = []
     scope.listingType =__listingData["type"]
+    scope.brand = __listingData["brand"]
+    scope.country = __listingData["country"]
+    scope.productUnit = __listingData["featureProductColorUnit"]
+    
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.country + '/' + scope.productUnit + '-1.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.country + '/' + scope.productUnit + '-2.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.country + '/' + scope.productUnit + '-3.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.country + '/' + scope.productUnit + '-4.jpg')
+    
     scope.setActiveImage = (index=0) ->
+      scope.activeFeatureIndex = -1
       scope.activeIndex = index
       scope.activeImage = scope.images[index]
       if  (scope.listingType == "variation" or scope.listingType == "multiple")
         scope.activeImageTitle = __listingData.imageNames[index].name
-        console.log(scope.activeImageTitle)
+        
+    scope.setActiveFeatureImage = (index=0) ->
+      scope.activeFeatureIndex = index
+      scope.activeIndex = -1
+      scope.activeImage = scope.featureimages[index]
+      if  (scope.listingType == "variation" or scope.listingType == "multiple")
+        scope.activeImageTitle = '  '
 
     if scope.listingType == "single"
       image_count = __listingData.thumbnailsCount
       for i in [1..image_count] by 1
-        console.log(i)
         scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
       scope.activeImage=scope.images[0]
+      
     else if  (scope.listingType == "variation" or scope.listingType == "multiple")
       for image in __listingData.imageNames
         scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
-      scope.setActiveImage(0)
+        
+    scope.setActiveImage(0)
+      
     scope.thumbnailDown = (e, units)->
       e.preventDefault()
       scrollable = $('#thumbnails .scrollable')
       initScroll = scrollable.scrollTop()
       scrollable.scrollTop(initScroll + units)
       return true
+      
     scope.thumbnailsUp = (e, units)->
       e.preventDefault()
       scrollable = $('#thumbnails .scrollable')

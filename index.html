@@ -4,6 +4,10 @@
     <script>
         //Hard case Multiple Variation type
         __listingData = {
+            "brand": "headcase",
+            "country": "de",
+            "featureProductColorUnit": "TP-CR-IPH6",
+            
             "type": "multiple",
             "imageDir": "",
             "itemFamily": "http://elcellonline.com/listingimages2/SHSBPL/HTPCR-D802-SHSBPL-family",
@@ -29,6 +33,7 @@
 
     </script>
     <script src="res/js/lib/jquery.min.js"></script>
+    <script src="res/js/lib/jquery.mThumbnailScroller.min.js"></script>
     <script src="res/js/lib/jquery.zoom.min.js"></script>
     <script src="res/js/lib/angular.min.js"></script>
     <script src="res/js/app.js"></script>
@@ -40,15 +45,15 @@
         <!-- Convert camelCase from directive to dash-case -->
         <div header-template></div>
         <div id="body-content" class="hcid-content-width">
-            <div left-sidebar></div>
+            <!-- <div left-sidebar></div> -->
             <div id="main-content-container">
                 <div id="product-images-container">
                     <div id="title-area"><h1>Head Case Designs Gel Case für APPLE IPHONE 3G</h1></div>
                     <div product-image-area></div>
                 </div>
-                <div id="large-lineup-banner">
-                    <img ng-src="{{familyImage}}" alt="">
-                </div>
+                
+                <div other-products-area></div>
+                
                 <div id="detail-text-area">
                     <div desc-header-tabs></div>
                     <div id="desc-subpage">
@@ -72,10 +77,7 @@
                                     <p>1 x Head Case Designs Back Case</p>
                                     <p>Handy nicht mitgeliefert</p>
 
-                                    <p class="note">Besucht unseren eBay Shop um das grössten Angebot an Head Case Designs Hülle für euer Gerät zu finden.</p></div>
-                                <div class="desc-detail">
-                                    <h3>Kompatibilität</h3>
-                                    <p class="italic">Apple iPhone 3G: 8GB &amp; 16GB</p>
+                                    <p class="note">Besucht unseren eBay Shop um das grössten Angebot an Head Case Designs Hülle für euer Gerät zu finden.</p>
                                 </div>
                                 <div class="desc-detail">
                                     <h3>Sparen</h3>
@@ -91,6 +93,11 @@
                         </div>
                     </div>
                 </div>
+                
+                <div id="large-lineup-banner">
+                    <img ng-src="{{familyImage}}" alt="">
+                </div>
+                
             </div>
             <div footer-container></div>
         </div>
