@@ -133,13 +133,16 @@ angular.module("descPage", [])
         
     scope.images = []
     scope.featureimages = []
-    scope.featuredescription = []
-    scope.listingType =__listingData["type"]
     
-    scope.featureimages.push(FEATURE_IMAGE_PATH + __listingData.featureProductColorUnit + '-1.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + __listingData.featureProductColorUnit + '-2.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + __listingData.featureProductColorUnit + '-3.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + __listingData.featureProductColorUnit + '-4.jpg')
+    scope.listingType =__listingData["type"]
+    scope.brand = __listingData["brand"]
+    scope.country = __listingData["country"]
+    scope.productUnit = __listingData["featureProductColorUnit"]
+    
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.country + '/' + scope.productUnit + '-1.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.country + '/' + scope.productUnit + '-2.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.country + '/' + scope.productUnit + '-3.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.country + '/' + scope.productUnit + '-4.jpg')
     
     scope.setActiveImage = (index=0) ->
       scope.activeFeatureIndex = -1
