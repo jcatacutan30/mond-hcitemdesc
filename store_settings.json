@@ -1,9 +1,16 @@
 {
   "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates/",
+<<<<<<< HEAD
   "STORE_CODE": "ecell",
   "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
   "STOREFRONT": "E-Cell-Global",
   "ACCOUNT_NAME": "e_cell",
+=======
+  "STORE_CODE": "acc",
+  "STOREFRONT": "ecellaccessorize",
+  "ACCOUNT_NAME": "ecell_accessorize",
+  "SUPPORTED_COUNTRIES": ["uk","au","ca","de","it","fr","es","at","befr","benl","nl","pl","ch"],
+>>>>>>> b9b2c626545a630675a72fb71cdf82871500c7c9
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
     "at": "ebay.at",
@@ -39,4 +46,8 @@
   "FEATURE_IMAGE_PATH": "http://elcellonline.com/atg/staticimages/features/",
   "FEATURE_IMAGE_COUNT": 4
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> b9b2c626545a630675a72fb71cdf82871500c7c9
 }
