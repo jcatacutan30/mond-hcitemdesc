@@ -76,7 +76,6 @@ angular.module("descPage", [])
       templateUrl: toValidUrl($sce, "res/partials/other-products-area.html"),
       replace: true
       link: (scope) ->
-<<<<<<< HEAD
       
         scope.listingType =__listingData["type"]
         scope.images = []
@@ -116,39 +115,6 @@ angular.module("descPage", [])
                     }
                 }
             })
-=======
-  
-        scope.listingType =__listingData["type"]
-    
-        $("#scroller-thumbnails-1").mThumbnailScroller(
-          {
-                axis:"y",
-                type:"click-thumb",
-                markup:{
-                    buttonsPlaceholder: "#feature-scroller-arrows",
-                    buttonsHTML: {
-                        up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
-                        down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
-                  }
-              }
-          }
-        )
-  
-        if scope.listingType == "multiple" || scope.listingType == "variation"
-            $("#scroller-thumbnails-2").mThumbnailScroller(
-              {
-                    axis:"y",
-                    type:"click-thumb",
-                    markup:{
-                        buttonsPlaceholder: "#design-scroller-arrows",
-                        buttonsHTML: {
-                            up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
-                            down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
-                      }
-                  }
-              }
-            )
->>>>>>> b9b2c626545a630675a72fb71cdf82871500c7c9
         
         $("#scrollable-products-container").mThumbnailScroller(
           {
@@ -176,10 +142,7 @@ angular.module("descPage", [])
     scope.images = []
     scope.featureimages = []
     scope.listingType =__listingData["type"]
-<<<<<<< HEAD
     
-=======
->>>>>>> b9b2c626545a630675a72fb71cdf82871500c7c9
     scope.brand = __listingData["brand"]
     scope.language = __listingData["language"]
     scope.productUnit = __listingData["featureProductColorUnit"]
@@ -188,10 +151,7 @@ angular.module("descPage", [])
     scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.language + '/' + scope.productUnit + '-2.jpg')
     scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.language + '/' + scope.productUnit + '-3.jpg')
     scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.language + '/' + scope.productUnit + '-4.jpg')
-<<<<<<< HEAD
 
-=======
->>>>>>> b9b2c626545a630675a72fb71cdf82871500c7c9
     
     scope.setActiveImage = (index=0) ->
       scope.activeFeatureIndex = -1
@@ -210,10 +170,7 @@ angular.module("descPage", [])
     if scope.listingType == "single"
       image_count = __listingData.thumbnailsCount
       for i in [1..image_count] by 1
-<<<<<<< HEAD
         console.log(i)
-=======
->>>>>>> b9b2c626545a630675a72fb71cdf82871500c7c9
         scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
       scope.activeImage=scope.images[0]
       
@@ -236,10 +193,6 @@ angular.module("descPage", [])
       initScroll = scrollable.scrollTop()
       scrollable.scrollTop(initScroll - units)
       return true
-<<<<<<< HEAD
-=======
-
->>>>>>> b9b2c626545a630675a72fb71cdf82871500c7c9
   }
 ]
 .directive "leftSidebar", ["$sce", ($sce) ->
