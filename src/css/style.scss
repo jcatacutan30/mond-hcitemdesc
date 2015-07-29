@@ -2,7 +2,7 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #284a9e;
+$main-color: #333333;
 $border-color: #e3e3e3;
 $active-border-color: #31568b;
 #main-parent{
@@ -15,8 +15,8 @@ $active-border-color: #31568b;
 
 #hcid-header {
   position: relative;
-  background: #e5e5e5;
-  height: 148px;
+  /*background: #e5e5e5;*/
+  height: 200px;
   width: 100%;
   margin: 0 auto 0 auto;
 }
@@ -26,10 +26,13 @@ $active-border-color: #31568b;
   width: 800px;
   position: absolute;
   right: 15px;
-  top: 40px;
+  top: 65px;
   text-align: right;
   div {
     display: inline-block;
+  }
+  div:last-child {
+    margin-right: 3px;
   }
   div:not(:last-child) {
     margin-right: 3px;
@@ -145,12 +148,13 @@ $active-border-color: #31568b;
 }
 
 #header-bar {
-  background: url("../img/bar-bg.jpg") right no-repeat;
-  height: 54px;
+  background: url("../img/header-bar-bg.gif") top left repeat-x;
+  height: 44px;
   position: relative;
+  padding:0;
   #hc-shop {
     display: inline-block;
-    margin-left: 263px;
+    margin:0;
   }
 }
 
@@ -161,7 +165,7 @@ $active-border-color: #31568b;
   }
   position: absolute;
   right: 17px;
-  top: 14px;
+  top: 11px;
   form {
     position: relative;
   }
@@ -188,10 +192,10 @@ $active-border-color: #31568b;
     font-style: italic;
     border: 0;
     margin: 0;
-    color: #525252;
-    height: 26px;
+    color: #fff;
+    height: 25px;
     width: 170px;
-    background: #fafafa url("../img/search.png") 195px center no-repeat;
+    background: #606060 url("../img/search.png") 195px center no-repeat;
     padding: 0 30px 0 20px;
     border-radius: 25px;
     outline: 0;
@@ -199,17 +203,17 @@ $active-border-color: #31568b;
   ::-webkit-input-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #525252;
+    color: #fff;
   }
   ::-moz-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #525252;
+    color: #fff;
   }
   -ms-input-placeholder: {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #525252;
+    color: #fff;
   };
 }
 
@@ -226,8 +230,8 @@ $active-border-color: #31568b;
 #logo-container {
   position: absolute;
   z-index: 1;
-  left: 35px;
-  top: 36px;
+  left: 20px;
+  top: 30px;
 }
 
 #top-banner-container {
@@ -240,7 +244,7 @@ $active-border-color: #31568b;
     outline: 1px solid $border-color;
   }
   .banner:hover {
-    outline: 1px solid $main-color;
+    outline: 1px solid #333333;
   }
   .banner.rotating:hover {
     outline: 1px solid $border-color;
@@ -1085,5 +1089,15 @@ div.section-label {
         margin-left: 18px;
       }
     }
+  }
+}
+
+.reach-us {
+  color:#565656;
+  font-size:14px;
+  padding:0 110px 0 0;
+  span {
+    font-size:13px;
+    font-style:italic;
   }
 }
