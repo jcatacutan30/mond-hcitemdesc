@@ -28,6 +28,10 @@
          **/
 
         __listingData = {
+            "brand": "headcase",
+            "country": "de",
+            "featureProductColorUnit": "TP-CR-IPH6",
+            
             "type": "multiple",
             "imageDir": "",
             "itemFamily": "http://elcellonline.com/listingimages2/CITYL/HC-D802-CITYL-family",
@@ -62,6 +66,7 @@
 
     </script>
     <script src="res/js/lib/jquery.min.js"></script>
+    <script src="res/js/lib/jquery.mThumbnailScroller.min.js"></script>
     <script src="res/js/lib/jquery.zoom.min.js"></script>
     <script src="res/js/lib/angular.min.js"></script>
     <script src="res/js/app.js"></script>
@@ -72,15 +77,15 @@
     <!-- Convert camelCase from directive to dash-case -->
     <div header-template></div>
     <div id="body-content" class="hcid-content-width">
-        <div left-sidebar></div>
+        <!-- <div left-sidebar></div> -->
         <div id="main-content-container">
             <div id="product-images-container">
                 <div id="title-area"><h1>Head Case Designs Hard Back Case Cover for Apple iPhone 6</h1></div>
                 <div product-image-area></div>
             </div>
-            <div id="large-lineup-banner">
-                <img ng-src="{{familyImage}}" alt="">
-            </div>
+            
+            <div other-products-area></div>
+            
             <div id="detail-text-area">
                 <div desc-header-tabs></div>
                 <div id="desc-subpage">
@@ -120,6 +125,10 @@
                         <P><B><I>Fotos mit freundlicher Genehmigung von Earth Science and Remote Sensing Unit, NASA Johnson Space Center.<BR><BR>Um Zugang zu diese und andere Bildern zu haben, besuchen Sie doch die offizielle Website von NASA.<BR><BR>Istanbul - ISS026-E-26462<BR>Milan - ISS026-E-28829<BR>London - ISS020-E-39453<BR>New York - ISS035-E-008056<BR>Paris - ISS026-E-28802<BR>Tokyo - ISS026-E-16532<BR>Las Vegas - ISS026-E-6255<BR>San Francisco - ISS006-E-24965<BR>Los Angeles - ISS026-E-6232<BR>Sydney - ISS030-E-266268<BR>Miami - ISS026-E-8505<BR>Berlin - ISS010-E-7732</I></B></P>
                     </div>
                 </div>
+            </div>
+            
+            <div id="large-lineup-banner">
+                <img ng-src="{{familyImage}}" alt="">
             </div>
         </div>
         <div footer-container></div>
