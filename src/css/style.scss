@@ -494,13 +494,13 @@ $active-border-color: #305589;
   text-align: center;
   vertical-align: middle;
   width: 1043px;
-  line-height:346px;
   height:346px;
   border: 1px solid $border-color;
   img {
     display: inline;
     vertical-align: middle;
     text-align: center;
+    margin-top:79px;
   }
 }
 
@@ -532,6 +532,12 @@ $active-border-color: #305589;
 #featured-designs {
   min-height: 200px;
   background: url("../img/top-shadow-bg.png") no-repeat center top;
+  
+  #featured-items-container{
+    margin:auto;
+    width:998px;
+    text-align:center;
+  }
 }
 
 div.section-label {
