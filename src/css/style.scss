@@ -490,10 +490,12 @@ $active-border-color: #94c840;
   margin: 10px auto;
   text-align: center;
   vertical-align: middle;
+  width: 1043px;
+  line-height:346px;
+  height:346px;
+  border: 1px solid $border-color;
   img {
     display: inline;
-    width: 1043px;
-    height:346px;
     vertical-align: middle;
     text-align: center;
   }
