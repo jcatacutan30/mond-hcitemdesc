@@ -137,11 +137,11 @@ angular.module("descPage", [])
     scope.brand = __listingData["brand"]
     scope.language = __listingData["language"]
     scope.productUnit = __listingData["featureProductColorUnit"]
-    
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.language + '/' + scope.productUnit + '-1.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.language + '/' + scope.productUnit + '-2.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.language + '/' + scope.productUnit + '-3.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.language + '/' + scope.productUnit + '-4.jpg')
+  
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-1-' + scope.language.toUpperCase() + '.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-2-' + scope.language.toUpperCase() + '.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-3-' + scope.language.toUpperCase() + '.jpg')
+    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-4-' + scope.language.toUpperCase() + '.jpg')
     
     scope.setActiveImage = (index=0) ->
       scope.activeFeatureIndex = -1
