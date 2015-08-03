@@ -47,6 +47,7 @@ angular.module("descPage", [])
   link: (scope, elem, attrs) ->
     console.log(elem)
     elem.find("img").on("load", ->
+      console.log("Image Loaded")
       console.log(this.width)
       a = new Image()
       a.src=this.src
@@ -54,6 +55,8 @@ angular.module("descPage", [])
         if this.width > 500
           elem.find(".zoomImg").remove()
           elem.zoom()
+        else
+          elem.trigger('zoom.destroy')
     )
   }
 ]
