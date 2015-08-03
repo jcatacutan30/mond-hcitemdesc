@@ -20,7 +20,6 @@ angular.module("descPage", [])
   $scope.setActiveDescSubPage = (desc) ->
     $scope.activeDescSubPage = desc
   $scope.storeURL = currentDomain.replace('www', 'stores') + "/"+ STOREFRONT
-  console.log($scope.storeURL)
   $scope.subscribeURL = currentDomain.replace('www', 'my') + '/ws/eBayISAPI.dll?AcceptSavedSeller&sellerid=' + ACCOUNT_NAME
   $scope.followURL = currentDomain + '/usr/' + ACCOUNT_NAME
   if ebayItemID?
@@ -45,10 +44,7 @@ angular.module("descPage", [])
   return {
   restrict: 'A'
   link: (scope, elem, attrs) ->
-    console.log(elem)
     elem.find("img").on("load", ->
-      console.log("Image Loaded")
-      console.log(this.width)
       a = new Image()
       a.src=this.src
       a.onload = ->
@@ -106,7 +102,6 @@ angular.module("descPage", [])
 
         
         if ((scope.listingType == "multiple" || scope.listingType == "variation") && scope.images.length > 3)
-            console.log('in')
             $("#scroller-thumbnails-2").mThumbnailScroller({
                 axis:"y",
                 type:"click-thumb",
@@ -143,18 +138,27 @@ angular.module("descPage", [])
   link: (scope) ->
   
     scope.images = []
-    scope.featureimages = []
     scope.listingType =__listingData["type"]
     
     scope.brand = __listingData["brand"]
     scope.language = __listingData["language"]
     scope.productUnit = __listingData["featureProductColorUnit"]
     
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-1-' + scope.language.toUpperCase() + '.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-2-' + scope.language.toUpperCase() + '.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-3-' + scope.language.toUpperCase() + '.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-4-' + scope.language.toUpperCase() + '.jpg')
-
+    elem = document.getElementById('main-product-image')
+    
+    if typeof(scope.productUnit) != 'undefined' && typeof(scope.language) != 'undefined' && typeof(scope.brand) != 'undefined'
+        scope.featureimages = []
+        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-1-' + scope.language.toUpperCase() + '.jpg')
+        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-2-' + scope.language.toUpperCase() + '.jpg')
+        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-3-' + scope.language.toUpperCase() + '.jpg')
+        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-4-' + scope.language.toUpperCase() + '.jpg')
+        $(elem).removeClass('no-feature')
+        $(elem).removeClass('single')
+    else
+        $(elem).addClass('no-feature')
+        
+    if scope.listingType == 'single'
+        $(elem).addClass('single')
     
     scope.setActiveImage = (index=0) ->
       scope.activeFeatureIndex = -1
@@ -173,7 +177,6 @@ angular.module("descPage", [])
     if scope.listingType == "single"
       image_count = __listingData.thumbnailsCount
       for i in [1..image_count] by 1
-        console.log(i)
         scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
       scope.activeImage=scope.images[0]
       

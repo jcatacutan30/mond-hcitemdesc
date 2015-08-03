@@ -692,6 +692,7 @@ div.button-label {
       height: 500px;
     }
     #main-image {
+      height:500px;
       display: inline-block;
       position: relative;
       margin-top: 25px;
@@ -700,7 +701,10 @@ div.button-label {
       }
     }
   }
-  #main-product-image.single{
+  #main-product-image.no-feature {
+    width: 740px;
+  }
+  #main-product-image.single.no-feature{
     width: 100%;
   }
   
