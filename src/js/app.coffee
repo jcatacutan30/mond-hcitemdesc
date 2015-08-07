@@ -74,39 +74,7 @@ angular.module("descPage", [])
     return {
       templateUrl: toValidUrl($sce, "res/partials/other-products-area.html"),
       replace: true
-      link: (scope) ->
-      
-        scope.listingType =__listingData["type"]
-    
-        $("#scroller-thumbnails-1").mThumbnailScroller(
-          {
-                axis:"y",
-                type:"click-thumb",
-                markup:{
-                    buttonsPlaceholder: "#feature-scroller-arrows",
-                    buttonsHTML: {
-                        up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
-                        down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
-                  }
-              }
-          }
-        )
-  
-        if scope.listingType == "multiple" || scope.listingType == "variation"
-            $("#scroller-thumbnails-2").mThumbnailScroller(
-              {
-                    axis:"y",
-                    type:"click-thumb",
-                    markup:{
-                        buttonsPlaceholder: "#design-scroller-arrows",
-                        buttonsHTML: {
-                            up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
-                            down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
-                      }
-                  }
-              }
-            )
-        
+      link: (scope) ->        
         $("#scrollable-products-container").mThumbnailScroller(
           {
                 axis:"x",
@@ -130,70 +98,24 @@ angular.module("descPage", [])
   replace: true
   link: (scope) ->
   
-    scope.images = []
-    scope.featureimages = []
+    scope.designImage = __listingData["designImage"]
+    scope.designName = __listingData["designName"]
+    scope.featureImage = __listingData["featureImage"]
+    scope.featureName = __listingData["featureName"]
+    scope.familyImage = __listingData["familyImage"]
     
-    scope.listingType =__listingData["type"]
-    scope.featureCount = __listingData["featureCount"]
-    scope.brand = __listingData["brand"]
-    scope.language = __listingData["language"]
-    scope.productUnit = __listingData["featureProductColorUnit"]
-    
-    ctr = 1
-    while (ctr <= scope.featureCount)
-        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-' + ctr + '-' + scope.language.toUpperCase() + '.jpg')        
-        ctr++
-        
-    elem = document.getElementById('main-product-image')
+    scope.activeImageType = 'design'
 
-    if (scope.featureCount > 0)
-        $(elem).removeClass('no-feature')
-        $(elem).removeClass('single')
-    else
-        $(elem).addClass('no-feature')
-        
-    if scope.listingType == 'single'
-        $(elem).addClass('single')
-
-    scope.setActiveImage = (index=0) ->
-      scope.activeFeatureIndex = -1
-      scope.activeIndex = index
-      scope.activeImage = scope.images[index]
-      if  (scope.listingType == "variation" or scope.listingType == "multiple")
-        scope.activeImageTitle = __listingData.imageNames[index].name
-        
-    scope.setActiveFeatureImage = (index=0) ->
-      scope.activeFeatureIndex = index
-      scope.activeIndex = -1
-      scope.activeImage = scope.featureimages[index]
-      if  (scope.listingType == "variation" or scope.listingType == "multiple")
-        scope.activeImageTitle = '  '
-
-    if scope.listingType == "single"
-      image_count = __listingData.thumbnailsCount
-      for i in [1..image_count] by 1
-        scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
-      scope.activeImage=scope.images[0]
-      
-    else if  (scope.listingType == "variation" or scope.listingType == "multiple")
-      for image in __listingData.imageNames
-        scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
-        
-    scope.setActiveImage(0)
-      
-    scope.thumbnailDown = (e, units)->
-      e.preventDefault()
-      scrollable = $('#thumbnails .scrollable')
-      initScroll = scrollable.scrollTop()
-      scrollable.scrollTop(initScroll + units)
-      return true
-      
-    scope.thumbnailsUp = (e, units)->
-      e.preventDefault()
-      scrollable = $('#thumbnails .scrollable')
-      initScroll = scrollable.scrollTop()
-      scrollable.scrollTop(initScroll - units)
-      return true
+    scope.setActiveImage = (type) ->
+        scope.activeImageType = type
+        if type == 'feature'
+            scope.activeImage = scope.featureImage
+            scope.activeImageTitle = scope.featureName
+        else
+            scope.activeImage = scope.designImage
+            scope.activeImageTitle = scope.designName
+            
+    scope.setActiveImage('design')
   }
 ]
 .directive "leftSidebar", ["$sce", ($sce) ->
