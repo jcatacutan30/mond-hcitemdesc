@@ -1,11 +1,11 @@
 <div id="product-image-area">
     <div id="tn-image-container">
     
-        <div id="features-area" ng-if="featureimages.length > 1">
+        <div id="features-area" ng-if="featureimages.length >= 1">
         
             <div class="sprite1 sprite1-features-text"></div>
+            <div id="feature-scroller-arrows"  ng-if="featureimages.length > 3"></div>
             
-            <div id="feature-scroller-arrows"></div>
             <div id="scroller-thumbnails-1" class="thumbnails-container">
                 <ul class="thumbnails">
                     <li ng-repeat="featureimage in featureimages" class="thumbnail-container" ng-class="{active: activeFeatureIndex==$index}" ng-click="setActiveFeatureImage($index)">
@@ -23,8 +23,8 @@
         <div id="designs-area">
         
             <div class="sprite1 sprite1-designs-text"></div>
+            <div id="design-scroller-arrows"   ng-if="images.length > 3"></div>
             
-            <div id="design-scroller-arrows"></div>
             <div id="scroller-thumbnails-2" class="thumbnails-container">
                 <ul class="thumbnails">
                     <li ng-repeat="image in images" class="thumbnail-container" ng-class="{active: activeIndex==$index}" ng-click="setActiveImage($index)">
