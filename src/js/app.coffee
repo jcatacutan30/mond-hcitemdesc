@@ -77,42 +77,35 @@ angular.module("descPage", [])
       link: (scope) ->
       
         scope.listingType =__listingData["type"]
-        scope.images = []
-        
-        if scope.listingType == "single"
-          image_count = __listingData.thumbnailsCount
-          for i in [1..image_count] by 1
-            scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
-          
-        else if  (scope.listingType == "variation" or scope.listingType == "multiple")
-          for image in __listingData.imageNames
-            scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
-
-        $("#scroller-thumbnails-1").mThumbnailScroller({
-            axis:"y",
-            type:"click-thumb",
-            markup:{
-                buttonsPlaceholder: "#feature-scroller-arrows",
-                buttonsHTML: {
-                    up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
-                    down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
-                }
-            }
-        })
-
-        
-        if ((scope.listingType == "multiple" || scope.listingType == "variation") && scope.images.length > 3)
-            $("#scroller-thumbnails-2").mThumbnailScroller({
+    
+        $("#scroller-thumbnails-1").mThumbnailScroller(
+          {
                 axis:"y",
                 type:"click-thumb",
                 markup:{
-                    buttonsPlaceholder: "#design-scroller-arrows",
+                    buttonsPlaceholder: "#feature-scroller-arrows",
                     buttonsHTML: {
                         up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
                         down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
-                    }
-                }
-            })
+                  }
+              }
+          }
+        )
+  
+        if scope.listingType == "multiple" || scope.listingType == "variation"
+            $("#scroller-thumbnails-2").mThumbnailScroller(
+              {
+                    axis:"y",
+                    type:"click-thumb",
+                    markup:{
+                        buttonsPlaceholder: "#design-scroller-arrows",
+                        buttonsHTML: {
+                            up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
+                            down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
+                      }
+                  }
+              }
+            )
         
         $("#scrollable-products-container").mThumbnailScroller(
           {
@@ -138,20 +131,22 @@ angular.module("descPage", [])
   link: (scope) ->
   
     scope.images = []
-    scope.listingType =__listingData["type"]
+    scope.featureimages = []
     
+    scope.listingType =__listingData["type"]
+    scope.featureCount = __listingData["featureCount"]
     scope.brand = __listingData["brand"]
     scope.language = __listingData["language"]
     scope.productUnit = __listingData["featureProductColorUnit"]
     
+    ctr = 1
+    while (ctr <= scope.featureCount)
+        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-' + ctr + '-' + scope.language.toUpperCase() + '.jpg')        
+        ctr++
+        
     elem = document.getElementById('main-product-image')
-    
-    if typeof(scope.productUnit) != 'undefined' && typeof(scope.language) != 'undefined' && typeof(scope.brand) != 'undefined'
-        scope.featureimages = []
-        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-1-' + scope.language.toUpperCase() + '.jpg')
-        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-2-' + scope.language.toUpperCase() + '.jpg')
-        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-3-' + scope.language.toUpperCase() + '.jpg')
-        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-4-' + scope.language.toUpperCase() + '.jpg')
+
+    if (scope.featureCount > 0)
         $(elem).removeClass('no-feature')
         $(elem).removeClass('single')
     else
@@ -159,7 +154,7 @@ angular.module("descPage", [])
         
     if scope.listingType == 'single'
         $(elem).addClass('single')
-    
+
     scope.setActiveImage = (index=0) ->
       scope.activeFeatureIndex = -1
       scope.activeIndex = index
