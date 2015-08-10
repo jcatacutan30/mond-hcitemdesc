@@ -8,6 +8,7 @@ $active-border-color: #94c840;
 
 #main-parent{
   background: #FFF;
+  height:3100px;
 }
 .hcid-content-width {
   width: 1043px;
@@ -695,7 +696,11 @@ div.button-label {
       }
     }
   }
-  #main-product-image.single{
+  #main-product-image.no-feature {
+    width: 740px;
+  }
+  #main-product-image.single.no-feature{
+
     width: 100%;
   }
   

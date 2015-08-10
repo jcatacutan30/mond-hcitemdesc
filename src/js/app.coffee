@@ -135,15 +135,27 @@ angular.module("descPage", [])
     scope.featureimages = []
     
     scope.listingType =__listingData["type"]
+    scope.featureCount = __listingData["featureCount"]
     scope.brand = __listingData["brand"]
     scope.language = __listingData["language"]
     scope.productUnit = __listingData["featureProductColorUnit"]
     
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-1-' + scope.language.toUpperCase() + '.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-2-' + scope.language.toUpperCase() + '.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-3-' + scope.language.toUpperCase() + '.jpg')
-    scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-4-' + scope.language.toUpperCase() + '.jpg')
-    
+    ctr = 1
+    while (ctr <= scope.featureCount)
+        scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-' + ctr + '-' + scope.language.toUpperCase() + '.jpg')        
+        ctr++
+        
+    elem = document.getElementById('main-product-image')
+
+    if (scope.featureCount > 0)
+        $(elem).removeClass('no-feature')
+        $(elem).removeClass('single')
+    else
+        $(elem).addClass('no-feature')
+        
+    if scope.listingType == 'single'
+        $(elem).addClass('single')
+
     scope.setActiveImage = (index=0) ->
       scope.activeFeatureIndex = -1
       scope.activeIndex = index
