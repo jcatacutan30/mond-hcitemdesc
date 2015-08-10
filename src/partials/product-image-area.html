@@ -1,11 +1,11 @@
 <div id="product-image-area">
     <div id="tn-image-container">
     
-        <div id="features-area" ng-if="featureimages.length > 1">
+        <div id="features-area" ng-if="featureimages.length >= 1">
         
             <div class="sprite1 sprite1-features-text"></div>
             
-            <div id="feature-scroller-arrows"></div>
+            <div id="feature-scroller-arrows" ng-if="featureimages.length > 3"></div>
             <div id="scroller-thumbnails-1" class="thumbnails-container">
                 <ul class="thumbnails">
                     <li ng-repeat="featureimage in featureimages" class="thumbnail-container" ng-class="{active: activeFeatureIndex==$index}" ng-click="setActiveFeatureImage($index)">
@@ -17,14 +17,14 @@
         </div>
     
         <div id="main-product-image">
-            <span id="main-image"> <!-- zoomable --><img ng-class="listingType" ng-src="{{activeImage}}"></span>
+            <span id="main-image" zoomable><img ng-class="listingType" ng-src="{{activeImage}}"></span>
         </div>
         
-        <div id="designs-area">
+        <div id="designs-area" ng-if="featureimages.length > 0 || images.length > 1">
         
             <div class="sprite1 sprite1-designs-text"></div>
             
-            <div id="design-scroller-arrows"></div>
+            <div id="design-scroller-arrows" ng-if="images.length > 3"></div>
             <div id="scroller-thumbnails-2" class="thumbnails-container">
                 <ul class="thumbnails">
                     <li ng-repeat="image in images" class="thumbnail-container" ng-class="{active: activeIndex==$index}" ng-click="setActiveImage($index)">
@@ -36,7 +36,7 @@
         </div>
 
     </div>
-    <div class="button-container" ng-if="listingType=='single'">
+    <div class="button-container" ng-if="listingType==&#39;single&#39;">
         <a href="{{buyNowURL}}"><div class="button-label buynow">
             <span>Buy Now</span>
         </div></a>
@@ -47,5 +47,5 @@
             <span>Watch this item</span>
         </div></a>
     </div>
-    <h3 id="design-child-name" ng-if="listingType=='variation'||listingType=='multiple'">{{activeImageTitle}}</h3>
+    <h3 id="design-child-name" ng-if="listingType==&#39;variation&#39;||listingType==&#39;multiple&#39;">{{activeImageTitle}}</h3>
 </div>
