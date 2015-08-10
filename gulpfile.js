@@ -29,7 +29,6 @@ process.env.ACCOUNT_NAME = storeSettings.ACCOUNT_NAME;
 process.env.FEATURE_IMAGE_PATH = storeSettings.FEATURE_IMAGE_PATH;
 process.env.FEATURE_IMAGE_COUNT = storeSettings.FEATURE_IMAGE_COUNT;
 
-
 var productionDocRoot = storeSettings.BASE_PATH + storeSettings.STORE_CODE  + '-' + argv.ccode + '/';
 
 if (argv.production) {

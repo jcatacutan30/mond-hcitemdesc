@@ -2,17 +2,15 @@
     <div id="hcid-header">
         <div id="top-header-infobar" class="hcid-content-width">
             <div id="logo-container">
-                <a ng-href="{{storeURL}}"><img src="res/img/ecell-logo.png"></a>
+                <a ng-href="{{storeURL}}"><img src="res/img/ecell-logo.jpg"></a>
             </div>
             <div id="contact-info">
                 <div id="customer-support">
-                    <h3>24/7 Customer Support</h3>
+                    <h3>Customer Support</h3>
                     <ul>
-                        <li class="live-chat"><a ng-href="{{storeURL+'/aboutus'}}">Live Chat</a></li>
-                        <li class="email"><a ng-href="{{storeURL+'/aboutus'}}">Email</a></li>
+                        <li>11:00 pm - 5:00 pm BST</li>
                     </ul>
                 </div>
-
                 <div id="flag-container">
                     <img src="res/img/os-flag.jpg" alt="">
                 </div>
@@ -20,8 +18,6 @@
                     <p class="phone-number">+44 1253 807899</p>
                     <p class="location">&nbsp;</p>
                 </div>
-
-
             </div>
         </div>
         <div class="bottom">
@@ -31,7 +27,7 @@
                 </div>
                 <div id="search-bar">
                     <form method="get">
-                        <input type="text" name="_nkw" placeholder="search ecell accessorize shop...">
+                        <input type="text" name="_nkw" placeholder="search ecell global shop...">
                         <input type="submit">
                     </form>
                 </div>
@@ -39,14 +35,19 @@
         </div>
     </div>
     <div id="top-banner-container" class="hcid-content-width">
-        <a ng-href="{{storeURL}}"><img class="banner" src="res/img/dealsbtn.jpg"></a>
+        <a ng-href="{{subscribeURL}}"><img class="banner" src="res/img/dealsbtn.jpg"></a>
         <a ng-href="{{followURL}}"><img class="banner" src="res/img/followbtn.jpg"></a>
+        <a ng-href="{{storeURL + &#39;/?_nkw=custom&#39;}}"><img class="banner" src="res/img/customizebtn.jpg"></a>
         <img class="banner rotating" ng-class="{active: bannerIndex==0}" src="res/img/sellpoint-1.jpg">
         <img class="banner rotating" ng-class="{active: bannerIndex==1}" src="res/img/sellpoint-1.jpg">
         <img class="banner rotating" ng-class="{active: bannerIndex==2}" src="res/img/sellpoint-1.jpg">
         <img class="banner rotating" ng-class="{active: bannerIndex==3}" src="res/img/sellpoint-1.jpg">
     </div>
+    <div id="b2b-container">
+        <a href="http://stores.ebay.co.uk/ecellglobal?_nkw=one+direction"><img src="res/img/one-d-logo.png" /></a>
+        <a href="http://stores.ebay.co.uk/E-Cell-Global/_i.html?_nkw=SBS&submit=Search&_sid=103842470"><img src="res/img/sbs-official-logo.png" /></a>
+    </div>
     <div class="hcid-content-width">
-        <a href="{{storeURL + '/?_nkw=Custom+case'}}"><img src="res/img/top-banner.jpg" class="" alt="top banner"></a>
+        <a href="{{storeURL + &#39;/#&#39;}}"><img src="res/img/main-banner.jpg" class="" alt="top banner"></a>
     </div>
 </div>

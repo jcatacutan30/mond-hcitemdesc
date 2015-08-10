@@ -2,9 +2,10 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #333333;
+$main-color: #31568b;
 $border-color: #e3e3e3;
-$active-border-color: #31568b;
+$active-border-color: #305589;
+
 #main-parent{
   background: #FFF;
   height:3100px;
@@ -16,8 +17,8 @@ $active-border-color: #31568b;
 
 #hcid-header {
   position: relative;
-  /*background: #e5e5e5;*/
-  height: 200px;
+  background: white;
+  height: 194px;
   width: 100%;
   margin: 0 auto 0 auto;
 }
@@ -32,25 +33,14 @@ $active-border-color: #31568b;
   div {
     display: inline-block;
   }
-  div:last-child {
-    margin-right: 3px;
-  }
   div:not(:last-child) {
     margin-right: 3px;
   }
-  .flag-container {
-    vertical-align: -1px;
-  }
-  .contact-number {
-    vertical-align: middle;
-    height: 28px;
-    .phone-number {
-      vertical-align: top;
-    }
+  .flag-container,.contact-number {
   }
   #customer-support {
     color: #656565;
-    font-family: "Source Sans Pro", sansf-serif;
+    font-family: "Source Sans Pro", sans-serif;
     margin-right: 15px;
     h3 {
       text-transform: uppercase;
@@ -149,24 +139,29 @@ $active-border-color: #31568b;
 }
 
 #header-bar {
-  background: url("../img/header-bar-bg.gif") top left repeat-x;
+  background: url("../img/bar-bg.jpg") repeat-x;
   height: 44px;
   position: relative;
-  padding:0;
   #hc-shop {
     display: inline-block;
-    margin:0;
   }
 }
 
 #search-bar {
-
+  /*&::before
+   * display: inline-block
+   * content: " "
+   * width: 361px
+   * height: 34px
+   * background: url('../img/feedbacks.jpg') no-repeat
+   * vertical-align: top
+   * margin-top: -6px* */
   form {
     display: inline-block;
   }
   position: absolute;
   right: 17px;
-  top: 11px;
+  top: 10px;
   form {
     position: relative;
   }
@@ -193,10 +188,10 @@ $active-border-color: #31568b;
     font-style: italic;
     border: 0;
     margin: 0;
-    color: #fff;
-    height: 25px;
+    color: #ffffff;
+    height: 27px;
     width: 170px;
-    background: #606060 url("../img/search.png") 195px center no-repeat;
+    background: #1f3d69 url("../img/search.png") 195px center no-repeat;
     padding: 0 30px 0 20px;
     border-radius: 25px;
     outline: 0;
@@ -204,17 +199,17 @@ $active-border-color: #31568b;
   ::-webkit-input-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #fff;
+    color: white;
   }
   ::-moz-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #fff;
+    color: white;
   }
   -ms-input-placeholder: {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #fff;
+    color: #525252;
   };
 }
 
@@ -231,21 +226,27 @@ $active-border-color: #31568b;
 #logo-container {
   position: absolute;
   z-index: 1;
-  left: 20px;
-  top: 30px;
+  top: 23px;
+}
+
+#b2b-container {
+  background: #f7f7f7 url("../img/b2b-bg.jpg") top left no-repeat;
+  width:1043px;
+  height:60px;
+  margin:0 auto 10px auto;
+  text-align: center;
 }
 
 #top-banner-container {
-  margin: 10px auto;
+  margin: 10px auto 0 auto;
   font-size: 0;
   height: 79px;
-  border-bottom: 5px solid #656565;
   .banner {
     margin-left: 11px;
     outline: 1px solid $border-color;
   }
   .banner:hover {
-    outline: 1px solid #333333;
+    outline: 1px solid $main-color;
   }
   .banner.rotating:hover {
     outline: 1px solid $border-color;
@@ -272,8 +273,10 @@ $active-border-color: #31568b;
   img {
     display: block;
   }
+  .marbot9px {
+    margin:0 0 9px 0;
+  }
   .product-types {
-    margin-top: 9px;
     width: 183px;
     min-height: 100px;
     border: 1px solid $border-color;
@@ -286,63 +289,41 @@ $active-border-color: #31568b;
       font-family: "Source Sans Pro", sans-serif;
       text-align: center;
       h1 {
-        margin-top: 17px;
-        margin-bottom: 12px;
+        margin: 20px 0 5px 0;
         font-size: 20px;
         line-height: 18px;
-        color: #777777;
+        color: #ff9303;
         font-weight: normal;
         text-transform: uppercase;
         .bold {
           font-weight: bold;
-          color: $main-color;
+          color: #31558b;
         }
       }
       p {
         font-size: 13px;
         font-style: italic;
         color: #8d8d8d;
-        margin-bottom: 21px;
+
       }
     }
     .rbc.product,.hybrid.product {
       h1 {
         font-size: 18px;
-        color: #777777;
         font-weight: normal;
         text-transform: uppercase;
         .bold {
           font-size: 22px;
           font-weight: bold;
-          color: $main-color;
         }
       }
       p {
         font-size: 13px;
         font-style: italic;
-        color: #8d8d8d;
       }
     }
-    .product:hover {
-      h1 {
-        color: $main-color;
-        .bold {
-          color: $main-color;
-        }
-      }
-      p {
-        color: $main-color;
-      }
-    }
-    .product:not(:last-child) {
-      margin-bottom: 20px;
-  }
-    .product:last-child {
-      margin-top: 3px;
-  }
-    a:last-child>.product img {
-      padding: 0 0 16px 0;
-    }
+
+
     .hybrid.product {
       h1:nth-child(1) {
         margin-bottom: 0;
@@ -366,7 +347,7 @@ $active-border-color: #31568b;
   width: 1043px;
   display: inline-block;
   #title-area {
-    background: #e5e5e5;
+    background: #265090;
     height: 43px;
   }
   h1 {
@@ -377,16 +358,17 @@ $active-border-color: #31568b;
     font-family: "Source Sans Pro", sans-serif;
     line-height: 43px;
     text-transform: uppercase;
-    color: #656565;
+    color: white;
   }
 }
 
 #detail-text-area {
-  width: 1043px;
+  width: 1041px;
   border-bottom: 1px solid $border-color;
   border-left: 1px solid $border-color;
   border-right: 1px solid $border-color;
   margin-top: 10px;
+  //min-height:823px;
   .option {
     cursor: pointer;
     float: left;
@@ -396,6 +378,7 @@ $active-border-color: #31568b;
     box-sizing: border-box;
     border-top: 5px solid $border-color;
     border-bottom: 1px solid $border-color;
+    border-right: 1px solid $border-color;
     p {
       line-height: 47px;
       font-size: 16px;
@@ -406,11 +389,11 @@ $active-border-color: #31568b;
       font-style: italic;
     }
   }
-  .option.lines2{
-    p{
+  .option.lines2 {
+    p {
       line-height: 16px;
       font-size: 14px;
-      padding-top: 3px;
+      padding-top:3px;
     }
   }
   .option.active {
@@ -421,21 +404,21 @@ $active-border-color: #31568b;
     }
   }
   .option:not(:last-child) {
-    border-right: 1px solid $border-color;
-    width: 261px;
+    width: 260px;
   }
   .option:last-child {
-    width: 260px;
+    border-right:0;
   }
   .header::after {
     display: block;
     clear: both;
     content: " ";
-  }
+}
 }
 
 #desc-subpage {
   #description-info {
+    //min-height:776px;
     .left {
       display: inline-block;
       width: 740px;
@@ -445,7 +428,7 @@ $active-border-color: #31568b;
       border-right: 1px solid $border-color;
       p:first-child {
         margin-top: 0px;
-      }
+    }
       p {
         font-size: 14px;
         color: #545454;
@@ -538,7 +521,7 @@ $active-border-color: #31568b;
 }
 
 #video-container {
-  margin: 0px auto;
+  margin: 0 auto;
   margin-bottom:10px;
   text-align: center;
   img {
@@ -548,7 +531,7 @@ $active-border-color: #31568b;
 }
 
 #featured-designs {
-  text-align: center;
+  min-height: 200px;
   background: url("../img/top-shadow-bg.png") no-repeat center top;
   
   #featured-items-container{
@@ -609,6 +592,7 @@ div.button-label {
   text-align:center;
   margin-bottom: 11px;
 }
+
 
 #footer {
   width:1043px;
@@ -682,125 +666,81 @@ div.button-label {
 }
 
 #product-image-area {
-  padding-top: 34px;
-  border-left: 1px solid $border-color;
-  border-right: 1px solid $border-color;
-  border-bottom: 1px solid $border-color;
-  #tn-image-container {
-    width: 907px;
-    margin: 0 auto;
-  }
-  h3 {
-    margin: 12px 0 22px 0;
-    font-family: "Source Sans Pro", sans-serif;
-    font-style: italic;
-    color: #333333;
-    text-transform: uppercase;
-    font-size: 19px;
-    text-align: center;
-    height:30px;
-  }
-  #main-product-image {
-    width: 584px;
-    display: inline-block;
-    text-align: center;
-    img {
-      width: 500px;
-      height: 500px;
-    }
-    #main-image {
-      height:500px;
-      display: inline-block;
-      position: relative;
-      margin-top: 25px;
-      .zoomImg {
-        cursor: move;
-      }
-    }
-  }
-  #main-product-image.no-feature{
-    width: 740px;
-  }
-  #main-product-image.single.no-feature{
-    width: 100%;
-  }
-  
-  #features-area,
-    #designs-area {
+
+    padding-top: 34px;
+    border-left: 1px solid $border-color;
+    border-right: 1px solid $border-color;
+    border-bottom: 1px solid $border-color;
     
-        width: 127px;
-        height: 520px;
-        border-left: 1px solid $border-color;
+    #tn-image-container {
+        width: 920px;
+        margin: 0 auto;
+    }
+    
+    h3 {
+        margin: 12px 0 22px 0;
+        font-family: "Source Sans Pro", sans-serif;
+        font-style: italic;
+        color: #333333;
+        text-transform: uppercase;
+        font-size: 19px;
+        text-align: center;
+        height:30px;
+    }
+    
+    #main-product-image {
+    
+        width: 670px;
+        display: inline-block;
+        text-align: center;
+        
+        img {
+            width: 600px;
+        }
+    
+        #main-image {
+        
+            width: 600px;
+            height: 600px;
+            display: inline-block;
+            position: relative;
+            margin-left:50px;
+
+            .zoomImg {
+                cursor: move;
+            }
+        }
+    }
+  
+    #images-area {
+    
+        width: 210px;
+        height: 580px;
+        border-right: 1px solid $border-color;
+        padding-right:30px;
         display: inline-block;
         vertical-align: top;
-        
-        #feature-scroller-arrows,
-        #design-scroller-arrows{
-            float:left;
-            height:470px;
-            position:relative;
-            margin-top:10px;
-            
-            .mTSButton {
-                margin:0;
-                padding:0;
-                width:127px!important;
-            }
-        }
-    }
-  
-    #designs-area {
-        padding-left: 30px;
-    }
-
-    #features-area {
-        padding-right: 30px;
-        border-left: 0;
-        border-right: 1px solid $border-color;
-    }
-}         
-.thumbnails-container  {
-
-    width:127px!important;
-    height:411px;
-    overflow:hidden;
-    margin-top:45px;
-    
-    ul.thumbnails {
+        padding-top:20px;
         
         .thumbnail-container {
-        
-            display:inline-block;
-            width: 119px;
-            height:119px;
+            position:relative;
+            width:100px;
+            height:250px;
             
-            cursor: pointer;
-            border: 4px solid $border-color;
-            margin-bottom:10px;
-
-            img.design-thumbnail {
-                width: 119px;
-                height: 119px;
+            .thumbnail {
+                margin-top:10px;
+                width:200px;
+                cursor:pointer;
+                border:solid 3px $border-color;
             }
-            img.feature-thumbnail {
-                width: 99px;
-                height: 99px;
-                margin:10px;
+            
+            .thumbnail:hover,
+            .thumbnail.active {
+                border:solid 3px $active-border-color;
             }
-        }
-        
-        .thumbnail-container:last-of-type {
-            margin-bottom:0;
-        }
-        
-        .active.thumbnail-container ,
-        .thumbnail-container:hover {
-            border: 4px solid $active-border-color;
         }
     }
 }
-
-        
 #other-products-area-container {
     height:375px;
     
@@ -989,19 +929,19 @@ div.section-label {
     margin-bottom: 40px;
     color: $border-color;
     border-top: 1px;
-}
+  }
   #company-ecell {
     float: left;
     margin:0 0 10px 0;
     clear: both;
-}
+  }
   .clear {
     clear: both;
-}
+  }
   #company-headcase {
     float: right;
     clear: both;
-}
+  }
 }
 
 //support info css
@@ -1024,7 +964,7 @@ div.section-label {
       line-height: 16px;
       margin-top: 20px;
       margin-bottom: 9px;
-  }
+    }
     p {
       font-size: 14px;
       color: #545454;
@@ -1051,7 +991,7 @@ div.section-label {
     .wrapper {
       width: 235px;
       margin: 0 auto;
-  }
+    }
     color: #545454;
     font-family: "Source Sans Pro", sans-serif;
     font-size: 14px;
@@ -1063,7 +1003,7 @@ div.section-label {
     p {
       line-height: 19px;
       margin: 32px 0;
-  }
+    }
     .desc-detail {
       margin-left: 38px;
       font-family: "Source Sans Pro", sans-serif;

@@ -1,5 +1,5 @@
 {
-  "name": "hcitemdesc",
+  "name": "cnitemdesc",
   "version": "1.0.0",
   "description": "Ecell item Description templates for eBay",
   "main": "gulpfile.js",
