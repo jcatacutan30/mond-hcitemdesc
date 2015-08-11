@@ -2,9 +2,10 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #31568b;
+$main-color: #e31a22;
+$dark-color: #990b11;
 $border-color: #e3e3e3;
-$active-border-color: #305589;
+$active-border-color: #990b11;
 
 #main-parent{
   background: #FFF;
@@ -139,7 +140,8 @@ $active-border-color: #305589;
 }
 
 #header-bar {
-  background: url("../img/bar-bg.jpg") repeat-x;
+  /*background: url("../img/bar-bg.jpg") repeat-x;*/
+  background:$main-color;
   height: 44px;
   position: relative;
   #hc-shop {
@@ -191,7 +193,7 @@ $active-border-color: #305589;
     color: #ffffff;
     height: 27px;
     width: 170px;
-    background: #1f3d69 url("../img/search.png") 195px center no-repeat;
+    background: $dark-color url("../img/search.png") 195px center no-repeat;
     padding: 0 30px 0 20px;
     border-radius: 25px;
     outline: 0;
@@ -347,7 +349,7 @@ $active-border-color: #305589;
   width: 1043px;
   display: inline-block;
   #title-area {
-    background: #265090;
+    background: $main-color;
     height: 43px;
   }
   h1 {
@@ -671,9 +673,8 @@ div.button-label {
   border-right: 1px solid $border-color;
   border-bottom: 1px solid $border-color;
   #tn-image-container {
-    width: 907px;
+        width: 920px;
     margin: 0 auto;
-    overflow:hidden;
   }
   h3 {
     margin: 12px 0 22px 0;
@@ -686,108 +687,54 @@ div.button-label {
     height:30px;
   }
   #main-product-image {
-    width: 584px;
+
+        width: 670px;
     display: inline-block;
     text-align: center;
     img {
-      width: 500px;
-      height: 500px;
+            width: 600px;
     }
     #main-image {
-      height:500px;
+            width: 600px;
+            height: 600px;
       display: inline-block;
       position: relative;
-      margin-top: 25px;
+            margin-left:50px;
       .zoomImg {
         cursor: move;
       }
     }
   }
-  #main-product-image.no-feature {
-    width: 740px;
+
+  #images-area {
+
+    width: 210px;
+    height: 580px;
+    border-right: 1px solid $border-color;
+    padding-right:30px;
+    display: inline-block;
+    vertical-align: top;
+    padding-top:20px;
+
+    .thumbnail-container {
+      position:relative;
+      width:100px;
+      height:250px;
+
+      .thumbnail {
+        margin-top:10px;
+        width:200px;
+        cursor:pointer;
+        border:solid 3px $border-color;
+      }
+
+      .thumbnail:hover,
+      .thumbnail.active {
+        border:solid 3px $active-border-color;
+      }
+    }
   }
-  #main-product-image.single.no-feature{
-    width: 100%;
-  }
-  
-    #features-area,
-    #designs-area {
-    
-        width: 127px;
-        height: 520px;
-        border-left: 1px solid $border-color;
-        display: inline-block;
-        vertical-align: top;
-        
-        #feature-scroller-arrows,
-        #design-scroller-arrows{
-            float:left;
-            height:470px;
-            position:relative;
-            margin-top:10px;
-            
-            .mTSButton {
-                margin:0;
-                padding:0;
-                width:127px!important;
-            }
-        }
-    }
-  
-    #designs-area {
-        padding-left: 30px;
-    }
-
-    #features-area {
-        padding-right: 30px;
-        border-left: 0;
-        border-right: 1px solid $border-color;
-    }
 }
-
-            
-.thumbnails-container  {
-
-    width:127px!important;
-    height:411px;
-    overflow:hidden;
-    margin-top:45px;
-    
-    ul.thumbnails {
-        
-        .thumbnail-container {
-        
-            display:inline-block;
-            width: 119px;
-            height:119px;
-            
-            cursor: pointer;
-            border: 4px solid $border-color;
-            margin-bottom:10px;
-
-            img.design-thumbnail {
-                width: 119px;
-                height: 119px;
-            }
-            img.feature-thumbnail {
-                width: 99px;
-                height: 99px;
-                margin:10px;
-            }
-        }
-        
-        .thumbnail-container:last-of-type {
-            margin-bottom:0;
-        }
-        
-        .active.thumbnail-container ,
-        .thumbnail-container:hover {
-            border: 4px solid $active-border-color;
-        }
-    }
-}
-
-        
 #other-products-area-container {
     height:375px;
     
