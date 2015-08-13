@@ -20,7 +20,7 @@
             <span id="main-image"> <!-- zoomable --><img ng-class="listingType" ng-src="{{activeImage}}"></span>
         </div>
         
-        <div id="designs-area" ng-if="images.length > 1 && featureimages.length > 0">
+        <div id="designs-area" ng-if="images.length > 1 || featureimages.length > 0">
         
             <div class="sprite1 sprite1-designs-text"></div>
             <div id="design-scroller-arrows"   ng-if="images.length > 3"></div>
