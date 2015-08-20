@@ -1,1 +1,55 @@
-<!-- @include header-L10n-es.html -->
+<div>
+    <div id="hcid-header">
+        <div id="top-header-infobar" class="hcid-content-width">
+            <div id="logo-container">
+                <a ng-href="{{storeURL}}"><img src="res/img/ecell-logo.jpg"></a>
+            </div>
+            <div id="contact-info">
+                <div id="customer-support">
+                    <h3>ASSISTENZA CLIENTI</h3>
+                    <ul>
+                        <li>11:00 pm - 5:00 pm BST</li>
+                    </ul>
+                </div>
+                <div id="flag-container">
+                    <img src="res/img/os-flag.jpg" alt="">
+                </div>
+                <div id="east-contact">
+                    <p class="phone-number">+44 1253 807899</p>
+                    <p class="location">&nbsp;</p>
+                </div>
+            </div>
+        </div>
+        <div class="bottom">
+            <div id="header-bar" class="hcid-content-width">
+                <div id="hc-shop">
+                    <a ng-href="{{storeURL}}"><img src="res/img/visit-shop-IT.jpg" hover-src="res/img/visit-shop-hover-IT.jpg" alt=""></a>
+                </div>
+                <div id="search-bar">
+                    <form method="get" action="http://stores.ebay.co.uk/ecellglobal">
+                        <input type="text" name="_nkw" placeholder="cerca egell global shop...">
+                        <input type="submit">
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="top-banner-container" class="hcid-content-width">
+        <a ng-href="{{subscribeURL}}"><img class="banner" src="res/img/dealsbtn-IT.jpg"></a>
+        <a ng-href="{{followURL}}"><img class="banner" src="res/img/followbtn-IT.jpg"></a>
+        <a ng-href="{{storeURL + &#39;/?_nkw=custom&#39;}}"><img class="banner" src="res/img/customizebtn-IT.jpg"></a>
+        <img class="banner rotating" ng-class="{active: bannerIndex==0}" src="res/img/sellpoint-1-IT.jpg">
+        <img class="banner rotating" ng-class="{active: bannerIndex==1}" src="res/img/sellpoint-1-IT.jpg">
+        <img class="banner rotating" ng-class="{active: bannerIndex==2}" src="res/img/sellpoint-1-IT.jpg">
+        <img class="banner rotating" ng-class="{active: bannerIndex==3}" src="res/img/sellpoint-1-IT.jpg">
+    </div>
+    <div id="b2b-container">
+        <img src="res/img/one-d-logo.png" />
+        <img src="res/img/sbs-official-logo.png" />
+        <img src="res/img/lfc-official-logo.png" />
+    </div>
+    <div class="hcid-content-width">
+        <a href="{{storeURL + &#39;/#&#39;}}"><img src="res/img/main-banner.jpg" class="" alt="top banner"></a>
+    </div>
+
+</div>
