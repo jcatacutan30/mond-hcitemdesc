@@ -24,9 +24,9 @@
     "es": "ebay.es",
     "my": "ebay.my"
   },
-  "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates6/",
+  "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/ecell/",
   "SERVER": {
-    "HOSTNAME": "elcellonline.com",
+    "HOSTNAME": "67.203.15.150",
     "USERNAME": "root"
   },
   "SUB_CAT_KEYWORDS": {
