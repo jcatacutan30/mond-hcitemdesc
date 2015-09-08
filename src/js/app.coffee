@@ -3,13 +3,14 @@ STOREFRONT = '/* @echo STOREFRONT */'
 ACCOUNT_NAME = '/* @echo ACCOUNT_NAME */'
 FEATURE_IMAGE_PATH = '/* @echo FEATURE_IMAGE_PATH */'
 FEATURE_IMAGE_COUNT = '/* @echo FEATURE_IMAGE_COUNT */'
+COUNTRY_DOMAINS = '/* @echo COUNTRY_DOMAINS */'
 
 #load from config if on production build
 
 parentURL ='';
 if(parent != window)
   parentURL = document.referrer
-currentDomain = parentURL.replace('http:', '').replace('https:', '').replace(/\/itm\/\d+/, '')
+currentDomain = parentURL.replace('http:', '').replace('https:', '').replace(/\/itm\/.*/, '')
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 
