@@ -26,7 +26,7 @@
   },
   "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates5/",
   "SERVER": {
-    "HOSTNAME": "elcellonline.com",
+    "HOSTNAME": "67.203.15.150",
     "USERNAME": "root"
   },
   "SUB_CAT_KEYWORDS": {
