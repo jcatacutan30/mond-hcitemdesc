@@ -1,9 +1,14 @@
 @import "includes/reset";
+@import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
+
 $main-color: #80bd37;
 $border-color: #e3e3e3;
+$active-border-color: #80bd37;
+
 #main-parent{
   background: #FFF;
+  height:3100px;
 }
 .hcid-content-width {
   width: 1043px;
@@ -329,14 +334,14 @@ $border-color: #e3e3e3;
 
 #main-content-container {
   display: inline-block;
-  width: 848px;
+  width: 1043px;
   vertical-align: top;
 }
 
 #product-images-container {
   vertical-align: top;
   min-height: 150px;
-  width: 848px;
+  width: 1043px;
   display: inline-block;
   #title-area {
     background: $main-color;
@@ -355,7 +360,7 @@ $border-color: #e3e3e3;
 }
 
 #detail-text-area {
-  width: 848px;
+  width: 1043px;
   border-bottom: 1px solid $border-color;
   border-left: 1px solid $border-color;
   border-right: 1px solid $border-color;
@@ -364,11 +369,12 @@ $border-color: #e3e3e3;
     cursor: pointer;
     float: left;
     text-align: center;
-    width: 211px;
+    width: 261px;
     height: 47px;
     box-sizing: border-box;
     border-top: 5px solid $border-color;
     border-bottom: 1px solid $border-color;
+    border-right: 1px solid $border-color;
     p {
       line-height: 47px;
       font-size: 16px;
@@ -395,10 +401,10 @@ $border-color: #e3e3e3;
   }
   .option:not(:last-child) {
     border-right: 1px solid $border-color;
-    width: 192px;
+    width: 260px;
   }
   .option:last-child {
-    width: 272px;
+    border-right:0;
   }
   .header::after {
     display: block;
@@ -411,7 +417,7 @@ $border-color: #e3e3e3;
   #description-info {
     .left {
       display: inline-block;
-      width: 551px;
+      width: 740px;
       min-height:482px;
       margin-top: 20px;
       margin-bottom: 26px;
@@ -484,13 +490,11 @@ $border-color: #e3e3e3;
   margin: 10px auto;
   text-align: center;
   vertical-align: middle;
-  width: 850px;
-  height: 286px;
+  width: 1043px;
+  height: 346px;
   border: 1px solid $border-color;
   img {
     display: inline;
-    max-width: 840px;
-    width: 999px;
     vertical-align: middle;
     text-align: center;
     margin-left: 3px;
@@ -523,6 +527,11 @@ $border-color: #e3e3e3;
 #featured-designs {
   min-height: 200px;
   background: url("../img/top-shadow-bg.png") no-repeat center top;
+  #featured-items-container{
+    margin:auto;
+    width:998px;
+    text-align:center;
+  }
 }
 
 div.section-label {
@@ -557,100 +566,207 @@ div.section-label {
   margin-top: 185px;
 }
 
+.sprite1 {
+    background-image:url('../img/arrow-sprite.png');
+    background-repeat:no-repeat;
+    width:50px;
+    height:50px;
+    display:block;
+    margin:auto;
+}
+.sprite1-arrow-down,
+.sprite1-arrow-up {
+    background-position:0px -49px;
+    width:46px;
+    height:14px;
+    cursor:pointer;
+}
+.sprite1-arrow-up:hover,
+.sprite1-arrow-down:hover {
+    background-position:0px -35px;
+}
+.sprite1-arrow-down {
+    -moz-transform: scaleY(-1);
+    -o-transform: scaleY(-1);
+    -webkit-transform: scaleY(-1);
+    transform: scaleY(-1);
+    filter: FlipV;
+    -ms-filter: "FlipV";
+}
+.sprite1-features-text {
+    background-position:-72px 0px;
+    width:105px;
+    height:31px;
+    margin-bottom:8px;
+}
+.sprite1-designs-text {
+    background-position:-72px -31px;
+    width:90px;
+    height:32px;
+    margin-bottom:8px;
+}
+.sprite1-arrow-left,
+.sprite1-arrow-right {
+    background-position:-24px 0px;
+    width:24px;
+    height:35px;
+    cursor:pointer;
+}
+.sprite1-arrow-left {    
+    -moz-transform: scaleX(-1);
+    -o-transform: scaleX(-1);
+    -webkit-transform: scaleX(-1);
+    transform: scaleX(-1);
+    filter: FlipH;
+    -ms-filter: "FlipH";
+}
+.sprite1-arrow-left:hover,
+.sprite1-arrow-right:hover {
+    background-position:-48px 0px;
+}
+
 #product-image-area {
-  padding-top: 34px;
-  border-left: 1px solid $border-color;
-  border-right: 1px solid $border-color;
-  border-bottom: 1px solid $border-color;
-  #tn-image-container {
-    width: 800px;
-    margin: 0 auto;
-  }
-  h3 {
-    margin: 12px 0 22px 0;
-    font-family: "Source Sans Pro", sans-serif;
-    font-style: italic;
-    color: #333333;
-    text-transform: uppercase;
-    font-size: 19px;
-    text-align: center;
-  }
-  #main-product-image {
-    width: 584px;
-    display: inline-block;
-    text-align: center;
-    img {
-      width: 500px;
-      height: 500px;
-    }
-    #main-image {
-      display: inline-block;
-      position: relative;
-      margin-top: 25px;
-      .zoomImg {
-        cursor: move;
-      }
-    }
-  }
-  #main-product-image.single{
-    width: 100%;
-  }
-  #thumbnails {
-    width: 140px;
-    display: inline-block;
-    vertical-align: top;
+
+    padding-top: 34px;
     border-left: 1px solid $border-color;
-    min-height: 400px;
-    img.thumbnail {
-      margin: 10px 26px;
-      border: 5px solid white;
-      cursor: pointer;
-      width: 120px;
+    border-right: 1px solid $border-color;
+    border-bottom: 1px solid $border-color;
+    
+    #tn-image-container {
+        width: 920px;
+        margin: 0 auto;
     }
-    img.active.thumbnail {
-      border: 5px solid $border-color;
+    
+    h3 {
+        margin: 12px 0 22px 0;
+        font-family: "Source Sans Pro", sans-serif;
+        font-style: italic;
+        color: #333333;
+        text-transform: uppercase;
+        font-size: 19px;
+        text-align: center;
+        height:30px;
     }
-  }
-  #thumbnails.long-tn-container {
-    height: 450px;
-    width: 210px;
-    overflow-y: scroll;
-    overflow-x: hidden;
-    img.thumbnail {
-      margin: 10px 0px 10px 36px;
+    
+    #main-product-image {
+    
+        width: 670px;
+        display: inline-block;
+        text-align: center;
+        
+        img {
+            width: 600px;
+        }
+    
+        #main-image {
+        
+            width: 600px;
+            height: 600px;
+            display: inline-block;
+            position: relative;
+            margin-left:50px;
+
+            .zoomImg {
+                cursor: move;
+            }
+        }
     }
-  }
+  
+    #images-area {
+    
+        width: 210px;
+        height: 580px;
+        border-right: 1px solid $border-color;
+        padding-right:30px;
+        display: inline-block;
+        vertical-align: top;
+        padding-top:20px;
+        
+        .thumbnail-container {
+            position:relative;
+            width:100px;
+            height:250px;
+            
+            .thumbnail {
+                margin-top:10px;
+                width:200px;
+                cursor:pointer;
+                border:solid 3px $border-color;
+            }
+            
+            .thumbnail:hover,
+            .thumbnail.active {
+                border:solid 3px $active-border-color;
+            }
+        }
+    }
+}
+        
+#other-products-area-container {
+    height:375px;
+    
+    #products-scroller-buttons {
+        position:relative;
+        margin-left:-55px;
+        width:1150px;
+        margin-top:-100px;
+    }
+}
+
+#other-products-area {
+    border:solid 1px #e3e3e3;
+    overflow:hidden;
+    width:1040px;
+    margin:10px 0;
+    
+    .products-row {
+        height:187px;
+        width:1041px;
+    
+        ul {
+            white-space: nowrap;
+            overflow: hidden;
+        
+            li {
+                height:187px;
+                border-right:solid 1px #e3e3e3;
+                display:inline-block;
+            }
+        }
+        
+        #scrollable-products {
+            width:1040px;
+            height:187px;
+            overflow:hidden;
+        }
+    }
+    
+    .products-row:first-of-type {
+        border-bottom:solid 1px #e3e3e3;
+    }
 }
 
 .featured-items {
   float: left;
-  width: 174px;
+  width: 326px;
+  margin: 0 10px 0 0;
   background: url("../img/separator.jpg") top right repeat-y;
 }
 
 .featured-items>a>img:first-child {
   display: block;
-  margin: 0 auto;
-  width: 140px;
+  /*width: 140px;*/
 }
 
 .featured-items-last {
   float: left;
-  width: 173px;
+  /*width: 173px;*/
 }
 
 .featured-items-last>a>img:first-child {
   display: block;
   margin: 0 auto;
-  width: 140px;
-}
-
-.featured-items a, .featured-items-last a {
-  text-decoration: none;
-}
-
-.featured-items a:hover, .featured-items-last a:hover {
-  text-decoration: underline;
+  /*width: 140px;*/
 }
 
 .featured-content {
