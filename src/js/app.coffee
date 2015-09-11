@@ -54,6 +54,8 @@ angular.module("descPage", [])
         if this.width > 500
           elem.find(".zoomImg").remove()
           elem.zoom()
+        else
+          elem.trigger('zoom.destroy')
     )
   }
 ]
