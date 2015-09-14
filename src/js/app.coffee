@@ -2,10 +2,11 @@ REMOTE_ROOT = '/* @echo DOC_ROOT */'
 STOREFRONT = '/* @echo STOREFRONT */'
 ACCOUNT_NAME = '/* @echo ACCOUNT_NAME */'
 #load from config if on production build
+
 parentURL ='';
 if(parent != window)
   parentURL = document.referrer
-currentDomain = parentURL.replace('http:', '').replace('https:', '').replace(/\/itm\/\d+/, '')
+currentDomain = parentURL.replace('http:', '').replace('https:', '').replace(/\/itm\/.*/, '')
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 
@@ -16,9 +17,14 @@ angular.module("descPage", [])
   $scope.setActiveDescSubPage = (desc) ->
     $scope.activeDescSubPage = desc
   $scope.storeURL = currentDomain.replace('www', 'stores') + "/"+ STOREFRONT
-  console.log($scope.storeURL)
   $scope.subscribeURL = currentDomain.replace('www', 'my') + '/ws/eBayISAPI.dll?AcceptSavedSeller&sellerid=' + ACCOUNT_NAME
   $scope.followURL = currentDomain + '/usr/' + ACCOUNT_NAME
+  if ebayItemID?
+    $scope.watchURL = currentDomain + '/myb/WatchListAdd?SubmitAction.AddToListVI=x&item=' + ebayItemID
+    $scope.addToCartURL = currentDomain.replace('www', 'cart.payments') + '/sc/add?item=iid:'+ebayItemID+',qty:1&ssPageName=CART:ATC'
+    $scope.buyNowURL = currentDomain.replace('www', 'checkout.payments') + '/ws/eBayISAPI.dll?XOProcessor&TransactionId=-1&xoversion=ds3&pum=pudo&item='+ebayItemID+'&pt=LH_DefaultDomain_3'
+
+
 ]
 .directive "hoverSrc", ->
   return {
@@ -35,15 +41,15 @@ angular.module("descPage", [])
   return {
   restrict: 'A'
   link: (scope, elem, attrs) ->
-    console.log(elem)
     elem.find("img").on("load", ->
-      console.log(this.width)
       a = new Image()
       a.src=this.src
       a.onload = ->
         if this.width > 500
           elem.find(".zoomImg").remove()
           elem.zoom()
+        else
+          elem.trigger('zoom.destroy')
     )
   }
 ]
@@ -61,33 +67,52 @@ angular.module("descPage", [])
     )
   }
 ]
+.directive "otherProductsArea", ["$interval", "$sce", ($interval, $sce)->
+    return {
+      templateUrl: toValidUrl($sce, "res/partials/other-products-area.html"),
+      replace: true
+      link: (scope) ->        
+        $("#scrollable-products-container").mThumbnailScroller(
+          {
+                axis:"x",
+                type:"click-thumb",
+                markup:{
+                    buttonsPlaceholder: "#products-scroller-buttons",
+                    buttonsHTML: {
+                        up:"&uarr;",
+                        down:"<img src='...' />",
+                        left:"<div class=\"sprite1 sprite1-arrow-left\"></div>",
+                        right:"<div class=\"sprite1 sprite1-arrow-right\"></div>"
+                  }
+              }
+          }
+        )
+    }
+]
 .directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
   return {
   templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
   replace: true
   link: (scope) ->
-    scope.images = []
-    scope.listingType =__listingData["type"]
-    scope.setActiveImage = (index=0) ->
-      scope.activeIndex = index
-      scope.activeImage = scope.images[index]
-      if  (scope.listingType == "variation" or scope.listingType == "multiple")
-        scope.activeImageTitle = __listingData.imageNames[index].name
-        console.log(scope.activeImageTitle)
+  
+    scope.designImage = __listingData["designImage"]
+    scope.designName = __listingData["designName"]
+    scope.featureImage = __listingData["featureImage"]
+    scope.featureName = __listingData["featureName"]
+    scope.familyImage = __listingData["familyImage"]
+    
+    scope.activeImageType = 'design'
 
-    if scope.listingType == "single"
-      image_count = __listingData.thumbnailsCount
-      for i in [1..image_count] by 1
-        console.log(i)
-        scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
-      scope.activeImage=scope.images[0]
-    else if  (scope.listingType == "variation" or scope.listingType == "multiple")
-      for image in __listingData.imageNames
-        scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
-      scope.setActiveImage(0)
-
-
-
+    scope.setActiveImage = (type) ->
+        scope.activeImageType = type
+        if type == 'feature'
+            scope.activeImage = scope.featureImage
+            scope.activeImageTitle = scope.featureName
+        else
+            scope.activeImage = scope.designImage
+            scope.activeImageTitle = scope.designName
+            
+    scope.setActiveImage('design')
   }
 ]
 .directive "leftSidebar", ["$sce", ($sce) ->
