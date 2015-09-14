@@ -44,6 +44,8 @@ angular.module("descPage", [])
         if this.width > 500
           elem.find(".zoomImg").remove()
           elem.zoom()
+        else
+          elem.trigger('zoom.destroy')
     )
   }
 ]
@@ -61,33 +63,52 @@ angular.module("descPage", [])
     )
   }
 ]
+.directive "otherProductsArea", ["$interval", "$sce", ($interval, $sce)->
+    return {
+      templateUrl: toValidUrl($sce, "res/partials/other-products-area.html"),
+      replace: true
+      link: (scope) ->        
+        $("#scrollable-products-container").mThumbnailScroller(
+          {
+                axis:"x",
+                type:"click-thumb",
+                markup:{
+                    buttonsPlaceholder: "#products-scroller-buttons",
+                    buttonsHTML: {
+                        up:"&uarr;",
+                        down:"<img src='...' />",
+                        left:"<div class=\"sprite1 sprite1-arrow-left\"></div>",
+                        right:"<div class=\"sprite1 sprite1-arrow-right\"></div>"
+                  }
+              }
+          }
+        )
+    }
+]
 .directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
   return {
   templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
   replace: true
   link: (scope) ->
-    scope.images = []
-    scope.listingType =__listingData["type"]
-    scope.setActiveImage = (index=0) ->
-      scope.activeIndex = index
-      scope.activeImage = scope.images[index]
-      if  (scope.listingType == "variation" or scope.listingType == "multiple")
-        scope.activeImageTitle = __listingData.imageNames[index].name
-        console.log(scope.activeImageTitle)
+  
+    scope.designImage = __listingData["designImage"]
+    scope.designName = __listingData["designName"]
+    scope.featureImage = __listingData["featureImage"]
+    scope.featureName = __listingData["featureName"]
+    scope.familyImage = __listingData["familyImage"]
+    
+    scope.activeImageType = 'design'
 
-    if scope.listingType == "single"
-      image_count = __listingData.thumbnailsCount
-      for i in [1..image_count] by 1
-        console.log(i)
-        scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
-      scope.activeImage=scope.images[0]
-    else if  (scope.listingType == "variation" or scope.listingType == "multiple")
-      for image in __listingData.imageNames
-        scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
-      scope.setActiveImage(0)
-
-
-
+    scope.setActiveImage = (type) ->
+        scope.activeImageType = type
+        if type == 'feature'
+            scope.activeImage = scope.featureImage
+            scope.activeImageTitle = scope.featureName
+        else
+            scope.activeImage = scope.designImage
+            scope.activeImageTitle = scope.designName
+            
+    scope.setActiveImage('design')
   }
 ]
 .directive "leftSidebar", ["$sce", ($sce) ->
