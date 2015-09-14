@@ -1,0 +1,27 @@
+<div id="product-image-area">
+    <div id="tn-image-container">
+    
+        <div id="images-area">
+            <div class="sprite1 sprite1-designs-text"></div>
+            <div class="thumbnail-container">
+                <img class="thumbnail" ng-class="{active: activeImageType=='design'}" ng-src="{{designImage}}" alt="{{designName}}" ng-click="setActiveImage('design')">
+            </div>
+
+        
+            <div class="sprite1 sprite1-features-text"></div>
+            
+            <div class="thumbnail-container">
+                <img class="thumbnail" ng-class="{active: activeImageType=='feature'}" ng-src="{{featureImage}}" alt="{{featureName}}" ng-click="setActiveImage('feature')">
+            </div>
+            
+        </div>
+    
+        <div id="main-product-image">
+            <span id="main-image" zoomable><img ng-class="listingType" ng-src="{{activeImage}}"></span>
+        </div>
+
+    </div>
+    
+   <h3 id="design-child-name">{{activeImageTitle}}</h3>
+
+</div>
