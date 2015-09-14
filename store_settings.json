@@ -1,5 +1,5 @@
 {
-  "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/",
+  "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/hc/",
   "STORE_CODE": "hcdusa",
   "STOREFRONT": "headcasedesignsusa",
   "ACCOUNT_NAME": "head_case_designs-us",
@@ -24,7 +24,7 @@
     "es": "ebay.es",
     "my": "ebay.my"
   },
-  "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/",
+  "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/hc/",
   "SERVER": {
     "HOSTNAME": "67.203.15.150",
     "USERNAME": "root"

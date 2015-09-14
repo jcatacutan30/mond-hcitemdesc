@@ -5,7 +5,7 @@ ACCOUNT_NAME = '/* @echo ACCOUNT_NAME */'
 parentURL ='';
 if(parent != window)
   parentURL = document.referrer
-currentDomain = parentURL.replace('http:', '').replace('https:', '').replace(/\/itm\/\d+/, '')
+currentDomain = parentURL.replace('http:', '').replace('https:', '').replace(/\/itm\/.*/, '')
 toValidUrl = (sce, url) ->
   sce.trustAsResourceUrl(REMOTE_ROOT+url)
 
