@@ -1,7 +1,7 @@
 {
   "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/hc/",
   "STORE_CODE": "ecell",
-  "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
+  "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch", "hk", "my", "sg"],
   "STOREFRONT": "E-Cell-Global",
   "ACCOUNT_NAME": "e_cell",
   "COUNTRY_DOMAINS": {
