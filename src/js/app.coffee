@@ -92,32 +92,35 @@ angular.module("descPage", [])
         )
     }
 ]
+
+
 .directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
   return {
   templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
   replace: true
   link: (scope) ->
-  
+
     scope.designImage = __listingData["designImage"]
     scope.designName = __listingData["designName"]
     scope.featureImage = __listingData["featureImage"]
     scope.featureName = __listingData["featureName"]
     scope.familyImage = __listingData["familyImage"]
-    
+
     scope.activeImageType = 'design'
 
     scope.setActiveImage = (type) ->
-        scope.activeImageType = type
-        if type == 'feature'
-            scope.activeImage = scope.featureImage
-            scope.activeImageTitle = scope.featureName
-        else
-            scope.activeImage = scope.designImage
-            scope.activeImageTitle = scope.designName
-            
+      scope.activeImageType = type
+      if type == 'feature'
+        scope.activeImage = scope.featureImage
+        scope.activeImageTitle = scope.featureName
+      else
+        scope.activeImage = scope.designImage
+        scope.activeImageTitle = scope.designName
+
     scope.setActiveImage('design')
   }
 ]
+
 .directive "leftSidebar", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/left-sidebar.html"), replace: true}
 ]

@@ -739,6 +739,26 @@ div.button-label {
             }
         }
 
+      .thumbnail-container-sep {
+        position:relative;
+        width:100px;
+        height:250px;
+
+        .thumbnail {
+          margin-top:10px;
+          margin-right:8px;
+          width:61px;
+          cursor:pointer;
+          border:solid 2px $border-color;
+        }
+
+
+        .thumbnail:hover,
+        .thumbnail.active {
+          border:solid 2px $active-border-color;
+        }
+      }
+
         .thumbnail-container-small {
           position:relative;
           width:100px;
