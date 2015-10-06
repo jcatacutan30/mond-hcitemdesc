@@ -738,6 +738,24 @@ div.button-label {
                 border:solid 3px $active-border-color;
             }
         }
+
+        .thumbnail-container-small {
+          position:relative;
+          width:100px;
+          height:250px;
+
+          .thumbnail {
+            margin-top:10px;
+            width:200px;
+            cursor:pointer;
+            border:solid 3px $border-color;
+          }
+
+          .thumbnail:hover,
+          .thumbnail.active {
+            border:solid 3px $active-border-color;
+          }
+        }
     }
 }
 #other-products-area-container {
