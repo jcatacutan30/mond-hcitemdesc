@@ -741,10 +741,11 @@ div.button-label {
 
       .thumbnail-container-sep {
         position:relative;
-        width:100px;
+        width:220px;
         height:250px;
 
         .thumbnail {
+          float:left;
           margin-top:10px;
           margin-right:8px;
           width:61px;

@@ -92,8 +92,6 @@ angular.module("descPage", [])
         )
     }
 ]
-
-
 .directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
   return {
   templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
@@ -120,7 +118,6 @@ angular.module("descPage", [])
     scope.setActiveImage('design')
   }
 ]
-
 .directive "leftSidebar", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/left-sidebar.html"), replace: true}
 ]
