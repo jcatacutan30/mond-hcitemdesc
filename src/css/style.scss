@@ -1094,3 +1094,44 @@ div.section-label {
     font-style:italic;
   }
 }
+
+.thumbnails-container  {
+
+  width:127px!important;
+  height:411px;
+  overflow:hidden;
+  margin-top:45px;
+
+  ul.thumbnails {
+
+    .thumbnail-container {
+
+      display:inline-block;
+      width: 119px;
+      height:119px;
+
+      cursor: pointer;
+      border: 4px solid $border-color;
+      margin-bottom:10px;
+
+      img.design-thumbnail {
+        width: 119px;
+        height: 119px;
+      }
+      img.feature-thumbnail {
+        width: 99px;
+        height: 99px;
+        margin:10px;
+      }
+    }
+
+    .thumbnail-container:last-of-type {
+      margin-bottom:0;
+    }
+
+    .active.thumbnail-container ,
+    .thumbnail-container:hover {
+      border: 4px solid $active-border-color;
+    }
+  }
+}
