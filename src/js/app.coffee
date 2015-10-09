@@ -100,25 +100,61 @@ angular.module("descPage", [])
   templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),
   replace: true
   link: (scope) ->
-  
+
+    scope.images = []
+    scope.featureimages = []
+
     scope.designImage = __listingData["designImage"]
     scope.designName = __listingData["designName"]
     scope.featureImage = __listingData["featureImage"]
     scope.featureName = __listingData["featureName"]
     scope.familyImage = __listingData["familyImage"]
-    
-    scope.activeImageType = 'design'
 
-    scope.setActiveImage = (type) ->
-        scope.activeImageType = type
-        if type == 'feature'
-            scope.activeImage = scope.featureImage
-            scope.activeImageTitle = scope.featureName
-        else
-            scope.activeImage = scope.designImage
-            scope.activeImageTitle = scope.designName
-            
-    scope.setActiveImage('design')
+    scope.listingType =__listingData["type"]
+    scope.featureCount = __listingData["featureCount"]
+    scope.brand = __listingData["brand"]
+    scope.language = __listingData["language"]
+    scope.productUnit = __listingData["featureProductColorUnit"]
+
+
+    elem = document.getElementById('main-product-image')
+
+    if (scope.featureCount > 0)
+      $(elem).removeClass('no-feature')
+      $(elem).removeClass('single')
+    else
+      $(elem).addClass('no-feature')
+
+    if scope.listingType == 'single'
+      $(elem).addClass('single')
+
+    scope.hello = (index=0) ->
+      console.log("hello")
+
+    scope.setActiveImage = (index=0) ->
+      scope.activeFeatureIndex = -1
+      scope.activeIndex = index
+      scope.activeImage = scope.images[index]
+      if  (scope.listingType == "variation" or scope.listingType == "multiple")
+        scope.activeImageTitle = __listingData.imageNames[index].name
+
+    scope.setActiveFeatureImage = () ->
+      scope.activeImage = scope.featureImage
+      if  (scope.listingType == "variation" or scope.listingType == "multiple")
+        scope.activeImageTitle = '  '
+
+    if scope.listingType == "single"
+      image_count = __listingData.thumbnailsCount
+      for i in [1..image_count] by 1
+        scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
+      scope.activeImage=scope.images[0]
+
+    else if  (scope.listingType == "variation" or scope.listingType == "multiple")
+      for image in __listingData.imageNames
+        scope.images.push(__listingData.imageDir+image.design+".jpg")
+
+    scope.setActiveImage(0)
+
   }
 ]
 .directive "leftSidebar", ["$sce", ($sce) ->

@@ -1,27 +1,27 @@
 <div id="product-image-area">
     <div id="tn-image-container">
-    
+
         <div id="images-area">
             <div class="sprite1 sprite1-designs-text"></div>
-            <div class="thumbnail-container">
-                <img class="thumbnail" ng-class="{active: activeImageType=='design'}" ng-src="{{designImage}}" alt="{{designName}}" ng-click="setActiveImage('design')">
+
+            <div class="thumbnails-container2">
+                <ul class="thumbnails">
+                    <li ng-repeat="image in images" class="thumbnail-container-sep2" ng-class="{active: activeIndex==$index}" ng-click="setActiveImage($index)">
+                        <img class="design-thumbnail2" ng-src="{{image}}" alt="">
+                    </li>
+                </ul>
             </div>
 
-        
             <div class="sprite1 sprite1-features-text"></div>
-            
             <div class="thumbnail-container">
-                <img class="thumbnail" ng-class="{active: activeImageType=='feature'}" ng-src="{{featureImage}}" alt="{{featureName}}" ng-click="setActiveImage('feature')">
+                <img class="thumbnail" ng-class="{active: activeImageType=='feature'}" ng-src="{{featureImage}}" alt="{{featureName}}" ng-click="setActiveFeatureImage()">
             </div>
-            
         </div>
-    
+
         <div id="main-product-image">
             <span id="main-image" zoomable><img ng-class="listingType" ng-src="{{activeImage}}"></span>
         </div>
 
     </div>
-    
-   <h3 id="design-child-name">{{activeImageTitle}}</h3>
-
+    <h3 id="design-child-name">{{activeImageTitle}}</h3>
 </div>
