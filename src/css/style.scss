@@ -711,35 +711,76 @@ div.button-label {
             }
         }
     }
-  
-    #images-area {
-    
-        width: 210px;
-        height: 580px;
-        border-right: 1px solid $border-color;
-        padding-right:30px;
-        display: inline-block;
-        vertical-align: top;
-        padding-top:20px;
-        
-        .thumbnail-container {
-            position:relative;
-            width:100px;
-            height:250px;
-            
-            .thumbnail {
-                margin-top:10px;
-                width:200px;
-                cursor:pointer;
-                border:solid 3px $border-color;
-            }
-            
-            .thumbnail:hover,
-            .thumbnail.active {
-                border:solid 3px $active-border-color;
-            }
-        }
+
+  #images-area {
+
+    width: 210px;
+    min-height:200px;
+    height: auto !important;
+    height: 200px;
+    border-right: 1px solid $border-color;
+    padding-right:30px;
+    display: inline-block;
+    vertical-align: top;
+    padding-top:20px;
+
+    .thumbnail-container {
+      position:relative;
+      width:100px;
+      height:250px;
+
+      .thumbnail {
+        margin-top:10px;
+        width:200px;
+        cursor:pointer;
+        border:solid 3px $border-color;
+      }
+
+      .thumbnail:hover,
+      .thumbnail.active {
+        border:solid 3px $active-border-color;
+      }
     }
+
+    .thumbnail-container-sep {
+      position:relative;
+      width:220px;
+      height:250px;
+
+      .thumbnail {
+        float:left;
+        margin-top:10px;
+        margin-right:8px;
+        width:61px;
+        cursor:pointer;
+        border:solid 2px $border-color;
+      }
+
+
+      .design-thumbnail:hover,
+      .design-thumbnail.active {
+        border:solid 2px $active-border-color;
+      }
+    }
+
+    .thumbnail-container-small {
+      position:relative;
+      width:100px;
+      height:250px;
+
+      .thumbnail {
+        margin-top:10px;
+        width:200px;
+        cursor:pointer;
+        border:solid 3px $border-color;
+      }
+
+      .thumbnail:hover,
+      .thumbnail.active {
+        border:solid 3px $active-border-color;
+      }
+    }
+  }
 }
         
 #other-products-area-container {
@@ -1055,5 +1096,45 @@ div.section-label {
   span {
     font-size:13px;
     font-style:italic;
+  }
+}
+
+.thumbnails-container2  {
+
+  width:220px!important;
+  min-height:300px;
+  height: auto!important;
+  height:300px;
+  overflow:hidden;
+  margin-top:15px;
+
+  ul.thumbnails {
+
+
+
+    .thumbnail-container-sep2 {
+
+      float:left;
+
+      width: 61px;
+
+      cursor: pointer;
+      border: 2px solid $border-color;
+      margin-right:3px;
+      margin-bottom:3px;
+
+      img.design-thumbnail2 {
+        width: 61px;
+      }
+    }
+
+    .thumbnail-container:last-of-type {
+      margin-bottom:0;
+    }
+
+    .active.thumbnail-container-sep2 ,
+    .thumbnail-container-sep2:hover {
+      border: 2px solid $active-border-color;
+    }
   }
 }
