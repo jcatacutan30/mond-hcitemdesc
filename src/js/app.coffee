@@ -113,10 +113,6 @@ angular.module("descPage", [])
     scope.language = __listingData["language"]
     scope.productUnit = __listingData["featureProductColorUnit"]
 
-    ctr = 1
-    while (ctr <= scope.featureCount)
-      scope.featureimages.push(FEATURE_IMAGE_PATH + scope.brand + '/' + scope.productUnit + '-' + ctr + '-' + scope.language.toUpperCase() + '.jpg')
-      ctr++
 
     elem = document.getElementById('main-product-image')
 
@@ -139,29 +135,10 @@ angular.module("descPage", [])
       if  (scope.listingType == "variation" or scope.listingType == "multiple")
         scope.activeImageTitle = __listingData.imageNames[index].name
 
-    scope.setActiveFeatureImage = (index=0) ->
-      scope.activeFeatureIndex = index
-      scope.activeIndex = -1
-      scope.activeImage = scope.featureimages[index]
+    scope.setActiveFeatureImage = () ->
+      scope.activeImage = scope.featureImage
       if  (scope.listingType == "variation" or scope.listingType == "multiple")
         scope.activeImageTitle = '  '
-
-    scope.setScroller = () ->
-      console.log("set scroller");
-      $("#scroller-thumbnails-1").mThumbnailScroller(
-        {
-          axis:"y",
-          type:"click-thumb",
-          markup:{
-            buttonsPlaceholder: "#feature-scroller-arrows",
-            buttonsHTML: {
-              up:"<div class=\"thumb-scroll-up sprite1 sprite1-arrow-up\"></div>",
-              down:"<div class=\"thumb-scroll-down\ sprite1 sprite1-arrow-down\"></div>",
-            }
-          }
-        }
-      )
-
 
     if scope.listingType == "single"
       image_count = __listingData.thumbnailsCount
@@ -171,23 +148,15 @@ angular.module("descPage", [])
 
     else if  (scope.listingType == "variation" or scope.listingType == "multiple")
       for image in __listingData.imageNames
-        scope.images.push(__listingData.imageDir+image.design+"-"+__listingData.imageNameSuffix+".jpg")
+        scope.images.push(__listingData.imageDir+image.design+".jpg")
+
 
     scope.setActiveImage(0)
 
-    scope.activeImageType = 'design'
 
-    scope.setActiveImage = (type) ->
-      scope.activeImageType = type
-      if type == 'feature'
-        scope.activeImage = scope.featureImage
-        scope.activeImageTitle = scope.featureName
-      else
-        scope.activeImage = scope.designImage
-        scope.activeImageTitle = scope.designName
-
-    scope.setActiveImage('design')
   }
+
+
 ]
 .directive "leftSidebar", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/left-sidebar.html"), replace: true}

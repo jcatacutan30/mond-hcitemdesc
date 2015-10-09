@@ -4,10 +4,10 @@
         <div id="images-area">
             <div class="sprite1 sprite1-designs-text"></div>
 
-                <div id="scroller-thumbnails-2" class="thumbnails-container">
+                <div class="thumbnails-container2">
                     <ul class="thumbnails">
-                        <li ng-repeat="image in images" class="thumbnail-container" ng-class="{active: activeIndex==$index}" ng-click="setActiveImage($index)">
-                            <img class="design-thumbnail" ng-src="{{image}}" alt="">
+                        <li ng-repeat="image in images" class="thumbnail-container-sep2" ng-class="{active: activeIndex==$index}" ng-click="setActiveImage($index)">
+                            <img class="design-thumbnail2" ng-src="{{image}}" alt="">
                         </li>
                     </ul>
                 </div>
@@ -16,13 +16,13 @@
             
             <div class="sprite1 sprite1-features-text"></div>
             <div class="thumbnail-container">
-                <img class="thumbnail" ng-class="{active: activeImageType=='feature'}" ng-src="{{featureImage}}" alt="{{featureName}}" ng-click="setActiveImage('feature')">
+                <img class="thumbnail" ng-class="{active: activeImageType=='feature'}" ng-src="{{featureImage}}" alt="{{featureName}}" ng-click="setActiveFeatureImage()">
             </div>
         </div>
     
-        <!-- <div id="main-product-image">
+        <div id="main-product-image">
             <span id="main-image" zoomable><img ng-class="listingType" ng-src="{{activeImage}}"></span>
-        </div> -->
+        </div>
 
 
 
