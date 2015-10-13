@@ -1,5 +1,5 @@
 {
-  "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates_alt/",
+  "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates_alt/hc/",
   "STORE_CODE": "hcd",
   "STOREFRONT": "Head-Case-Designs-UK",
   "ACCOUNT_NAME": "head_case_designs",
@@ -24,7 +24,7 @@
     "es": "ebay.es",
     "my": "ebay.my"
   },
-  "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates_alt/",
+  "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates_alt/hc/",
   "SERVER": {
     "HOSTNAME": "208.76.253.52",
     "USERNAME": "root"
