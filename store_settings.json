@@ -1,5 +1,5 @@
 {
-  "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates_alt/hc",
+  "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates_alt/hc/",
   "STORE_CODE": "acc",
   "STOREFRONT": "ecellaccessorize",
   "ACCOUNT_NAME": "ecell_accessorize",
@@ -24,7 +24,7 @@
     "es": "ebay.es",
     "my": "ebay.my"
   },
-  "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates_alt/hc",
+  "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates_alt/hc/",
   "SERVER": {
     "HOSTNAME": "208.76.253.52",
     "USERNAME": "root"
