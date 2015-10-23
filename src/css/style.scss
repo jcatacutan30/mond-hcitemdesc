@@ -2,10 +2,10 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #e31a22;
-$dark-color: #990b11;
+$main-color: #000;
+$dark-color: #fff;
 $border-color: #e3e3e3;
-$active-border-color: #990b11;
+$active-border-color: #000;
 
 #main-parent{
   background: #FFF;
@@ -163,7 +163,7 @@ $active-border-color: #990b11;
   }
   position: absolute;
   right: 17px;
-  top: 10px;
+  top: 9px;
   form {
     position: relative;
   }
@@ -190,28 +190,28 @@ $active-border-color: #990b11;
     font-style: italic;
     border: 0;
     margin: 0;
-    color: #ffffff;
+    color: #000;
     height: 27px;
     width: 170px;
     background: $dark-color url("../img/search.png") 195px center no-repeat;
-    padding: 0 30px 0 20px;
+    padding: 0 30px 0 10px;
     border-radius: 25px;
     outline: 0;
   }
   ::-webkit-input-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: white;
+    color: #000;
   }
   ::-moz-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: white;
+    color: #000;
   }
   -ms-input-placeholder: {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #525252;
+    color: #000;
   };
 }
 
