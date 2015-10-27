@@ -26,7 +26,7 @@
   },
   "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/hc",
   "SERVER": {
-    "HOSTNAME": "208.76.253.52",
+    "HOSTNAME": "192.237.162.214",
     "USERNAME": "root"
   },
   "SUB_CAT_KEYWORDS": {
