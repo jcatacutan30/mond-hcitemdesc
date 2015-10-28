@@ -1,7 +1,7 @@
 {
   "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/csp/",
   "STORE_CODE": "ecell",
-  "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch", "hk", "sg", "my"],
+  "SUPPORTED_COUNTRIES": ["uk"],
   "STOREFRONT": "E-Cell-Global",
   "ACCOUNT_NAME": "e_cell",
   "COUNTRY_DOMAINS": {
@@ -26,7 +26,7 @@
   },
   "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/csp/",
   "SERVER": {
-    "HOSTNAME": "192.237.162.214",
+    "HOSTNAME": "208.76.253.52",
     "USERNAME": "root"
   },
   "SUB_CAT_KEYWORDS": {
