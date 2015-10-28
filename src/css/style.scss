@@ -245,13 +245,13 @@ $active-border-color: #ed008c;
   height: 79px;
   .banner {
     margin-left: 11px;
-    outline: 1px solid $border-color;
+    outline: 1px solid #f182b3;
   }
   .banner:hover {
     outline: 1px solid $main-color;
   }
   .banner.rotating:hover {
-    outline: 1px solid $border-color;
+    outline: 1px solid #f182b3;
   }
   a:first-child .banner {
     margin-left: 0px;
