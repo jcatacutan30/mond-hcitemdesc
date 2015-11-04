@@ -1,42 +1,39 @@
 {
-  "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates5/",
-  "STORE_CODE": "ecell",
-  "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch", "hk", "sg", "my"],
-  "STOREFRONT": "E-Cell-Global",
-  "ACCOUNT_NAME": "e_cell",
-  "COUNTRY_DOMAINS": {
-    "uk": "ebay.co.uk",
-    "at": "ebay.at",
-    "befr": "befr.ebay.be",
-    "benl": "benl.ebay.be",
-    "nl": "ebay.nl",
-    "pl": "ebay.pl",
-    "ch": "ebay.ch",
-    "ph": "ebay.ph",
-    "sg": "ebay.sg",
-    "hk": "ebay.hk",
-    "de": "ebay.de",
-    "it": "ebay.it",
-    "fr": "ebay.fr",
-    "us": "ebay.com",
-    "au": "ebay.com.au",
-    "ca": "ebay.ca",
-    "es": "ebay.es",
-    "my": "ebay.my"
-  },
-  "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates5/",
-  "SERVER": {
-    "HOSTNAME": "192.237.162.214",
-    "USERNAME": "root"
-  },
-  "SUB_CAT_KEYWORDS": {
-    "Hybrid Gel Case": "HYBRID",
-    "Gel Case": "GEL BACK -HYBRID",
-    "Battery Cover": "BATTERY",
-    "Flip Case": "FLIP CASE",
-    "Hard Case": "-HYBRID -GEL -BATTERY"
+    "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/1d/",
+    "STORE_CODE": "ecell",
+    "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
+    "STOREFRONT": "E-Cell-Global",
+    "ACCOUNT_NAME": "e_cell",
+    "COUNTRY_DOMAINS": {
+        "uk": "ebay.co.uk",
+        "at": "ebay.at",
+        "befr": "befr.ebay.be",
+        "benl": "benl.ebay.be",
+        "nl": "ebay.nl",
+        "pl": "ebay.pl",
+        "ch": "ebay.ch",
+        "ph": "ebay.ph",
+        "sg": "ebay.sg",
+        "hk": "ebay.hk",
+        "de": "ebay.de",
+        "it": "ebay.it",
+        "fr": "ebay.fr",
+        "us": "ebay.com",
+        "au": "ebay.com.au",
+        "ca": "ebay.ca",
+        "es": "ebay.es",
+        "my": "ebay.my"
     },
-  "FEATURE_IMAGE_PATH": "http://elcellonline.com/atg/staticimages/features/",
-  "FEATURE_IMAGE_COUNT": 4
-
+    "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/1d/",
+    "SERVER": {
+        "HOSTNAME": "192.237.162.214",
+        "USERNAME": "root"
+    },
+    "SUB_CAT_KEYWORDS": {
+        "Hybrid Gel Case": "HYBRID",
+        "Gel Case": "GEL BACK -HYBRID",
+        "Battery Cover": "BATTERY",
+        "Flip Case": "FLIP CASE",
+        "Hard Case": "-HYBRID -GEL -BATTERY"
+    }
 }
