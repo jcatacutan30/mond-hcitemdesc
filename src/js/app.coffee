@@ -137,15 +137,13 @@ angular.module("descPage", [])
       if  (scope.listingType == "variation" or scope.listingType == "multiple")
         scope.activeImageTitle = '  '
 
-    if scope.listingType == "single"
-      image_count = __listingData.thumbnailsCount
-      for i in [1..image_count] by 1
-        scope.images.push(__listingData.imageDir+__listingData.itemName+"-"+i+".jpg")
-      scope.activeImage=scope.images[0]
-
-    else if  (scope.listingType == "variation" or scope.listingType == "multiple")
+    if  (scope.listingType == "variation" or scope.listingType == "multiple")
       for image in __listingData.imageNames
         scope.images.push(__listingData.imageDir+image.design+".jpg")
+
+    else
+        scope.images.push(__listingData.designImage)
+      scope.activeImage=scope.images[0]
 
     scope.setActiveImage(0)
   }
