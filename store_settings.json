@@ -26,7 +26,7 @@
   },
   "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/lfc-ccase/",
   "SERVER": {
-    "HOSTNAME": "192.237.162.214",
+    "HOSTNAME": "208.76.253.52",
     "USERNAME": "root"
   },
   "SUB_CAT_KEYWORDS": {
@@ -38,5 +38,4 @@
     },
   "FEATURE_IMAGE_PATH": "http://elcellonline.com/atg/staticimages/features/",
   "FEATURE_IMAGE_COUNT": 4
-
 }
