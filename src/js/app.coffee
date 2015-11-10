@@ -153,10 +153,7 @@ angular.module("descPage", [])
 
     scope.setActiveImage(0)
 
-
   }
-
-
 ]
 .directive "leftSidebar", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/left-sidebar.html"), replace: true}
