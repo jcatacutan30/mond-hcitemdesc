@@ -1,0 +1,48 @@
+<div>
+    <div id="hcid-header">
+        <div id="top-header-infobar" class="hcid-content-width">
+            <div id="logo-container">
+                <a ng-href="{{storeURL}}"><img src="res/img/hc-logo.png"></a>
+            </div>
+            <div id="contact-info">
+                <div id="customer-support">
+                    <h3>Customer Support</h3>
+                    <ul>
+                        <li>8:00AM - 2:00AM EST</li>
+                    </ul>
+                </div>
+                <div id="flag-container">
+                    <img src="res/img/flag-au.png" alt="">
+                </div>
+                <div id="east-contact">
+                    <p class="phone-number">+61 384 004 1059</p>
+                    <p class="location">&nbsp;</p>
+                </div>
+            </div>
+        </div>
+        <div class="bottom">
+            <div id="green-bar" class="hcid-content-width">
+                <div id="hc-shop">
+                    <a href="{{storeURL}}"><img src="res/img/visit-hc-shop.jpg" alt=""></a>
+                </div>
+                <div id="search-bar">
+                    <form method="get" action="{{storeURL}}">
+                        <input type="text" name="_nkw" placeholder="search head case shop...">
+                        <input type="submit">
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="top-banner-container" class="hcid-content-width">
+        <a ng-href="{{subscribeURL}}"><img class="banner" src="res/img/dealsbtn.jpg"></a>
+        <a ng-href="{{followURL}}"><img class="banner" src="res/img/followbtn.jpg"></a>
+        <img class="banner rotating" ng-class="{active: bannerIndex==0}" src="res/img/sellpoint-1.jpg">
+        <img class="banner rotating" ng-class="{active: bannerIndex==1}" src="res/img/sellpoint-2.jpg">
+        <img class="banner rotating" ng-class="{active: bannerIndex==2}" src="res/img/sellpoint-3.jpg">
+        <img class="banner rotating" ng-class="{active: bannerIndex==3}" src="res/img/sellpoint-4.jpg">
+    </div>
+    <div class="hcid-content-width">
+        <img src="res/img/top-banner.jpg" class="" alt="top banner">
+    </div>
+</div>
