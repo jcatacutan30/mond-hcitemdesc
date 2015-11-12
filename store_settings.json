@@ -24,7 +24,7 @@
     "es": "ebay.es",
     "my": "ebay.my"
   },
-  "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/hc-ccase-montage/",
+  "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/hc-ccase/",
   "SERVER": {
     "HOSTNAME": "192.237.162.214",
     "USERNAME": "root"
