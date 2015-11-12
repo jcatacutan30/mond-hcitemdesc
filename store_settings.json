@@ -1,9 +1,9 @@
 {
   "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/hc/",
-  "STORE_CODE": "hcdusa",
-  "STOREFRONT": "headcasedesignsusa",
-  "ACCOUNT_NAME": "head_case_designs-us",
-  "SUPPORTED_COUNTRIES": ["us","ca"],
+  "STORE_CODE": "hcd",
+  "STOREFRONT": "Head-Case-Designs-UK",
+  "ACCOUNT_NAME": "head_case_designs",
+  "SUPPORTED_COUNTRIES": ["uk", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
     "at": "ebay.at",
@@ -35,5 +35,7 @@
     "Battery Cover": "BATTERY",
     "Flip Case": "FLIP CASE",
     "Hard Case": "-HYBRID -GEL -BATTERY"
-  }
+  },
+  "FEATURE_IMAGE_PATH": "http://elcellonline.com/atg/staticimages/features/",
+  "FEATURE_IMAGE_COUNT": 4
 }
