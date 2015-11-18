@@ -109,7 +109,7 @@ $active-border-color: #990b11;
     }
   }
   .phone-number::before {
-    background: url("../img/telephone.png") no-repeat;
+    background: url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/telephone.png") no-repeat;
     content: " ";
     height: 14px;
     width: 17px;
@@ -193,7 +193,7 @@ $active-border-color: #990b11;
     color: #ffffff;
     height: 27px;
     width: 170px;
-    background: $dark-color url("../img/search.png") 195px center no-repeat;
+    background: $dark-color url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
     padding: 0 30px 0 20px;
     border-radius: 25px;
     outline: 0;
@@ -232,11 +232,16 @@ $active-border-color: #990b11;
 }
 
 #b2b-container {
-  background: #f7f7f7 url("../img/b2b-bg.jpg") top left no-repeat;
+  background: #f7f7f7 url("../img/b2b-bg.png") top left no-repeat;
   width:1043px;
   height:60px;
   margin:0 auto 10px auto;
-  text-align: center;
+  text-align: right;
+}
+
+#b2b-container img {
+  margin:0 30px 0 0;
+
 }
 
 #top-banner-container {
