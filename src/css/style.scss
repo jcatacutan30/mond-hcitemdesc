@@ -140,8 +140,7 @@ $active-border-color: #000;
 }
 
 #header-bar {
-  /*background: url("../img/bar-bg.jpg") repeat-x;*/
-  background:$main-color;
+  background: url("../img/header-bar-bg.png") no-repeat;
   height: 44px;
   position: relative;
   #hc-shop {
@@ -251,13 +250,13 @@ $active-border-color: #000;
   height: 79px;
   .banner {
     margin-left: 11px;
-    outline: 1px solid $border-color;
+    outline: 1px solid #000;
   }
   .banner:hover {
     outline: 1px solid $main-color;
   }
   .banner.rotating:hover {
-    outline: 1px solid $border-color;
+    outline: 1px solid #000;
   }
   a:first-child .banner {
     margin-left: 0px;
