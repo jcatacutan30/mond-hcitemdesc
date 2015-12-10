@@ -232,8 +232,11 @@ $active-border-color: #000;
 
 #b2b-container {
   background: #f7f7f7 url("../img/b2b-bg.png") top left no-repeat;
-  width:1043px;
+  width:844px;
+  min-height:60px;
+  height:auto !important;
   height:60px;
+  padding:0 0 0 199px;
   margin:0 auto 10px auto;
   text-align: right;
 }
@@ -649,7 +652,7 @@ div.button-label {
 }
 .sprite1-designs-text {
     background-position:-72px -41px;
-    width:90px;
+    width:95px;
     height:22px;
     margin-bottom:8px;
 }
