@@ -92,6 +92,30 @@ angular.module("descPage", [])
     )
   }
 ]
+
+.directive "headerLogoArea", ["$interval", "$sce", ($interval, $sce)->
+  return {
+  templateUrl: toValidUrl($sce, "res/partials/header.html"),
+  replace: true
+  link: (scope) ->
+    $("#scrollable-logo-container").mThumbnailScroller(
+      {
+        axis:"x",
+        type:"click-thumb",
+        markup:{
+          buttonsPlaceholder: "#logo-scroller-buttons",
+          buttonsHTML: {
+            up:"&uarr;",
+            down:"<img src='...' />",
+            left:"<div class=\"sprite1 sprite1-arrow-left\"></div>",
+            right:"<div class=\"sprite1 sprite1-arrow-right\"></div>"
+          }
+        }
+      }
+    )
+  }
+]
+
 .directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
   return {
   templateUrl: toValidUrl($sce, "res/partials/product-image-area.html"),

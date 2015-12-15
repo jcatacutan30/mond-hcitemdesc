@@ -240,6 +240,13 @@ $active-border-color: #c7c7c7;
   margin:0 auto 10px auto;
   text-align: right;
   position:relative;
+
+  #logo-scroller-buttons {
+    position:relative;
+    margin-left:-55px;
+    width:1150px;
+    margin-top:-100px;
+  }
 }
 
 #b2b-container img {
@@ -1066,4 +1073,33 @@ div.section-label {
   margin-left:-55px;
   width:1150px;
   margin-top:-100px;
+}
+
+
+#logo-area {
+  overflow:hidden;
+
+  .logo-row {
+    ul {
+      white-space: nowrap;
+      overflow: hidden;
+
+      li {
+        display:inline-block;
+      }
+    }
+
+    #scrollable-logo {
+      overflow:hidden;
+    }
+  }
+
+  .logo-row:first-of-type {
+  }
+}
+
+.clearer {
+  overflow: hidden;
+  height:1px;
+
 }
