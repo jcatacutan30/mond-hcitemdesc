@@ -68,6 +68,21 @@ angular.module("descPage", [])
       scope.bannerIndex = scope.bannerIndex % 4
     ,5000
     )
+    $("#scrollable-logo-container").mThumbnailScroller(
+      {
+        axis:"x",
+        type:"click-thumb",
+        markup:{
+          buttonsPlaceholder: "#logo-scroller-buttons",
+          buttonsHTML: {
+            up:"&uarr;",
+            down:"<img src='...' />",
+            left:"<div class=\"sprite1 sprite1-arrow-left\"></div>",
+            right:"<div class=\"sprite1 sprite1-arrow-right\"></div>"
+          }
+        }
+      }
+    )
   }
 ]
 .directive "otherProductsArea", ["$interval", "$sce", ($interval, $sce)->
@@ -81,29 +96,6 @@ angular.module("descPage", [])
         type:"click-thumb",
         markup:{
           buttonsPlaceholder: "#products-scroller-buttons",
-          buttonsHTML: {
-            up:"&uarr;",
-            down:"<img src='...' />",
-            left:"<div class=\"sprite1 sprite1-arrow-left\"></div>",
-            right:"<div class=\"sprite1 sprite1-arrow-right\"></div>"
-          }
-        }
-      }
-    )
-  }
-]
-
-.directive "headerLogoArea", ["$interval", "$sce", ($interval, $sce)->
-  return {
-  templateUrl: toValidUrl($sce, "res/partials/header.html"),
-  replace: true
-  link: (scope) ->
-    $("#scrollable-logo-container").mThumbnailScroller(
-      {
-        axis:"x",
-        type:"click-thumb",
-        markup:{
-          buttonsPlaceholder: "#logo-scroller-buttons",
           buttonsHTML: {
             up:"&uarr;",
             down:"<img src='...' />",
