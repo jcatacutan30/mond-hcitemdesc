@@ -77,8 +77,8 @@ angular.module("descPage", [])
           buttonsHTML: {
             up:"&uarr;",
             down:"<img src='...' />",
-            left:"<div class=\"sprite1 sprite1-arrow-left\"></div>",
-            right:"<div class=\"sprite1 sprite1-arrow-right\"></div>"
+            left:"<div class=\"sprite1-logo sprite1-arrow-left-logo\"></div>",
+            right:"<div class=\"sprite1-logo sprite1-arrow-right-logo\"></div>"
           }
         }
       }
