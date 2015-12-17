@@ -1109,7 +1109,7 @@ div.section-label {
 .sprite1-logo {
   background-image:url('../img/small-arrow.png');
   background-repeat:no-repeat;
-  width:16px;
+  width:21px;
   height:21px;
   display:block;
   margin:0;
@@ -1118,7 +1118,7 @@ div.section-label {
 .sprite1-arrow-left-logo,
 .sprite1-arrow-right-logo {
   background-position:0px 0px;
-  width:16px;
+  width:21px;
   height:21px;
   cursor:pointer;
 }
@@ -1132,5 +1132,5 @@ div.section-label {
 }
 .sprite1-arrow-left-logo:hover,
 .sprite1-arrow-right-logo:hover {
-  background-position:-16px 0px;
+  background-position:-21px 0px;
 }
