@@ -2,10 +2,10 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #f03d44;
+$main-color: #6baddf;
 $dark-color: #fff;
 $border-color: #e3e3e3;
-$active-border-color: #f03d44;
+$active-border-color: #6baddf;
 
 #main-parent{
   background: #FFF;
@@ -140,7 +140,7 @@ $active-border-color: #f03d44;
 }
 
 #header-bar {
-  background:#f03d44;
+  background: url("../img/header-bar-bg.png") no-repeat;
   height: 44px;
   position: relative;
   #hc-shop {
