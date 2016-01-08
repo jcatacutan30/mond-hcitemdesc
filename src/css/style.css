@@ -321,7 +321,8 @@ ul.mTSContainer > li img {
 
 /* ---------------------------------------- */
 #main-parent {
-  background: #FFF; }
+  background: #FFF;
+  height: 3060px; }
 
 .hcid-content-width {
   width: 1043px;
