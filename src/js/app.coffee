@@ -68,6 +68,21 @@ angular.module("descPage", [])
       scope.bannerIndex = scope.bannerIndex % 4
     ,5000
     )
+    $("#scrollable-logo-container").mThumbnailScroller(
+      {
+        axis:"x",
+        type:"click-thumb",
+        markup:{
+          buttonsPlaceholder: "#logo-scroller-buttons",
+          buttonsHTML: {
+            up:"&uarr;",
+            down:"<img src='...' />",
+            left:"<div class=\"sprite1-logo sprite1-arrow-left-logo\"></div>",
+            right:"<div class=\"sprite1-logo sprite1-arrow-right-logo\"></div>"
+          }
+        }
+      }
+    )
   }
 ]
 .directive "otherProductsArea", ["$interval", "$sce", ($interval, $sce)->
