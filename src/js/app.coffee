@@ -1,6 +1,9 @@
 REMOTE_ROOT = '/* @echo DOC_ROOT */'
 STOREFRONT = '/* @echo STOREFRONT */'
 ACCOUNT_NAME = '/* @echo ACCOUNT_NAME */'
+FEATURE_IMAGE_PATH = '/* @echo FEATURE_IMAGE_PATH */'
+FEATURE_IMAGE_COUNT = '/* @echo FEATURE_IMAGE_COUNT */'
+
 #load from config if on production build
 
 parentURL ='';
@@ -28,14 +31,14 @@ angular.module("descPage", [])
 ]
 .directive "hoverSrc", ->
   return {
-    restrict: 'A'
-    link: (scope, elem, attrs) ->
-      origSrc = attrs.src
-      elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
-      elem.on("mouseleave", -> elem.attr("src", origSrc))
-      #preload hover image in advance
-      a = new Image()
-      a.src=attrs.hoverSrc
+  restrict: 'A'
+  link: (scope, elem, attrs) ->
+    origSrc = attrs.src
+    elem.on("mouseenter", -> elem.attr("src", attrs.hoverSrc))
+    elem.on("mouseleave", -> elem.attr("src", origSrc))
+    #preload hover image in advance
+    a = new Image()
+    a.src=attrs.hoverSrc
   }
 .directive "zoomable", ["$timeout","$interval", "$sce", ($timeout, $interval, $sce)->
   return {
@@ -65,29 +68,44 @@ angular.module("descPage", [])
       scope.bannerIndex = scope.bannerIndex % 4
     ,5000
     )
+    $("#scrollable-logo-container").mThumbnailScroller(
+      {
+        axis:"x",
+        type:"click-thumb",
+        markup:{
+          buttonsPlaceholder: "#logo-scroller-buttons",
+          buttonsHTML: {
+            up:"&uarr;",
+            down:"<img src='...' />",
+            left:"<div class=\"sprite1-logo sprite1-arrow-left-logo\"></div>",
+            right:"<div class=\"sprite1-logo sprite1-arrow-right-logo\"></div>"
+          }
+        }
+      }
+    )
   }
 ]
 .directive "otherProductsArea", ["$interval", "$sce", ($interval, $sce)->
-    return {
-      templateUrl: toValidUrl($sce, "res/partials/other-products-area.html"),
-      replace: true
-      link: (scope) ->        
-        $("#scrollable-products-container").mThumbnailScroller(
-          {
-                axis:"x",
-                type:"click-thumb",
-                markup:{
-                    buttonsPlaceholder: "#products-scroller-buttons",
-                    buttonsHTML: {
-                        up:"&uarr;",
-                        down:"<img src='...' />",
-                        left:"<div class=\"sprite1 sprite1-arrow-left\"></div>",
-                        right:"<div class=\"sprite1 sprite1-arrow-right\"></div>"
-                  }
-              }
+  return {
+  templateUrl: toValidUrl($sce, "res/partials/other-products-area.html"),
+  replace: true
+  link: (scope) ->
+    $("#scrollable-products-container").mThumbnailScroller(
+      {
+        axis:"x",
+        type:"click-thumb",
+        markup:{
+          buttonsPlaceholder: "#products-scroller-buttons",
+          buttonsHTML: {
+            up:"&uarr;",
+            down:"<img src='...' />",
+            left:"<div class=\"sprite1 sprite1-arrow-left\"></div>",
+            right:"<div class=\"sprite1 sprite1-arrow-right\"></div>"
           }
-        )
-    }
+        }
+      }
+    )
+  }
 ]
 .directive "productImageArea", ["$interval", "$sce", ($interval, $sce)->
   return {
