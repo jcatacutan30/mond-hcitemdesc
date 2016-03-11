@@ -141,8 +141,8 @@ $active-border-color: #0d0415;
 }
 
 #header-bar {
-  /*background: url("../img/bar-bg.jpg") repeat-x;*/
-  background:$main-color;
+  background: url("../img/header-bar-bg.png") repeat-x;
+  /*background:$main-color;*/
   height: 44px;
   position: relative;
   #hc-shop {
@@ -261,7 +261,7 @@ $active-border-color: #0d0415;
   font-size: 0;
   height: 79px;
   .banner {
-    margin-left: 6.5px;
+    margin-left: 9px;
     /*outline: 1px solid #90191c;*/
   }
   /*.banner:hover {
