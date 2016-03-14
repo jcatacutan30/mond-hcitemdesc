@@ -68,6 +68,21 @@ angular.module("descPage", [])
       scope.bannerIndex = scope.bannerIndex % 4
     ,5000
     )
+    $("#scrollable-logo-container").mThumbnailScroller(
+      {
+        axis:"x",
+        type:"click-thumb",
+        markup:{
+          buttonsPlaceholder: "#logo-scroller-buttons",
+          buttonsHTML: {
+            up:"&uarr;",
+            down:"<img src='...' />",
+            left:"<div class=\"sprite1-logo sprite1-arrow-left-logo\"></div>",
+            right:"<div class=\"sprite1-logo sprite1-arrow-right-logo\"></div>"
+          }
+        }
+      }
+    )
   }
 ]
 .directive "otherProductsArea", ["$interval", "$sce", ($interval, $sce)->
@@ -107,13 +122,13 @@ angular.module("descPage", [])
     scope.activeImageType = 'design'
 
     scope.setActiveImage = (type) ->
-      scope.activeImageType = type
-      if type == 'feature'
-        scope.activeImage = scope.featureImage
-        scope.activeImageTitle = scope.featureName
-      else
-        scope.activeImage = scope.designImage
-        scope.activeImageTitle = scope.designName
+        scope.activeImageType = type
+        if type == 'feature'
+            scope.activeImage = scope.featureImage
+            scope.activeImageTitle = scope.featureName
+        else
+            scope.activeImage = scope.designImage
+            scope.activeImageTitle = scope.designName
 
     scope.setActiveImage('design')
   }
@@ -144,4 +159,26 @@ angular.module("descPage", [])
 ]
 .directive "descHeaderTabs", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/desc-header-tabs.html"), replace: true}
+]
+.directive "brands", ["$interval", "$sce", ($interval, $sce)->
+  return {
+  templateUrl: toValidUrl($sce, "http://elcellonline.com/listingimages2/templates_ebay/constantimages/brands.html"),
+  replace: true
+  link: (scope) ->
+    $("#scrollable-logo-container").mThumbnailScroller(
+      {
+        axis:"x",
+        type:"click-thumb",
+        markup:{
+          buttonsPlaceholder: "#logo-scroller-buttons",
+          buttonsHTML: {
+            up:"&uarr;",
+            down:"<img src='...' />",
+            left:"<div class=\"sprite1-logo sprite1-arrow-left-logo\"></div>",
+            right:"<div class=\"sprite1-logo sprite1-arrow-right-logo\"></div>"
+          }
+        }
+      }
+    )
+  }
 ]
