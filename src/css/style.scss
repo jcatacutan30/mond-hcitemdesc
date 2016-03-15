@@ -2,11 +2,12 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #31568b;
+$main-color: #009ace;
 $border-color: #e3e3e3;
-$active-border-color: #305589;
+$active-border-color: #009ace;
 
 #main-parent{
+  height: 3060px;
   background: #FFF;
 }
 .hcid-content-width {
@@ -107,7 +108,7 @@ $active-border-color: #305589;
     }
   }
   .phone-number::before {
-    background: url("../img/telephone.png") no-repeat;
+    background: url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/telephone.png") no-repeat;
     content: " ";
     height: 14px;
     width: 17px;
@@ -138,7 +139,7 @@ $active-border-color: #305589;
 }
 
 #header-bar {
-  background: url("../img/bar-bg.jpg") repeat-x;
+  background: $main-color;
   height: 44px;
   position: relative;
   #hc-shop {
@@ -190,7 +191,7 @@ $active-border-color: #305589;
     color: #ffffff;
     height: 27px;
     width: 175px;
-    background: #1f3d69 url("../img/search.png") 195px center no-repeat;
+    background: #00739a url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
     padding: 0 30px 0 10px;
     border-radius: 25px;
     outline: 0;
@@ -230,15 +231,27 @@ $active-border-color: #305589;
 
 #b2b-container {
   background: #f7f7f7 url("../img/b2b-bg.png") top left no-repeat;
-  width:1043px;
+  width:800px;
   height:60px;
+  padding:0 44px 0 199px;
   margin:0 auto 10px auto;
-  text-align: right;
+
+  position:relative;
+
+  #logo-scroller-buttons {
+    position:absolute;
+    margin-left:-45px;
+    width:895px;
+    margin-top:-31px;
+
+  }
 }
 
 #b2b-container img {
   margin:0 30px 0 0;
+
 }
+
 
 #top-banner-container {
   margin: 10px auto 0 auto;
@@ -350,7 +363,7 @@ $active-border-color: #305589;
   width: 1043px;
   display: inline-block;
   #title-area {
-    background: #265090;
+    background: $main-color;
     height: 43px;
   }
   h1 {
@@ -644,7 +657,7 @@ div.button-label {
 }
 .sprite1-designs-text {
     background-position:-72px -31px;
-    width:90px;
+    width:95px;
     height:32px;
     margin-bottom:8px;
 }
@@ -1059,4 +1072,70 @@ div.section-label {
     font-size:13px;
     font-style:italic;
   }
+}
+
+#brands-scroller-buttons {
+  position:relative;
+  margin-left:-55px;
+  width:1150px;
+  margin-top:-100px;
+}
+
+
+#logo-area {
+  overflow:hidden;
+
+  .logo-row {
+    ul {
+      white-space: nowrap;
+      overflow: hidden;
+
+      li {
+        display:inline-block;
+      }
+    }
+
+    #scrollable-logo {
+      overflow:hidden;
+    }
+  }
+
+  .logo-row:first-of-type {
+  }
+}
+
+.clearer {
+  overflow: hidden;
+  height:1px;
+
+}
+
+
+.sprite1-logo {
+  background-image:url('http://elcellonline.com/listingimages2/templates_ebay/constantimages/small-arrow.png');
+  background-repeat:no-repeat;
+  width:21px;
+  height:21px;
+  display:block;
+  margin:0;
+}
+
+.sprite1-arrow-left-logo,
+.sprite1-arrow-right-logo {
+  background-position:0px 0px;
+  width:21px;
+  height:21px;
+  cursor:pointer;
+}
+.sprite1-arrow-left-logo {
+  -moz-transform: scaleX(-1);
+  -o-transform: scaleX(-1);
+  -webkit-transform: scaleX(-1);
+  transform: scaleX(-1);
+  filter: FlipH;
+  -ms-filter: "FlipH";
+}
+.sprite1-arrow-left-logo:hover,
+.sprite1-arrow-right-logo:hover {
+  background-position:-21px 0px;
 }
