@@ -2,13 +2,13 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #009ace;
+$main-color: #31568b;
 $border-color: #e3e3e3;
-$active-border-color: #009ace;
+$active-border-color: #305589;
 
 #main-parent{
-  height: 3060px;
   background: #FFF;
+  height: 3060px;
 }
 .hcid-content-width {
   width: 1043px;
@@ -139,7 +139,7 @@ $active-border-color: #009ace;
 }
 
 #header-bar {
-  background: $main-color;
+  background: url("../img/bar-bg.jpg") repeat-x;
   height: 44px;
   position: relative;
   #hc-shop {
@@ -191,7 +191,7 @@ $active-border-color: #009ace;
     color: #ffffff;
     height: 27px;
     width: 175px;
-    background: #00739a url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
+    background: #1f3d69 url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
     padding: 0 30px 0 10px;
     border-radius: 25px;
     outline: 0;
@@ -363,7 +363,7 @@ $active-border-color: #009ace;
   width: 1043px;
   display: inline-block;
   #title-area {
-    background: $main-color;
+    background: #265090;
     height: 43px;
   }
   h1 {
