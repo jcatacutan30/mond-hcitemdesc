@@ -262,14 +262,14 @@ $active-border-color: #0d0415;
   height: 79px;
   .banner {
     margin-left: 9px;
-    /*outline: 1px solid #90191c;*/
+    /*outline: 1px solid #eeeeee;*/
   }
-  /*.banner:hover {
-    outline: 1px solid #90191c;
+  .banner:hover {
+    outline: 1px solid #888888;
   }
   .banner.rotating:hover {
-    outline: 1px solid #90191c;
-  }*/
+    outline: 0;
+  }
   a:first-child .banner {
     margin-left: 0px;
   }
