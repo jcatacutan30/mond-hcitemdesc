@@ -2,10 +2,10 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #0d0415;
+$main-color: #1c1c1c;
 $dark-color: #fff;
 $border-color: #e3e3e3;
-$active-border-color: #0d0415;
+$active-border-color: #1c1c1c;
 
 #main-parent{
   background: #FFF;
@@ -141,8 +141,8 @@ $active-border-color: #0d0415;
 }
 
 #header-bar {
-  background: url("../img/header-bar-bg.png") repeat-x;
-  /*background:$main-color;*/
+  /*background: url("../img/header-bar-bg.png") repeat-x;*/
+  background:$main-color;
   height: 44px;
   position: relative;
   #hc-shop {
@@ -264,12 +264,12 @@ $active-border-color: #0d0415;
     margin-left: 9px;
     /*outline: 1px solid #eeeeee;*/
   }
-  .banner:hover {
+  /*.banner:hover {
     outline: 1px solid #888888;
   }
   .banner.rotating:hover {
     outline: 0;
-  }
+  }*/
   a:first-child .banner {
     margin-left: 0px;
   }
