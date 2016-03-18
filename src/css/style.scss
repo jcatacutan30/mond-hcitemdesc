@@ -74,17 +74,17 @@ $active-border-color: #000;
         }
       }
       .live-chat:hover::before {
-        background: url("../img/live-chat-hover.png");
+        //background: url("../img/live-chat-hover.png");
       }
       .email:hover::before {
-        background: url("../img/email-hover.png");
+        //background: url("../img/email-hover.png");
       }
       .live-chat::before {
         content: " ";
         display: inline-block;
         width: 28px;
         height: 13px;
-        background: url("../img/live-chat.png");
+        //background: url("../img/live-chat.png");
         margin-right: 1px;
         vertical-align: middle;
       }
@@ -93,7 +93,7 @@ $active-border-color: #000;
         display: inline-block;
         width: 21px;
         height: 13px;
-        background: url("../img/email.png");
+        //background: url("../img/email.png");
         margin-right: 5px;
         vertical-align: middle;
       }
@@ -192,8 +192,8 @@ $active-border-color: #000;
     margin: 0;
     color: #000;
     height: 27px;
-    width: 170px;
-    background: $dark-color url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
+    width: 180px;
+    background: $dark-color url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search-b.png") 195px center no-repeat;
     padding: 0 30px 0 10px;
     border-radius: 25px;
     outline: 0;
