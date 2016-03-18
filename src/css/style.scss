@@ -8,8 +8,8 @@ $border-color: #e3e3e3;
 $active-border-color: #6baddf;
 
 #main-parent{
-  height: 3060px;
   background: #FFF;
+  height: 3060px;
 }
 
 .hcid-content-width {
@@ -74,17 +74,17 @@ $active-border-color: #6baddf;
         }
       }
       .live-chat:hover::before {
-        background: url("../img/live-chat-hover.png");
+        //background: url("../img/live-chat-hover.png");
       }
       .email:hover::before {
-        background: url("../img/email-hover.png");
+        //background: url("../img/email-hover.png");
       }
       .live-chat::before {
         content: " ";
         display: inline-block;
         width: 28px;
         height: 13px;
-        background: url("../img/live-chat.png");
+        //background: url("../img/live-chat.png");
         margin-right: 1px;
         vertical-align: middle;
       }
@@ -93,7 +93,7 @@ $active-border-color: #6baddf;
         display: inline-block;
         width: 21px;
         height: 13px;
-        background: url("../img/email.png");
+        //background: url("../img/email.png");
         margin-right: 5px;
         vertical-align: middle;
       }
@@ -141,7 +141,8 @@ $active-border-color: #6baddf;
 }
 
 #header-bar {
-  background: url("../img/header-bar-bg.png") no-repeat;
+  background: url("../img/header-bar-bg.png") repeat-x;
+  /*background:$main-color;*/
   height: 44px;
   position: relative;
   #hc-shop {
@@ -192,8 +193,8 @@ $active-border-color: #6baddf;
     margin: 0;
     color: #000;
     height: 27px;
-    width: 170px;
-    background: $dark-color url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
+    width: 180px;
+    background: $dark-color url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search-b.png") 195px center no-repeat;
     padding: 0 30px 0 10px;
     border-radius: 25px;
     outline: 0;
@@ -261,14 +262,14 @@ $active-border-color: #6baddf;
   height: 79px;
   .banner {
     margin-left: 9px;
-    /*outline: 1px solid #c7c7c7;*/
+    /*outline: 1px solid #eeeeee;*/
   }
-  .banner:hover {
-    /*outline: 1px solid #000;*/
+  /*.banner:hover {
+    outline: 1px solid #888888;
   }
   .banner.rotating:hover {
-    /*outline: 1px solid #c7c7c7;*/
-  }
+    outline: 0;
+  }*/
   a:first-child .banner {
     margin-left: 0px;
   }
@@ -551,7 +552,7 @@ $active-border-color: #6baddf;
 #featured-designs {
   min-height: 200px;
   background: url("../img/top-shadow-bg.png") no-repeat center top;
-  
+
   #featured-items-container{
     margin:auto;
     width:998px;
@@ -633,8 +634,6 @@ div.button-label {
     display:block;
     margin:auto;
 }
-
-
 .sprite1-arrow-down,
 .sprite1-arrow-up {
     background-position:0px -49px;
@@ -662,7 +661,7 @@ div.button-label {
 }
 .sprite1-designs-text {
     background-position:-72px -41px;
-    width:95px;
+    width:90px;
     height:22px;
     margin-bottom:8px;
 }
@@ -673,7 +672,7 @@ div.button-label {
     height:35px;
     cursor:pointer;
 }
-.sprite1-arrow-left {    
+.sprite1-arrow-left {
     -moz-transform: scaleX(-1);
     -o-transform: scaleX(-1);
     -webkit-transform: scaleX(-1);
@@ -756,7 +755,7 @@ div.button-label {
 }
 #other-products-area-container {
     height:375px;
-    
+
     #products-scroller-buttons {
         position:relative;
         margin-left:-55px;
@@ -770,29 +769,29 @@ div.button-label {
     overflow:hidden;
     width:1040px;
     margin:10px 0;
-    
+
     .products-row {
         height:187px;
         width:1041px;
-    
+
         ul {
             white-space: nowrap;
             overflow: hidden;
-        
+
             li {
                 height:187px;
                 border-right:solid 1px #e3e3e3;
                 display:inline-block;
             }
         }
-        
+
         #scrollable-products {
             width:1040px;
             height:187px;
             overflow:hidden;
         }
     }
-    
+
     .products-row:first-of-type {
         border-bottom:solid 1px #e3e3e3;
     }
@@ -1108,7 +1107,7 @@ div.section-label {
 
 
 .sprite1-logo {
-  background-image:url('../img/small-arrow.png');
+  background-image:url('http://elcellonline.com/listingimages2/templates_ebay/constantimages/small-arrow.png');
   background-repeat:no-repeat;
   width:21px;
   height:21px;
