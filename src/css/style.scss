@@ -2,10 +2,10 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #0a0a0a;
+$main-color: #a22013;
 $dark-color: #fff;
 $border-color: #e3e3e3;
-$active-border-color: #0a0a0a;
+$active-border-color: #a22013;
 
 #main-parent{
   background: #FFF;
@@ -74,17 +74,17 @@ $active-border-color: #0a0a0a;
         }
       }
       .live-chat:hover::before {
-        background: url("../img/live-chat-hover.png");
+        //background: url("../img/live-chat-hover.png");
       }
       .email:hover::before {
-        background: url("../img/email-hover.png");
+        //background: url("../img/email-hover.png");
       }
       .live-chat::before {
         content: " ";
         display: inline-block;
         width: 28px;
         height: 13px;
-        background: url("../img/live-chat.png");
+        //background: url("../img/live-chat.png");
         margin-right: 1px;
         vertical-align: middle;
       }
@@ -93,7 +93,7 @@ $active-border-color: #0a0a0a;
         display: inline-block;
         width: 21px;
         height: 13px;
-        background: url("../img/email.png");
+        //background: url("../img/email.png");
         margin-right: 5px;
         vertical-align: middle;
       }
@@ -194,7 +194,7 @@ $active-border-color: #0a0a0a;
     color: #000;
     height: 27px;
     width: 180px;
-    background: #fff url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search-b.png") 195px center no-repeat;
+    background: #F4EFD9 url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search-b.png") 195px center no-repeat;
     padding: 0 30px 0 10px;
     border-radius: 25px;
     outline: 0;
@@ -262,14 +262,14 @@ $active-border-color: #0a0a0a;
   height: 79px;
   .banner {
     margin-left: 9px;
-    /*outline: 1px solid #eeeeee;*/
+    //outline: 1px solid #a22013;
   }
-  /*.banner:hover {
-    outline: 1px solid #888888;
+  .banner:hover {
+    outline: 1px solid #a22013;
   }
   .banner.rotating:hover {
     outline: 0;
-  }*/
+  }
   a:first-child .banner {
     margin-left: 0px;
   }
