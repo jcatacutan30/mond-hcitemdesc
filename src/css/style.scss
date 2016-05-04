@@ -367,7 +367,8 @@ $active-border-color: #15150b;
   width: 1043px;
   display: inline-block;
   #title-area {
-    background: $main-color;
+    //background: $main-color;
+    background: url("../img/title-bar.png") repeat-x;
     height: 43px;
   }
   h1 {
@@ -378,7 +379,7 @@ $active-border-color: #15150b;
     font-family: "Source Sans Pro", sans-serif;
     line-height: 43px;
     text-transform: uppercase;
-    color: white;
+    color: #333333;
   }
 }
 
