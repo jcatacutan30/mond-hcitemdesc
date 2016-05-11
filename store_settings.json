@@ -1,5 +1,5 @@
 {
-  "BASE_PATH": "//elcellonline.com/listingimages2/ebay_templates_alt/hc/",
+  "BASE_PATH": "//ebay.elcellonline.com/listingimages2/ebay_templates_alt/hc/",
   "STORE_CODE": "ecell",
   "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
   "STOREFRONT": "E-Cell-Global",
@@ -26,8 +26,8 @@
   },
   "UPLOAD_ROOT": "/var/www/html/listingimages2/ebay_templates_alt/hc/",
   "SERVER": {
-    "HOSTNAME": "192.237.162.214",
-    "USERNAME": "root"
+    "HOSTNAME": "ecell.upload.akamai.com",
+    "USERNAME": "BobNS"
   },
   "SUB_CAT_KEYWORDS": {
     "Hybrid Gel Case": "HYBRID",
