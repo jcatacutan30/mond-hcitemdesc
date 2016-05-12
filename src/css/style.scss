@@ -2,10 +2,10 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #3f7cb2;
+$main-color: #1a1c19;
 $dark-color: #fff;
 $border-color: #e3e3e3;
-$active-border-color: #3f7cb2;
+$active-border-color: #1a1c19;
 
 #main-parent{
   background: #FFF;
@@ -194,7 +194,7 @@ $active-border-color: #3f7cb2;
     color: #fff;
     height: 27px;
     width: 180px;
-    background: #5c91c1 url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
+    background: #333333 url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
     padding: 0 30px 0 10px;
     border-radius: 25px;
     outline: 0;
@@ -207,12 +207,12 @@ $active-border-color: #3f7cb2;
   ::-moz-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #000;
+    color: #fff;
   }
   -ms-input-placeholder: {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #000;
+    color: #fff;
   };
 }
 
@@ -265,7 +265,7 @@ $active-border-color: #3f7cb2;
     /*outline: 1px solid #e74111;*/
   }
   .banner:hover {
-    outline: 1px solid #3f7cb2;
+    outline: 1px solid #1a1c19;
   }
   .banner.rotating:hover {
     outline: 0;
