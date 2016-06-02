@@ -162,7 +162,7 @@ angular.module("descPage", [])
 ]
 .directive "brands", ["$interval", "$sce", ($interval, $sce)->
   return {
-  templateUrl: toValidUrl($sce, "../constantimages/brands.html"),
+  templateUrl: toValidUrl($sce, "../../constantimages/brands.html"),
   replace: true
   link: (scope) ->
     $("#scrollable-logo-container").mThumbnailScroller(
