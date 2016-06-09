@@ -157,3 +157,25 @@ angular.module("descPage", [])
 .directive "descHeaderTabs", ["$sce", ($sce) ->
   return {templateUrl: toValidUrl($sce, "res/partials/desc-header-tabs.html"), replace: true}
 ]
+.directive "brands", ["$interval", "$sce", ($interval, $sce)->
+  return {
+  templateUrl: toValidUrl($sce, "../../constantimages/brands.html"),
+  replace: true
+  link: (scope) ->
+    $("#scrollable-logo-container").mThumbnailScroller(
+      {
+        axis:"x",
+        type:"click-thumb",
+        markup:{
+          buttonsPlaceholder: "#logo-scroller-buttons",
+          buttonsHTML: {
+            up:"&uarr;",
+            down:"<img src='...' />",
+            left:"<div class=\"sprite1-logo sprite1-arrow-left-logo\"></div>",
+            right:"<div class=\"sprite1-logo sprite1-arrow-right-logo\"></div>"
+          }
+        }
+      }
+    )
+  }
+]
