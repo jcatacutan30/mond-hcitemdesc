@@ -1,5 +1,5 @@
 {
-  "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/mstr/",
+  "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/tfon/",
   "STORE_CODE": "ecell",
   "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch", "hk", "sg", "my"],
   "STOREFRONT": "E-Cell-Global",
@@ -24,7 +24,7 @@
     "es": "ebay.es",
     "my": "ebay.my"
   },
-  "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/mstr/",
+  "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/tfon/",
   "SERVER": {
     "HOSTNAME": "23.253.58.138",
     "USERNAME": "root"
