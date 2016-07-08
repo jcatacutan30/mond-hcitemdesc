@@ -191,10 +191,10 @@ $active-border-color: #6baddf;
     font-style: italic;
     border: 0;
     margin: 0;
-    color: #000;
+    color: #fff;
     height: 27px;
     width: 180px;
-    background: $dark-color url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search-b.png") 195px center no-repeat;
+    background: #67A6DF url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
     padding: 0 30px 0 10px;
     border-radius: 25px;
     outline: 0;
@@ -202,17 +202,17 @@ $active-border-color: #6baddf;
   ::-webkit-input-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #000;
+    color: #fff;
   }
   ::-moz-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #000;
+    color: #fff;
   }
   -ms-input-placeholder: {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #000;
+    color: #fff;
   };
 }
 
