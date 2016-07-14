@@ -2,10 +2,10 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #0d0d0d;
+$main-color: #000000;
 $dark-color: #fff;
 $border-color: #e3e3e3;
-$active-border-color: #0d0d0d;
+$active-border-color: #000000;
 
 #main-parent{
   background: #FFF;
@@ -265,7 +265,7 @@ $active-border-color: #0d0d0d;
     /*outline: 1px solid #e74111;*/
   }
   .banner:hover {
-    outline: 1px solid #0d0d0d;
+    outline: 1px solid #000000;
   }
   .banner.rotating:hover {
     outline: 0;
