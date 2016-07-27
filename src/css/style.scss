@@ -2,11 +2,11 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #25282f;
+$main-color: #000000;
 $dark-color: #fff;
 $border-color: #e3e3e3;
-$active-border-color: #25282f;
-$search-box: #313036;
+$active-border-color: #000000;
+$search-box: #333333;
 
 #main-parent{
   background: #FFF;
@@ -142,8 +142,8 @@ $search-box: #313036;
 }
 
 #header-bar {
-  /*background: url("../img/header-bar-bg.png") repeat-x;*/
-  background:$main-color;
+  background: url("../img/header-bg.png") repeat-x;
+  //background:$main-color;
   height: 44px;
   position: relative;
   #hc-shop {
@@ -368,7 +368,8 @@ $search-box: #313036;
   width: 1043px;
   display: inline-block;
   #title-area {
-    background: $main-color;
+    //background: $main-color;
+    background: url("../img/title-bar.png") repeat-x;
     height: 43px;
   }
   h1 {
