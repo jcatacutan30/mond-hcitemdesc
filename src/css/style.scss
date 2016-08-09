@@ -2,11 +2,11 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #030303;
+$main-color: #080904;
 $dark-color: #fff;
 $border-color: #e3e3e3;
-$active-border-color: #030303;
-$search-box: #282828;
+$active-border-color: #080904;
+$search-box: #23190d;
 
 #main-parent{
   background: #FFF;
@@ -192,7 +192,7 @@ $search-box: #282828;
     font-style: italic;
     border: 0;
     margin: 0;
-    color: #fff;
+    color: #ed1c24;
     height: 27px;
     width: 180px;
     background: $search-box url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
@@ -203,17 +203,17 @@ $search-box: #282828;
   ::-webkit-input-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #fff;
+    color: #ed1c24;
   }
   ::-moz-placeholder {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #fff;
+    color: #ed1c24;
   }
   -ms-input-placeholder: {
     font-family: "Source Sans Pro", sans-serif;
     font-style: italic;
-    color: #fff;
+    color: #ed1c24;
   };
 }
 
@@ -379,7 +379,7 @@ $search-box: #282828;
     font-family: "Source Sans Pro", sans-serif;
     line-height: 43px;
     text-transform: uppercase;
-    color: white;
+    color: #ed1c24;
   }
 }
 
