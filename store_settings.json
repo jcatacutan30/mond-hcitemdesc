@@ -7,22 +7,13 @@
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
     "at": "ebay.at",
-    "befr": "befr.ebay.be",
-    "benl": "benl.ebay.be",
-    "nl": "ebay.nl",
-    "pl": "ebay.pl",
-    "ch": "ebay.ch",
-    "ph": "ebay.ph",
-    "sg": "ebay.sg",
-    "hk": "ebay.hk",
     "de": "ebay.de",
     "it": "ebay.it",
     "fr": "ebay.fr",
     "us": "ebay.com",
     "au": "ebay.com.au",
     "ca": "ebay.ca",
-    "es": "ebay.es",
-    "my": "ebay.my"
+    "es": "ebay.es"
   },
   "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/mcfc/",
   "SERVER": {
