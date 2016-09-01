@@ -2,10 +2,10 @@
 @import "includes/jquery.mThumbnailScroller";
 @import url(//fonts.googleapis.com/css?family=Source+Sans+Pro:400,700,400italic,700italic);
 
-$main-color: #00aee7;
+$main-color: #00AEE7;
 $dark-color: #fff;
 $border-color: #e3e3e3;
-$active-border-color: #00aee7;
+$active-border-color:#00AEE7;
 
 #main-parent{
   background: #FFF;
@@ -1133,4 +1133,8 @@ div.section-label {
 .sprite1-arrow-left-logo:hover,
 .sprite1-arrow-right-logo:hover {
   background-position:-21px 0px;
+}
+
+html:lang(en)>body  #top-banner-container .banner {
+  margin-left: 6px;
 }
