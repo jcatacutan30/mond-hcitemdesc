@@ -260,10 +260,10 @@ $active-border-color:#00AEE7;
   margin: 10px auto 0 auto;
   font-size: 0;
   height: 79px;
-  .banner {
+  /*.banner {
     margin-left: 9px;
     //outline: 1px solid #a22013;
-  }
+  }*/
   .banner:hover {
     outline: 1px solid #00aee7;
   }
@@ -1135,6 +1135,15 @@ div.section-label {
   background-position:-21px 0px;
 }
 
-html:lang(en)>body  #top-banner-container .banner {
-  margin-left: 6px;
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  /* Safari and Chrome, if Chrome rule needed */
+  #top-banner-container .banner {
+    margin-left: 9px;
+  }
+
+  /* Safari 5+ ONLY */
+  ::i-block-chrome, #top-banner-container .banner {
+    margin-left: 6px;
+  }
 }
