@@ -1104,3 +1104,15 @@ div.section-label {
     font-style:italic;
   }
 }
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  /* Safari and Chrome, if Chrome rule needed */
+  #top-banner-container .banner {
+    margin-left: 9px;
+  }
+
+  /* Safari 5+ ONLY */
+  ::i-block-chrome, #top-banner-container .banner {
+    margin-left: 6px;
+  }
+}
