@@ -1,5 +1,5 @@
 {
-  "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/ag/",
+  "BASE_PATH": "//www.elcellonline.com/listingimages2/templates_ebay/ag/",
   "STORE_CODE": "ecell",
   "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch", "hk", "my", "sg"],
   "STOREFRONT": "E-Cell-Global",
