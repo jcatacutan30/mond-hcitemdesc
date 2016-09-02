@@ -1,5 +1,5 @@
 {
-    "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/1d-ccase/",
+    "BASE_PATH": "//www.elcellonline.com/listingimages2/templates_ebay/1d-ccase/",
     "STORE_CODE": "ecell",
     "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
     "STOREFRONT": "E-Cell-Global",
