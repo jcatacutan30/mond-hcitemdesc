@@ -1,5 +1,5 @@
 {
-  "BASE_PATH": "//elcellonline.com/listingimages2/templates_ebay/mbpho/",
+  "BASE_PATH": "//www.elcellonline.com/listingimages2/templates_ebay/mbpho/",
   "STORE_CODE": "ecell",
   "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at"],
   "STOREFRONT": "E-Cell-Global",
