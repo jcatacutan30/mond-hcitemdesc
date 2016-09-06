@@ -1136,3 +1136,17 @@ div.section-label {
 .sprite1-arrow-right-logo:hover {
   background-position:-21px 0px;
 }
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  /* Safari and Chrome, if Chrome rule needed */
+  #top-banner-container .banner {
+    margin-left: 9px;
+  }
+
+  /* Safari 5+ ONLY */
+  ::i-block-chrome, #top-banner-container .banner {
+    margin-left: 6px;
+  }
+}
+
+
