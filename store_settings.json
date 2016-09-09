@@ -3,7 +3,7 @@
   "STORE_CODE": "acc",
   "STOREFRONT": "ecellaccessorize",
   "ACCOUNT_NAME": "ecell_accessorize",
-  "SUPPORTED_COUNTRIES": ["uk","au","ca","de","it","fr","es","at","befr","benl","nl","pl","ch"],
+  "SUPPORTED_COUNTRIES": ["uk","au","ca","de","it","fr","es","at","befr","benl","nl","pl","ch","us"],
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
     "at": "ebay.at",
