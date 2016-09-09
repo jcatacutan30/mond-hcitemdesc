@@ -3,7 +3,7 @@
   "STORE_CODE": "hcd",
   "STOREFRONT": "Head-Case-Designs-UK",
   "ACCOUNT_NAME": "head_case_designs",
-  "SUPPORTED_COUNTRIES": ["uk", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch"],
+  "SUPPORTED_COUNTRIES": ["uk", "ca", "de", "it", "fr", "es", "at", "befr", "benl", "nl", "pl", "ch","us"],
   "COUNTRY_DOMAINS": {
     "uk": "ebay.co.uk",
     "at": "ebay.at",
