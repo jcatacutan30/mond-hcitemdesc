@@ -1,5 +1,5 @@
 {
-  "BASE_PATH": "//www.elcellonline.com/listingimages2/templates_ebay/oil/",
+  "BASE_PATH": "//www.elcellonline.com/listingimages2/templates_ebay/ckar/",
   "STORE_CODE": "ecell",
   "SUPPORTED_COUNTRIES": ["uk", "us", "au", "ca", "de", "it", "fr", "es", "at"],
   "STOREFRONT": "E-Cell-Global",
@@ -15,7 +15,7 @@
     "ca": "ebay.ca",
     "es": "ebay.es"
   },
-  "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/oil/",
+  "UPLOAD_ROOT": "/var/www/html/listingimages2/templates_ebay/ckar/",
   "SERVER": {
     "HOSTNAME": "23.253.58.138",
     "USERNAME": "root"
