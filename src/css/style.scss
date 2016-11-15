@@ -150,7 +150,7 @@ $active-border-color: #656565;
 }
 
 #header-bar {
-  background: url("../img/header-bar-bg.gif") top left repeat-x;
+  background: $main-color;
   height: 44px;
   position: relative;
   padding:0;
@@ -167,7 +167,7 @@ $active-border-color: #656565;
   }
   position: absolute;
   right: 17px;
-  top: 11px;
+  top: 9px;
   form {
     position: relative;
   }
@@ -194,11 +194,11 @@ $active-border-color: #656565;
     font-style: italic;
     border: 0;
     margin: 0;
-    color: #fff;
-    height: 25px;
-    width: 170px;
-    background: #606060 url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
-    padding: 0 30px 0 20px;
+    color: #ffffff;
+    height: 27px;
+    width: 175px;
+    background: #444 url("http://elcellonline.com/listingimages2/templates_ebay/constantimages/search.png") 195px center no-repeat;
+    padding: 0 30px 0 10px;
     border-radius: 25px;
     outline: 0;
   }
@@ -367,7 +367,7 @@ $active-border-color: #656565;
   width: 1043px;
   display: inline-block;
   #title-area {
-    background: #e5e5e5;
+    background: $main-color;
     height: 43px;
   }
   h1 {
@@ -378,7 +378,7 @@ $active-border-color: #656565;
     font-family: "Source Sans Pro", sans-serif;
     line-height: 43px;
     text-transform: uppercase;
-    color: #656565;
+    color: #fff;
   }
 }
 
@@ -1077,7 +1077,7 @@ div.section-label {
 @media screen and (-webkit-min-device-pixel-ratio:0) {
   /* Safari and Chrome, if Chrome rule needed */
   #top-banner-container .banner {
-    margin-left: 12px;
+    margin-left: 11px;
   }
 
   /* Safari 5+ ONLY */
