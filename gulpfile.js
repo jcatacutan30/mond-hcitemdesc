@@ -26,6 +26,9 @@ var gulp = require('gulp'),
 
 process.env.STOREFRONT = storeSettings.STOREFRONT;
 process.env.ACCOUNT_NAME = storeSettings.ACCOUNT_NAME;
+process.env.FEATURE_IMAGE_PATH = storeSettings.FEATURE_IMAGE_PATH;
+process.env.FEATURE_IMAGE_COUNT = storeSettings.FEATURE_IMAGE_COUNT;
+
 var productionDocRoot = storeSettings.BASE_PATH + storeSettings.STORE_CODE  + '-' + argv.ccode + '/';
 
 if (argv.production) {
@@ -110,10 +113,14 @@ gulp.task('sass', function () {
 });
 
 gulp.task('images', function () {
+
     return gulp.src(paths.images)
-        //make sure L10n versions comes after the main.
+        // make sure L10n versions comes after the main.
         .pipe(sort(function (a, b) { return a.path.length - b.path.length; }))
-        .pipe(ignore(new RegExp('-L10n-(?!' + ccode + ')')))
+        .pipe(ignore(function($v){
+            var patt = new RegExp('-L10n-(?!' + ccode + ')');
+            return patt.test($v.path);
+        }))
         .pipe(gulpif(!!ccode, rename(function (path) {
             path.basename = path.basename.replace(new RegExp('-L10n-' + ccode), '');
         })))
@@ -126,7 +133,10 @@ gulp.task('partials', function () {
     return gulp.src(paths.partials)
         .pipe(convertEncoding('utf8'))
         .pipe(sort(function (a, b) {return a.path.length - b.path.length; }))
-        .pipe(ignore(new RegExp('-L10n-(?!' + ccode + ')')))
+        .pipe(ignore(function($v){
+            var patt = new RegExp('-L10n-(?!' + ccode + ')');
+            return patt.test($v.path);
+        }))
         .pipe(preprocess())
         .pipe(gulpif(production, makeAbsolute(process.env.DOC_ROOT, ['href', 'src', 'ng-src', 'hover-src'])))
         .on('error', handleError)
