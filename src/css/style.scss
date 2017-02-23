@@ -31,6 +31,7 @@ $active-border-color: #94c840;
   top: 25px;
   text-align: right;
   vertical-align: middle;
+  margin-right: 13px;
   div {
     display: inline-block;
   }
@@ -49,7 +50,7 @@ $active-border-color: #94c840;
       font-style: italic;
     }
     ul {
-      text-transform: uppercase;
+
       a {
         text-decoration: underline;
         color: $main-color;
@@ -974,6 +975,10 @@ div.section-label {
         font-weight: bold;
         color: #669917;
       }
+    span {
+      fontt-weight: bold;
+      color: #0645AD;
+    }
     }
     p.note {
       font-style: italic;
