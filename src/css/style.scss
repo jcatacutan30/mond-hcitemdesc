@@ -51,7 +51,6 @@ $active-border-color: #305589;
       display: inline-block;
     }
     ul {
-      text-transform: uppercase;
       display: block;
       a {
         text-decoration: underline;
@@ -251,7 +250,6 @@ $active-border-color: #305589;
   margin:0 30px 0 0;
 
 }
-
 
 #top-banner-container {
   margin: 10px auto 0 auto;
@@ -967,10 +965,8 @@ div.section-label {
   font-family: "Source Sans Pro", sans-serif;
   .left {
     display: inline-block;
-    width: 740px;
     margin-top: 20px;
     margin-bottom: 26px;
-    border-right: 1px solid $border-color;
 
     h3 {
       margin-left: 24px;
